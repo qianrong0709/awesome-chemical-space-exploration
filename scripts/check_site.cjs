@@ -43,7 +43,7 @@ for (const [filename, [pageName, mainId]] of Object.entries(pages)) {
     assert.equal(target.origin, 'http://local.test', 'No automatically loaded remote resources');
     assert.ok(fs.existsSync(path.join(root, decodeURIComponent(target.pathname))), 'Missing local asset: ' + match[1]);
   }
-  assert.equal(html.includes('src="assets/hero.js"'), pageName === 'home', 'Only home loads globe');
+  assert.equal(html.includes('src="assets/hero.js?v=20261203-2"'), pageName === 'home', 'Only home loads globe');
   if (pageName !== 'home') assert.ok(!html.includes('id="home"'), 'Home content is not hidden in subpages');
 }
 console.log('OK: catalogue operations, four static pages, native links, page identity and local assets.');

@@ -4,12 +4,6 @@ window.SITE_CONFIG = {
   dataUrl: 'data/papers.json',
   storageKey: 'chemical-space-radar:saved:v1',
   accent: '#6fdef4',
-  themeStorageKey: 'chemical-space-radar:theme:v1',
-  defaultTheme: 'abyss',
-  themes: {
-    ink: { accent: '#b2d4df', label: '观澜 · 古风海色' },
-    abyss: { accent: '#6fdef4', label: '溟海 · 深海科技' }
-  },
   categories: {
     space_foundations: { en: 'FOUNDATIONS', short: '空间基础', icon: 'compass', color: '#576f85', description: '候选空间如何定义，边界在哪里？' },
     representation_latent: { en: 'REPRESENTATION', short: '表示与潜空间', icon: 'layers', color: '#6d7bd2', description: '距离、表征与可解码性怎样连接？' },

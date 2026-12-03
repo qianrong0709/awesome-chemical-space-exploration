@@ -32,26 +32,11 @@
   // Nothing is fetched, and no particle state is stored outside this page.
   var TAU = Math.PI * 2;
   var palette = {
-    mint: [126, 184, 207],
-    cyan: [86, 154, 186],
-    blue: [154, 184, 220],
-    orange: [211, 182, 128]
+    mint: [171, 225, 255],
+    cyan: [112, 196, 250],
+    blue: [165, 161, 252],
+    orange: [233, 244, 255]
   };
-  var themePalettes = {
-    ink: {
-      mint: [126, 184, 207],
-      cyan: [86, 154, 186],
-      blue: [154, 184, 220],
-      orange: [211, 182, 128]
-    },
-    abyss: {
-      mint: [171, 225, 255],
-      cyan: [112, 196, 250],
-      blue: [165, 161, 252],
-      orange: [233, 244, 255]
-    }
-  };
-  var theme = 'ink';
   var points = [];
   var molecules = [];
   var orbits = [];
@@ -75,27 +60,9 @@
     return 'rgba(' + color[0] + ',' + color[1] + ',' + color[2] + ',' + opacity + ')';
   }
 
-  function applyTheme(value) {
-    theme = value === 'abyss' ? 'abyss' : 'ink';
-    Object.keys(palette).forEach(function (key) {
-      // Points and molecular fragments retain these same array references.
-      for (var channel = 0; channel < 3; channel += 1) {
-        palette[key][channel] = themePalettes[theme][key][channel];
-      }
-    });
-  }
-
   function drawParticle(x, y, size) {
-    if (theme === 'abyss') {
-      ctx.fillRect(x - size / 2, y - size / 2, size, size);
-    } else {
-      ctx.beginPath();
-      ctx.arc(x, y, size / 2, 0, TAU);
-      ctx.fill();
-    }
+    ctx.fillRect(x - size / 2, y - size / 2, size, size);
   }
-
-  applyTheme(document.documentElement.dataset.theme);
 
   function normalize(p) {
     var length = Math.hypot(p.x, p.y, p.z);
@@ -333,7 +300,7 @@
     motionToggle.setAttribute('aria-pressed', String(userPaused || reducedMotion));
     motionToggle.textContent = reducedMotion ? '已减弱动态' : (userPaused ? '继续动态' : '暂停动态');
     motionToggle.title = reducedMotion ? '跟随系统减弱动态设置，球体与水纹保持静止。' :
-      (userPaused ? '继续球体与背景水纹动态。' : '暂停球体与背景水纹动态。');
+      (userPaused ? '继续球体动态。' : '暂停球体动态。');
   }
 
   function tick(time) {
@@ -417,10 +384,6 @@
   else if (motionQuery.addListener) motionQuery.addListener(onMotionChange);
 
   document.addEventListener('visibilitychange', updatePlayback);
-  window.addEventListener('radar-theme-change', function (event) {
-    applyTheme(event.detail && event.detail.theme || document.documentElement.dataset.theme);
-    if (inView && !document.hidden) drawScene();
-  });
   // Resize remains useful for device-pixel-ratio changes, too.
   window.addEventListener('resize', resize, { passive: true });
   if ('ResizeObserver' in window) {

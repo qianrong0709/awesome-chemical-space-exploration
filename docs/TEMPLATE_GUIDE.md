@@ -6,7 +6,7 @@
 
 | 模板或文件 | 用途 |
 |---|---|
-| `templates/site-shell.html` | 共用 head、SVG 图标、导航、配色按钮、主内容容器、页脚与无脚本提示 |
+| `templates/site-shell.html` | 共用 head、SVG 图标、导航、主内容容器、页脚与无脚本提示 |
 | `templates/pages/home.html` → `index.html` | 概览首屏、动态球体、文献统计与三个页面入口 |
 | `templates/pages/map.html` → `map.html` | 分类 × 年份热图与主题入口 |
 | `templates/pages/papers.html` → `papers.html` | 搜索、筛选与文献列表 |
@@ -16,7 +16,7 @@
 
 页面模板保留各自主要内容，共用内容只在 shell 维护。shell 使用 Python `string.Template` 的 `${…}` 占位符；不要把生成的 HTML 反向粘贴回模板。`body[data-page]` 分别是 `home`、`map`、`papers`、`about`，前端据此初始化相应交互。四页统一使用 `main#main-content` 与跳转入口；当页导航有 `active` 和 `aria-current="page"`。首页 `.home-portal` 内的三个 `.portal-link` 使用真实页面地址，每项包含 `h2`、说明 `p` 和 SVG 箭头。子页主标题使用 `.section-heading h1`。
 
-每页载入 `site-config.js`、`theme.js`、`catalog-core.js` 和 `app.js`；只有首页载入 `hero.js`。模板中的导航和行动入口均应链接到真实 HTML 文件，不要恢复 `#landscape`、`#library` 等单页导航。
+每页载入 `site-config.js`、`catalog-core.js` 和 `app.js`；只有首页载入 `hero.js`。模板中的导航和行动入口均应链接到真实 HTML 文件，不要恢复 `#landscape`、`#library` 等单页导航。
 
 ```sh
 python3 scripts/build_site.py
@@ -29,7 +29,7 @@ python3 scripts/build_site.py --check
 
 先把项目复制到新的、未经云同步的本地目录，例如 `~/projects/peptide-literature-radar/`。不要只更换种子论文题名而保留旧 DOI。
 
-1. 编辑 `assets/site-config.js`：修改 `name`、`accent` 与 `categories`。分类展示配置可填写英文名 `en`、短名 `short`、图标 `icon`、颜色 `color` 和描述 `description`；`icon` 使用 HTML 内联 SVG symbol 名称（如 `layers`、`target`），沿用原有配置结构。两个海色主题通过 `themes` 定义名称与强调色，`defaultTheme` 定义默认主题，`themeStorageKey` 定义本地保存名称；各主题完整样式位于 `assets/themes.css`。更换主题选项时同步调整 HTML 的切换按钮和 `theme.js`。
+1. 编辑 `assets/site-config.js`：修改 `name`、`accent` 与 `categories`。分类展示配置可填写英文名 `en`、短名 `short`、图标 `icon`、颜色 `color` 和描述 `description`；`icon` 使用 HTML 内联 SVG symbol 名称（如 `layers`、`target`），沿用原有配置结构。网站采用固定深海科技配色，颜色变量和组件样式位于 `assets/styles.css`，球体配色位于 `assets/hero.js`。
 2. 编辑 `data/papers.json` 的 `categories`：定义新主题的分类标识与中文显示名称，并让其键与 `site-config.js` 中的分类键对应。多肽主题建议按任务设置“天然序列挖掘与候选筛选”“功能与性质预测”“结构与相互作用建模”“已有肽改造与优化”“从头生成与条件设计”“实验反馈与评价”。线性肽、环肽和非天然氨基酸属于分子类型标签，语言模型、扩散模型属于方法标签。这些是分类建议，不代表已检索到对应论文。
 3. 替换 `papers` 数组：加入实际核对过的多肽文献，每篇的 `primary_category` 必须对应 `categories` 中的键。标签记录可交叉查询的概念，例如环肽、非天然氨基酸、序列生成或膜通透性。
 4. 修改 `templates/site-shell.html` 中的静态品牌、`templates/pages/` 中的首页介绍和范围文案，以及 `scripts/build_site.py` 中的页面标题、描述与导航名称；这些内容没有全部移入配置文件。同步更新 README、`docs/SCOPE.md`、`docs/REVIEW_OUTLINE.md` 与 `docs/SEARCH_PROTOCOL.md`，使新主题的范围和证据边界一致。
@@ -45,7 +45,7 @@ python3 scripts/serve.py --port 8766
 
 在浏览器打开 [http://127.0.0.1:8766/](http://127.0.0.1:8766/)。使用不同端口可以同时查看原站和新站。
 
-`site-config.js` 的 `dataUrl` 默认为 `data/papers.json`，只有更换数据文件位置时才需要调整。`storageKey` 是本机浏览器保存条目时使用的命名空间；复用时换成新名称，例如 `peptide-literature-radar:saved:v1`，并将 `themeStorageKey` 改为 `peptide-literature-radar:theme:v1`，避免同一浏览器来源下不同项目互相混淆。
+`site-config.js` 的 `dataUrl` 默认为 `data/papers.json`，只有更换数据文件位置时才需要调整。`storageKey` 是本机浏览器保存条目时使用的命名空间；复用时换成新名称，例如 `peptide-literature-radar:saved:v1`，避免同一浏览器来源下不同项目互相混淆。
 
 `papers.json` 的分类键负责关联记录，值负责中文显示，例如：
 

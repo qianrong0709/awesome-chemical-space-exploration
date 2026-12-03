@@ -23,7 +23,7 @@ PAGES = (
      "了解化学空间雷达的主题范围、来源核查、阅读卡与文献证据记录方式。"),
 )
 SHARED_SCRIPTS = [
-    "assets/site-config.js", "assets/theme.js", "assets/catalog-core.js", "assets/app.js",
+    "assets/site-config.js", "assets/catalog-core.js", "assets/app.js",
 ]
 
 
@@ -63,7 +63,7 @@ class PageStructure(HTMLParser):
             if self._in_main_nav:
                 self.nav_links.append(attrs)
         if tag == "script":
-            self.scripts.append(attrs.get("src"))
+            self.scripts.append(urlsplit(attrs.get("src", "")).path)
         for attribute in ("href", "src"):
             if attrs.get(attribute):
                 self.references.append((tag, attrs[attribute]))
@@ -97,7 +97,7 @@ def render_pages():
             nav_links=navigation(page_id),
             page_content=content,
             page_overlays=overlays,
-            hero_script='  <script src="assets/hero.js" defer></script>\n' if page_id == "home" else "",
+            hero_script='  <script src="assets/hero.js?v=20261203-2" defer></script>\n' if page_id == "home" else "",
         )
     return rendered
 
