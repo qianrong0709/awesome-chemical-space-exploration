@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-03",
+  "timezone": "Asia/Shanghai",
+  "purpose": "seed_metadata_verification",
+  "systematic_search_completed": false,
+  "result_count": null,
+  "note": "本轮以公开题名和 DOI 核对 8 篇代表性种子。没有执行完整主题检索或穷尽翻页；未保存搜索结果全文。",
+  "queries": [
+    {"query": "\"CycleGPT\" chemical space molecular generative"},
+    {"query": "\"10.1002/minf.70038\""},
+    {"query": "\"Generative AI for navigating synthesizable chemical space\""},
+    {"query": "\"Accelerating high-throughput virtual screening through molecular pool-based active learning\""},
+    {"query": "\"10.1021/acscentsci.7b00572\""},
+    {"query": "\"10.1093/bioinformatics/btac482\""},
+    {"query": "\"10.1021/acs.jcim.8b00839\""},
+    {"query": "\"10.1038/s43588-025-00902-w\""},
+    {"query": "\"GuacaMol: Benchmarking Models for de Novo Molecular Design\" domains", "domains": ["pubs.acs.org", "arxiv.org"]},
+    {"query": "\"SynGFN: learning across chemical space\" ", "domains": ["nature.com"]}
+  ],
+  "direct_page_checks": [
+    {"url": "https://www.nature.com/articles/s43588-025-00902-w", "outcome": "direct_open_failed_publisher_search_result_available"},
+    {"url": "https://pubs.acs.org/doi/10.1021/acs.jcim.8b00839", "outcome": "direct_open_failed_publisher_search_result_available"},
+    {"url": "https://academic.oup.com/bioinformatics/article/38/Supplement_2/ii155/6702010", "outcome": "direct_open_failed_author_repository_citation_available"},
+    {"url": "https://onlinelibrary.wiley.com/doi/10.1002/minf.70038", "outcome": "article_page_available"}
+  ]
+}

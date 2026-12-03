@@ -1,0 +1,21 @@
+    <section class="library-section" id="library" aria-labelledby="library-title">
+      <div class="wrap">
+        <div class="section-heading"><div><h1 id="library-title">你的下一个阅读入口</h1><p>从研究问题出发，连接方法、证据与尚未回答的问题。</p></div><div class="view-toggle" aria-label="显示方式"><button type="button" id="view-cards" aria-pressed="true" title="卡片视图"><svg class="icon" aria-hidden="true"><use href="#i-grid"></use></svg><span>卡片</span></button><button type="button" id="view-list" aria-pressed="false" title="列表视图"><svg class="icon" aria-hidden="true"><use href="#i-list"></use></svg><span>列表</span></button></div></div>
+        <div class="catalog-shell">
+          <aside class="sidebar" aria-label="文献筛选">
+            <div class="sidebar-title">研究主题 <span>TOPICS</span></div><div id="category-filters"></div>
+            <div class="sidebar-group"><label for="year-filter">发表年份</label><select id="year-filter" aria-label="发表年份"><option value="">全部年份</option></select><label for="reading-filter">核查进度</label><select id="reading-filter" aria-label="核查进度"><option value="">全部进度</option><option value="abstract_checked">已核对摘要</option><option value="metadata_only">已核对元数据</option><option value="fulltext_reviewed">已读全文</option></select></div>
+            <button class="saved-filter" id="saved-filter" type="button" aria-pressed="false"><span><svg class="icon" aria-hidden="true"><use href="#i-bookmark"></use></svg>我的待读</span><span id="saved-count">0</span></button>
+            <button class="reset-button" id="reset-filters" type="button"><svg class="icon" aria-hidden="true"><use href="#i-refresh"></use></svg>重置全部筛选</button>
+            <div class="sidebar-note"><span class="status-dot"></span><strong>从种子开始</strong><p>首批收录用于建立阅读框架，逐步补充基础与前沿文献。</p></div>
+          </aside>
+          <div class="catalog-main">
+            <div class="search-row"><label class="search-box"><span class="sr-only">搜索论文</span><svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg><input id="search" type="search" autocomplete="off" aria-label="搜索论文" placeholder="搜索论文、方法、关键词或 DOI…"><kbd>/</kbd></label><label class="sort-label"><span class="sr-only">排序</span><select id="sort"><option value="year-desc">年份 ↓</option><option value="year-asc">年份 ↑</option><option value="name">名称 A–Z</option></select></label></div>
+            <div class="results-toolbar"><div><span id="result-count" aria-live="polite" aria-atomic="true">正在加载…</span><span class="seed-pill">首批种子文献</span></div><button class="text-link" id="export-csv" type="button">导出 CSV <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></button></div>
+            <div id="active-filters" class="active-filters"></div>
+            <div class="paper-grid" id="paper-grid"></div>
+            <div class="catalog-note">按正式出版年份展示；首次在线日期可在详情中查看。收录说明与阅读问题不替代全文结论。</div>
+          </div>
+        </div>
+      </div>
+    </section>

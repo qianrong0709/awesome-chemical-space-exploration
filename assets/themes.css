@@ -1,0 +1,52 @@
+/* The palette changes across the complete reading experience; all components use shared tokens. */
+html[data-theme="ink"] {
+  --paper: #f3f6f5;
+  --surface-alt: #e8eff0;
+  --hero-bg: #102f40;
+  --display: "Songti SC", "STSong", "SimSun", serif;
+}
+html[data-theme="ink"] .hero { background: radial-gradient(ellipse at 95% 85%,#214a60 0,transparent 65%),var(--hero-bg); }
+html[data-theme="ink"] .hero-copy { padding-right: 18px; }
+html[data-theme="ink"] .hero h1 { font-weight: 400; }
+html[data-theme="ink"] .sea-lines { opacity: .18; }
+html[data-theme="abyss"] {
+  color-scheme: dark;
+  --paper: #071b2d;
+  --surface: #0d263c;
+  --surface-alt: #0a2034;
+  --surface-hover: #173b54;
+  --ink: #deedf7;
+  --muted: #abc2d3;
+  --soft: #90b2c8;
+  --line: #2e4c62;
+  --strong-line: #597f98;
+  --action: #92daf0;
+  --selected: #214761;
+  --on-selected: #c2edfb;
+  --focus: #79dcf5;
+  --hero-bg: #061626;
+  --hero-ink: #e1f0ff;
+  --hero-muted: #a9c8df;
+  --hero-line: #355c79;
+  --mint: #6fdef4;
+  --on-accent: #092c43;
+  --accent-hover: #a3eaff;
+  --heat-empty: #142f44;
+  --heat-one: #74b8d2;
+  --heat-two: #296b8b;
+  --shadow-dialog: 0 24px 80px #000b19aa;
+  --display: "Avenir Next", "DIN Alternate", "PingFang SC", sans-serif;
+}
+html[data-theme="abyss"] .hero { background: radial-gradient(ellipse at 80% 60%,#153c60 0,transparent 60%),var(--hero-bg); }
+html[data-theme="abyss"] .hero h1 { font-weight: 450; letter-spacing: -.025em; }
+html[data-theme="abyss"] .hero-seal { border-color: #628fbe; background: #123353; color: #a6d4f5; font-family: var(--font); }
+html[data-theme="abyss"] .brand { font-family: var(--font); font-size: 21px; font-weight: 550; letter-spacing: .06em; }
+html[data-theme="abyss"] .hero-grid { display: block; position: absolute; inset: 0; background-image: radial-gradient(#78bce521 .7px,transparent .8px); background-size: 12px 12px; mask-image: radial-gradient(ellipse at 75% 50%,#000,transparent 70%); }
+html[data-theme="abyss"] .sea-lines { display: none; }
+html[data-theme="abyss"] .theme-control button[aria-pressed="true"] { background: #22445e; color: #c4eeff; box-shadow: none; }
+html[data-theme="abyss"] .section-heading :is(h1,h2) { font-weight: 500; letter-spacing: -.02em; }
+html[data-theme="abyss"] .heat-cell[data-count="1"] { color: #102f44; }
+html[data-theme="abyss"] .paper-category { color: #abc9dd; }
+html[data-theme="abyss"] .question-box { background: #153348; }
+html[data-theme="abyss"] .source-links a { border-color: #597f98; }
+@media(max-width:580px) { html[data-theme="abyss"] .brand { font-size: 19px; }html[data-theme="ink"] .hero-copy { padding-right: 0; } }
