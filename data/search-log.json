@@ -1,26 +1,1636 @@
 {
   "date": "2026-12-03",
   "timezone": "Asia/Shanghai",
-  "purpose": "seed_metadata_verification",
+  "purpose": "recent_literature_expansion",
+  "requested_year_range": [
+    2022,
+    2026
+  ],
+  "priority_year_range": [
+    2024,
+    2026
+  ],
   "systematic_search_completed": false,
   "result_count": null,
-  "note": "本轮以公开题名和 DOI 核对 8 篇代表性种子。没有执行完整主题检索或穷尽翻页；未保存搜索结果全文。",
+  "selected_new_records": 61,
+  "total_records": 69,
+  "note": "按主题检索并核对原始出版社、会议、PubMed和预印本来源；不是穷尽数据库检索。查询年份是人工筛选窗口；部分查询包含年份词，未统一使用数据库日期过滤器。未获得可比的完整命中数，结果数使用null。",
+  "initial_verification": {
+    "date": "2026-12-03",
+    "timezone": "Asia/Shanghai",
+    "purpose": "seed_metadata_verification",
+    "systematic_search_completed": false,
+    "result_count": null,
+    "note": "本轮以公开题名和 DOI 核对 8 篇代表性种子。没有执行完整主题检索或穷尽翻页；未保存搜索结果全文。",
+    "queries": [
+      {
+        "query": "\"CycleGPT\" chemical space molecular generative"
+      },
+      {
+        "query": "\"10.1002/minf.70038\""
+      },
+      {
+        "query": "\"Generative AI for navigating synthesizable chemical space\""
+      },
+      {
+        "query": "\"Accelerating high-throughput virtual screening through molecular pool-based active learning\""
+      },
+      {
+        "query": "\"10.1021/acscentsci.7b00572\""
+      },
+      {
+        "query": "\"10.1093/bioinformatics/btac482\""
+      },
+      {
+        "query": "\"10.1021/acs.jcim.8b00839\""
+      },
+      {
+        "query": "\"10.1038/s43588-025-00902-w\""
+      },
+      {
+        "query": "\"GuacaMol: Benchmarking Models for de Novo Molecular Design\" domains",
+        "domains": [
+          "pubs.acs.org",
+          "arxiv.org"
+        ]
+      },
+      {
+        "query": "\"SynGFN: learning across chemical space\" ",
+        "domains": [
+          "nature.com"
+        ]
+      }
+    ],
+    "direct_page_checks": [
+      {
+        "url": "https://www.nature.com/articles/s43588-025-00902-w",
+        "outcome": "direct_open_failed_publisher_search_result_available"
+      },
+      {
+        "url": "https://pubs.acs.org/doi/10.1021/acs.jcim.8b00839",
+        "outcome": "direct_open_failed_publisher_search_result_available"
+      },
+      {
+        "url": "https://academic.oup.com/bioinformatics/article/38/Supplement_2/ii155/6702010",
+        "outcome": "direct_open_failed_author_repository_citation_available"
+      },
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/minf.70038",
+        "outcome": "article_page_available"
+      }
+    ]
+  },
   "queries": [
-    {"query": "\"CycleGPT\" chemical space molecular generative"},
-    {"query": "\"10.1002/minf.70038\""},
-    {"query": "\"Generative AI for navigating synthesizable chemical space\""},
-    {"query": "\"Accelerating high-throughput virtual screening through molecular pool-based active learning\""},
-    {"query": "\"10.1021/acscentsci.7b00572\""},
-    {"query": "\"10.1093/bioinformatics/btac482\""},
-    {"query": "\"10.1021/acs.jcim.8b00839\""},
-    {"query": "\"10.1038/s43588-025-00902-w\""},
-    {"query": "\"GuacaMol: Benchmarking Models for de Novo Molecular Design\" domains", "domains": ["pubs.acs.org", "arxiv.org"]},
-    {"query": "\"SynGFN: learning across chemical space\" ", "domains": ["nature.com"]}
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search of primary scholarly sources",
+      "query": "site.proceedings.mlr.press GeoLDM geometric latent diffusion models 2023",
+      "time_range": {
+        "from": "2022-01-01",
+        "to": "2026-12-03"
+      },
+      "page_range": "first returned result set",
+      "result_count": null
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search of primary scholarly sources",
+      "query": "site.openreview.net DiGress Discrete Denoising diffusion graph generation 2023",
+      "time_range": {
+        "from": "2022-01-01",
+        "to": "2026-12-03"
+      },
+      "page_range": "first returned result set",
+      "result_count": null
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search of primary scholarly sources",
+      "query": "site.nature.com SAFE molecular generation 2024 sequential attachment based fragment embedding",
+      "time_range": {
+        "from": "2022-01-01",
+        "to": "2026-12-03"
+      },
+      "page_range": "first returned result set",
+      "result_count": null
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search of primary scholarly sources",
+      "query": "site.nature.com molecular generation latent space 2025 exploration",
+      "time_range": {
+        "from": "2022-01-01",
+        "to": "2026-12-03"
+      },
+      "page_range": "first returned result set",
+      "result_count": null
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search of primary scholarly sources",
+      "query": "GenMol discrete diffusion generalist molecular generation 2025 paper",
+      "time_range": {
+        "from": "2022-01-01",
+        "to": "2026-12-03"
+      },
+      "page_range": "first returned result set",
+      "result_count": null
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search of primary scholarly sources",
+      "query": "SemlaFlow 2025 molecular generation paper ICLR",
+      "time_range": {
+        "from": "2022-01-01",
+        "to": "2026-12-03"
+      },
+      "page_range": "first returned result set",
+      "result_count": null
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search of primary scholarly sources",
+      "query": "FlowMol 2024 molecular generation flow matching paper",
+      "time_range": {
+        "from": "2022-01-01",
+        "to": "2026-12-03"
+      },
+      "page_range": "first returned result set",
+      "result_count": null
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search of primary scholarly sources",
+      "query": "site.nature.com \"chemical space\" \"2024\" \"generation\" latent",
+      "time_range": {
+        "from": "2022-01-01",
+        "to": "2026-12-03"
+      },
+      "page_range": "first returned result set",
+      "result_count": null
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search of primary scholarly sources",
+      "query": "MolMIM 2024 molecular generation latent space paper",
+      "time_range": {
+        "from": "2022-01-01",
+        "to": "2026-12-03"
+      },
+      "page_range": "first returned result set",
+      "result_count": null
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search of primary scholarly sources",
+      "query": "MOLGEN domain agnostic molecular generation chemical feedback ICLR 2024",
+      "time_range": {
+        "from": "2022-01-01",
+        "to": "2026-12-03"
+      },
+      "page_range": "first returned result set",
+      "result_count": null
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search of primary scholarly sources",
+      "query": "Fragment Retrieval Augmented Generation molecule optimization ICLR 2025 f RAG",
+      "time_range": {
+        "from": "2022-01-01",
+        "to": "2026-12-03"
+      },
+      "page_range": "first returned result set",
+      "result_count": null
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search of primary scholarly sources",
+      "query": "\"molecular generation\" \"2026\" \"latent space\" chemical space",
+      "time_range": {
+        "from": "2022-01-01",
+        "to": "2026-12-03"
+      },
+      "page_range": "first returned result set",
+      "result_count": null
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search of primary scholarly sources",
+      "query": "\"SmileyLlama\" \"2026\" abstract",
+      "time_range": {
+        "from": "2022-01-01",
+        "to": "2026-12-03"
+      },
+      "page_range": "first returned result set",
+      "result_count": null
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search of primary scholarly sources",
+      "query": "\"Navigating chemical-linguistic sharing space with heterogeneous molecular encoding\"",
+      "time_range": {
+        "from": "2022-01-01",
+        "to": "2026-12-03"
+      },
+      "page_range": "first returned result set",
+      "result_count": null
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search of primary scholarly sources",
+      "query": "\"Building a Physically Interpretable Compressed Chemical Space via Grid-Based Optimization\"",
+      "time_range": {
+        "from": "2022-01-01",
+        "to": "2026-12-03"
+      },
+      "page_range": "first returned result set",
+      "result_count": null
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search of primary scholarly sources",
+      "query": "\"FlowMol3\" \"doi\" \"2026\"",
+      "time_range": {
+        "from": "2022-01-01",
+        "to": "2026-12-03"
+      },
+      "page_range": "first returned result set",
+      "result_count": null
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search of primary scholarly sources",
+      "query": "site.nature.com \"SmileyLlama\" \"Abstract\"",
+      "time_range": {
+        "from": "2022-01-01",
+        "to": "2026-12-03"
+      },
+      "page_range": "first returned result set",
+      "result_count": null
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search of primary scholarly sources",
+      "query": "site.pubs.acs.org \"10.1021/acs.jcim.6c01542\" \"Abstract\"",
+      "time_range": {
+        "from": "2022-01-01",
+        "to": "2026-12-03"
+      },
+      "page_range": "first returned result set",
+      "result_count": null
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search of primary scholarly sources",
+      "query": "site.pubs.rsc.org \"FlowMol3\" \"First published\" \"Abstract\"",
+      "time_range": {
+        "from": "2022-01-01",
+        "to": "2026-12-03"
+      },
+      "page_range": "first returned result set",
+      "result_count": null
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search of primary scholarly sources",
+      "query": "site.nature.com \"Zero shot molecular generation via similarity kernels\" \"Abstract\"",
+      "time_range": {
+        "from": "2022-01-01",
+        "to": "2026-12-03"
+      },
+      "page_range": "first returned result set",
+      "result_count": null
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search of primary scholarly sources",
+      "query": "site.proceedings.mlr.press \"Equivariant Diffusion for Molecule Generation in 3D\"",
+      "time_range": {
+        "from": "2022-01-01",
+        "to": "2026-12-03"
+      },
+      "page_range": "first returned result set",
+      "result_count": null
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search of primary scholarly sources",
+      "query": "\"Navigating Chemical Space with Latent Flows\" NeurIPS 2024",
+      "time_range": {
+        "from": "2022-01-01",
+        "to": "2026-12-03"
+      },
+      "page_range": "first returned result set",
+      "result_count": null
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search of primary scholarly sources",
+      "query": "\"Exhaustive local chemical space exploration using a transformer model\" \"Abstract\"",
+      "time_range": {
+        "from": "2022-01-01",
+        "to": "2026-12-03"
+      },
+      "page_range": "first returned result set",
+      "result_count": null
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search of primary scholarly sources",
+      "query": "\"Targeted molecular generation with latent reinforcement learning\" \"Abstract\"",
+      "time_range": {
+        "from": "2022-01-01",
+        "to": "2026-12-03"
+      },
+      "page_range": "first returned result set",
+      "result_count": null
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search of primary scholarly sources",
+      "query": "site.nature.com/articles/s41598-025-99785-0 \"Computational methods\" \"We introduce\"",
+      "time_range": {
+        "from": "2022-01-01",
+        "to": "2026-12-03"
+      },
+      "page_range": "first returned result set",
+      "result_count": null
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search of primary scholarly sources",
+      "query": "site.sciencedirect.com/science/article/pii/S0927025626000686 \"Abstract\"",
+      "time_range": {
+        "from": "2022-01-01",
+        "to": "2026-12-03"
+      },
+      "page_range": "first returned result set",
+      "result_count": null
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search of primary scholarly sources",
+      "query": "site.pubmed.ncbi.nlm.nih.gov/42929592 \"Here\" \"COMPRESS\"",
+      "time_range": {
+        "from": "2022-01-01",
+        "to": "2026-12-03"
+      },
+      "page_range": "first returned result set",
+      "result_count": null
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search of primary scholarly sources",
+      "query": "site.pubs.rsc.org \"Gotta be SAFE\" \"Abstract\" \"scaffold\"",
+      "time_range": {
+        "from": "2022-01-01",
+        "to": "2026-12-03"
+      },
+      "page_range": "first returned result set",
+      "result_count": null
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search of primary scholarly sources",
+      "query": "\"MolGen-Transformer\" \"Abstract\"",
+      "time_range": {
+        "from": "2022-01-01",
+        "to": "2026-12-03"
+      },
+      "page_range": "first returned result set",
+      "result_count": null
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search of primary scholarly sources",
+      "query": "\"Building a Physically Interpretable Compressed Chemical Space\" \"Here, we introduce\"",
+      "time_range": {
+        "from": "2022-01-01",
+        "to": "2026-12-03"
+      },
+      "page_range": "first returned result set",
+      "result_count": null
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search of primary scholarly sources",
+      "query": "\"Exhaustive local chemical space exploration\" \"Published\" 2024",
+      "time_range": {
+        "from": "2022-01-01",
+        "to": "2026-12-03"
+      },
+      "page_range": "first returned result set",
+      "result_count": null
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search of primary scholarly sources",
+      "query": "\"Molecule Generation with Fragment Retrieval Augmentation\" \"DOI\"",
+      "time_range": {
+        "from": "2022-01-01",
+        "to": "2026-12-03"
+      },
+      "page_range": "first returned result set",
+      "result_count": null
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search of primary scholarly sources",
+      "query": "\"Improving Small Molecule Generation using Mutual Information Machine\" journal",
+      "time_range": {
+        "from": "2022-01-01",
+        "to": "2026-12-03"
+      },
+      "page_range": "first returned result set",
+      "result_count": null
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search of primary scholarly sources",
+      "query": "\"ChemLactica\" molecular design 2024 paper",
+      "time_range": {
+        "from": "2022-01-01",
+        "to": "2026-12-03"
+      },
+      "page_range": "first returned result set",
+      "result_count": null
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search of primary scholarly sources",
+      "query": "\"molecular\" \"latent\" \"2024\" \"optimization\" site.nature.com/articles/s41467",
+      "time_range": {
+        "from": "2022-01-01",
+        "to": "2026-12-03"
+      },
+      "page_range": "first returned result set",
+      "result_count": null
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search of primary scholarly sources",
+      "query": "\"Navigating chemical space\" \"2024\" \"masked\"",
+      "time_range": {
+        "from": "2022-01-01",
+        "to": "2026-12-03"
+      },
+      "page_range": "first returned result set",
+      "result_count": null
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search of primary scholarly sources",
+      "query": "\"Small Molecule Optimization with Large Language Models\" \"ICLR\" \"2025\"",
+      "time_range": {
+        "from": "2022-01-01",
+        "to": "2026-12-03"
+      },
+      "page_range": "first returned result set",
+      "result_count": null
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search of primary scholarly sources",
+      "query": "\"Improving Small Molecule Generation using Mutual Information Machine\" \"Journal\"",
+      "time_range": {
+        "from": "2022-01-01",
+        "to": "2026-12-03"
+      },
+      "page_range": "first returned result set",
+      "result_count": null
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search of primary scholarly sources",
+      "query": "\"A domain-label-guided translation model for molecular optimization\" DOI",
+      "time_range": {
+        "from": "2022-01-01",
+        "to": "2026-12-03"
+      },
+      "page_range": "first returned result set",
+      "result_count": null
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search of primary scholarly sources",
+      "query": "\"DiGress\" \"10.52202\"",
+      "time_range": {
+        "from": "2022-01-01",
+        "to": "2026-12-03"
+      },
+      "page_range": "first returned result set",
+      "result_count": null
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search; primary publisher, conference proceedings, arXiv and PubMed records",
+      "query": "synthesis aware molecular generation chemical space SynNet 2022 2024 2025",
+      "time_window": {
+        "from_year": 2022,
+        "to_year": 2026,
+        "priority_years": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "result_count": null,
+      "pages_reviewed": 1
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search; primary publisher, conference proceedings, arXiv and PubMed records",
+      "query": "molecular design active learning Bayesian optimization 2024 2025 chemical space experimental feedback",
+      "time_window": {
+        "from_year": 2022,
+        "to_year": 2026,
+        "priority_years": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "result_count": null,
+      "pages_reviewed": 1
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search; primary publisher, conference proceedings, arXiv and PubMed records",
+      "query": "SyntheMol 2024 generative artificial intelligence design synthesizable antibiotics DOI",
+      "time_window": {
+        "from_year": 2022,
+        "to_year": 2026,
+        "priority_years": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "result_count": null,
+      "pages_reviewed": 1
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search; primary publisher, conference proceedings, arXiv and PubMed records",
+      "query": "SynNet synthetic trees molecular design 2022 DOI",
+      "time_window": {
+        "from_year": 2022,
+        "to_year": 2026,
+        "priority_years": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "result_count": null,
+      "pages_reviewed": 1
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search; primary publisher, conference proceedings, arXiv and PubMed records",
+      "query": "ChemProjector 2024 synthesizable chemical space paper",
+      "time_window": {
+        "from_year": 2022,
+        "to_year": 2026,
+        "priority_years": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "result_count": null,
+      "pages_reviewed": 1
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search; primary publisher, conference proceedings, arXiv and PubMed records",
+      "query": "PrexSyn RxnFlow 2025 molecular design synthesis paper",
+      "time_window": {
+        "from_year": 2022,
+        "to_year": 2026,
+        "priority_years": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "result_count": null,
+      "pages_reviewed": 1
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search; primary publisher, conference proceedings, arXiv and PubMed records",
+      "query": "SynNet \"2022\" \"Synthetic\" \"doi\" molecular design",
+      "time_window": {
+        "from_year": 2022,
+        "to_year": 2026,
+        "priority_years": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "result_count": null,
+      "pages_reviewed": 1
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search; primary publisher, conference proceedings, arXiv and PubMed records",
+      "query": "\"Sample efficient reinforcement learning with active learning for molecular design\"",
+      "time_window": {
+        "from_year": 2022,
+        "to_year": 2026,
+        "priority_years": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "result_count": null,
+      "pages_reviewed": 1
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search; primary publisher, conference proceedings, arXiv and PubMed records",
+      "query": "\"Bayesian Optimization over Multiple Experimental Fidelities\" doi",
+      "time_window": {
+        "from_year": 2022,
+        "to_year": 2026,
+        "priority_years": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "result_count": null,
+      "pages_reviewed": 1
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search; primary publisher, conference proceedings, arXiv and PubMed records",
+      "query": "\"Efficient and Programmable Exploration of Synthesizable Chemical Space\" 2026",
+      "time_window": {
+        "from_year": 2022,
+        "to_year": 2026,
+        "priority_years": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "result_count": null,
+      "pages_reviewed": 1
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search; primary publisher, conference proceedings, arXiv and PubMed records",
+      "query": "\"SynNet\" \"synthetic trees\"",
+      "time_window": {
+        "from_year": 2022,
+        "to_year": 2026,
+        "priority_years": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "result_count": null,
+      "pages_reviewed": 1
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search; primary publisher, conference proceedings, arXiv and PubMed records",
+      "query": "\"ChemBang\" chemical space 70036",
+      "time_window": {
+        "from_year": 2022,
+        "to_year": 2026,
+        "priority_years": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "result_count": null,
+      "pages_reviewed": 1
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search; primary publisher, conference proceedings, arXiv and PubMed records",
+      "query": "\"Designing the Haystack\" \"SpaceGFN\"",
+      "time_window": {
+        "from_year": 2022,
+        "to_year": 2026,
+        "priority_years": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "result_count": null,
+      "pages_reviewed": 1
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search; primary publisher, conference proceedings, arXiv and PubMed records",
+      "query": "\"SynFlowNet\" \"openreview.net/forum\"",
+      "time_window": {
+        "from_year": 2022,
+        "to_year": 2026,
+        "priority_years": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "result_count": null,
+      "pages_reviewed": 1
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search; primary publisher, conference proceedings, arXiv and PubMed records",
+      "query": "\"Amortized tree generation for bottom-up synthesis planning\" 2022",
+      "time_window": {
+        "from_year": 2022,
+        "to_year": 2026,
+        "priority_years": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "result_count": null,
+      "pages_reviewed": 1
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search; primary publisher, conference proceedings, arXiv and PubMed records",
+      "query": "\"SynFlowNet: Design\" \"2025\" openreview",
+      "time_window": {
+        "from_year": 2022,
+        "to_year": 2026,
+        "priority_years": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "result_count": null,
+      "pages_reviewed": 1
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search; primary publisher, conference proceedings, arXiv and PubMed records",
+      "query": "\"Generative Flows on Synthetic Pathway for Drug Design\" openreview",
+      "time_window": {
+        "from_year": 2022,
+        "to_year": 2026,
+        "priority_years": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "result_count": null,
+      "pages_reviewed": 1
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search; primary publisher, conference proceedings, arXiv and PubMed records",
+      "query": "\"Projecting Molecules into Synthesizable Chemical Spaces\" proceedings.mlr.press",
+      "time_window": {
+        "from_year": 2022,
+        "to_year": 2026,
+        "priority_years": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "result_count": null,
+      "pages_reviewed": 1
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search; primary publisher, conference proceedings, arXiv and PubMed records",
+      "query": "\"SynFlowNet\" \"arxiv.org/abs\"",
+      "time_window": {
+        "from_year": 2022,
+        "to_year": 2026,
+        "priority_years": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "result_count": null,
+      "pages_reviewed": 1
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search; primary publisher, conference proceedings, arXiv and PubMed records",
+      "query": "\"Amortized Tree Generation\" \"openreview.net/forum\"",
+      "time_window": {
+        "from_year": 2022,
+        "to_year": 2026,
+        "priority_years": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "result_count": null,
+      "pages_reviewed": 1
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search; primary publisher, conference proceedings, arXiv and PubMed records",
+      "query": "\"Efficient and Programmable Exploration\" \"xDlIer2UnI\"",
+      "time_window": {
+        "from_year": 2022,
+        "to_year": 2026,
+        "priority_years": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "result_count": null,
+      "pages_reviewed": 1
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search; primary publisher, conference proceedings, arXiv and PubMed records",
+      "query": "\"Synthesizability via reward engineering\"",
+      "time_window": {
+        "from_year": 2022,
+        "to_year": 2026,
+        "priority_years": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "result_count": null,
+      "pages_reviewed": 1
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search; primary publisher, conference proceedings, arXiv and PubMed records",
+      "query": "\"ClickGen\" \"Published\" \"2024\" \"November\"",
+      "time_window": {
+        "from_year": 2022,
+        "to_year": 2026,
+        "priority_years": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "result_count": null,
+      "pages_reviewed": 1
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search; primary publisher, conference proceedings, arXiv and PubMed records",
+      "query": "\"Generative AI for designing and validating easily synthesizable\" \"Published\"",
+      "time_window": {
+        "from_year": 2022,
+        "to_year": 2026,
+        "priority_years": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "result_count": null,
+      "pages_reviewed": 1
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search; primary publisher, conference proceedings, arXiv and PubMed records",
+      "query": "\"Navigating chemical space: multi-level\" \"2025\" \"Abstract\"",
+      "time_window": {
+        "from_year": 2022,
+        "to_year": 2026,
+        "priority_years": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "result_count": null,
+      "pages_reviewed": 1
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search; primary publisher, conference proceedings, arXiv and PubMed records",
+      "query": "\"Adaptive subspace Bayesian\" \"2025\" \"Abstract\"",
+      "time_window": {
+        "from_year": 2022,
+        "to_year": 2026,
+        "priority_years": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "result_count": null,
+      "pages_reviewed": 1
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search; primary publisher, conference proceedings, arXiv and PubMed records",
+      "query": "\"Adaptive subspace Bayesian optimization\" \"propose\"",
+      "time_window": {
+        "from_year": 2022,
+        "to_year": 2026,
+        "priority_years": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "result_count": null,
+      "pages_reviewed": 1
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search; primary publisher, conference proceedings, arXiv and PubMed records",
+      "query": "\"Adaptive subspace Bayesian optimization\" \"ABO\"",
+      "time_window": {
+        "from_year": 2022,
+        "to_year": 2026,
+        "priority_years": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "result_count": null,
+      "pages_reviewed": 1
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search; primary publisher, conference proceedings, arXiv and PubMed records",
+      "query": "\"Efficient and Programmable Exploration\" site:luost.me",
+      "time_window": {
+        "from_year": 2022,
+        "to_year": 2026,
+        "priority_years": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "result_count": null,
+      "pages_reviewed": 1
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search; primary publisher, conference proceedings, arXiv and PubMed records",
+      "query": "\"Amortized Tree Generation\" site:openreview.net",
+      "time_window": {
+        "from_year": 2022,
+        "to_year": 2026,
+        "priority_years": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "result_count": null,
+      "pages_reviewed": 1
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search; primary publisher, conference proceedings, arXiv and PubMed records",
+      "query": "10.1038/s42256-024-00809-7 site:pubmed.ncbi.nlm.nih.gov",
+      "time_window": {
+        "from_year": 2022,
+        "to_year": 2026,
+        "priority_years": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "result_count": null,
+      "pages_reviewed": 1
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search; primary publisher, conference proceedings, arXiv and PubMed records",
+      "query": "\"Adaptive subspace Bayesian optimization\" \"First published\"",
+      "time_window": {
+        "from_year": 2022,
+        "to_year": 2026,
+        "priority_years": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "result_count": null,
+      "pages_reviewed": 1
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search; primary publisher, conference proceedings, arXiv and PubMed records",
+      "query": "\"SynNet\" \"gohgfJsW4o\"",
+      "time_window": {
+        "from_year": 2022,
+        "to_year": 2026,
+        "priority_years": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "result_count": null,
+      "pages_reviewed": 1
+    },
+    {
+      "searched_on": "2026-12-03",
+      "source": "web search; primary publisher, conference proceedings, arXiv and PubMed records",
+      "query": "\"Amortized Tree Generation\" \"ICLR 2022\" \"OpenReview\"",
+      "time_window": {
+        "from_year": 2022,
+        "to_year": 2026,
+        "priority_years": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "result_count": null,
+      "pages_reviewed": 1
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search; primary publisher, PMLR, OpenReview, arXiv and PubMed records",
+      "query": "structure based molecular generation PocketFlow DrugHIVE MolCRAFT 2024 2025",
+      "requested_year_range": [
+        2022,
+        2026
+      ],
+      "year_filter": "manual screening; year terms used only where present in query",
+      "result_count": null,
+      "pages_screened": 1,
+      "source_urls": [
+        "https://arxiv.org/abs/2404.12141",
+        "https://proceedings.mlr.press/v235/qu24a.html",
+        "https://pubmed.ncbi.nlm.nih.gov/39058534/",
+        "https://pubs.acs.org/doi/10.1021/acs.jcim.4c01193",
+        "https://www.nature.com/articles/s42256-024-00808-8"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search; primary publisher, PMLR, OpenReview, arXiv and PubMed records",
+      "query": "target conditioned molecular generation 2025 AffinityFlow DiffSMol Nature",
+      "requested_year_range": [
+        2022,
+        2026
+      ],
+      "year_filter": "manual screening; year terms used only where present in query",
+      "result_count": null,
+      "pages_screened": 1,
+      "source_urls": [
+        "https://arxiv.org/abs/2502.06027",
+        "https://www.nature.com/articles/s42256-025-01030-w"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search; primary publisher, PMLR, OpenReview, arXiv and PubMed records",
+      "query": "\"structure-based\" \"molecular generation\" \"2025\" \"Nature\" diffusion target",
+      "requested_year_range": [
+        2022,
+        2026
+      ],
+      "year_filter": "manual screening; year terms used only where present in query",
+      "result_count": null,
+      "pages_screened": 1,
+      "source_urls": []
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search; primary publisher, PMLR, OpenReview, arXiv and PubMed records",
+      "query": "\"ECloudGen\" \"2025\"",
+      "requested_year_range": [
+        2022,
+        2026
+      ],
+      "year_filter": "manual screening; year terms used only where present in query",
+      "result_count": null,
+      "pages_screened": 1,
+      "source_urls": [
+        "https://www.nature.com/articles/s43588-025-00886-7"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search; primary publisher, PMLR, OpenReview, arXiv and PubMed records",
+      "query": "\"DiffSBDD\" \"Nature\" \"2024\"",
+      "requested_year_range": [
+        2022,
+        2026
+      ],
+      "year_filter": "manual screening; year terms used only where present in query",
+      "result_count": null,
+      "pages_screened": 1,
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/39653846/",
+        "https://www.nature.com/articles/s43588-024-00737-x"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search; primary publisher, PMLR, OpenReview, arXiv and PubMed records",
+      "query": "\"Pocket2Mol\" \"TargetDiff\" \"DecompOpt\"",
+      "requested_year_range": [
+        2022,
+        2026
+      ],
+      "year_filter": "manual screening; year terms used only where present in query",
+      "result_count": null,
+      "pages_screened": 1,
+      "source_urls": [
+        "https://arxiv.org/abs/2205.07249",
+        "https://arxiv.org/abs/2303.03543",
+        "https://openreview.net/forum?id=kJqXEPXMsE0",
+        "https://proceedings.mlr.press/v162/peng22b.html"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search; primary publisher, PMLR, OpenReview, arXiv and PubMed records",
+      "query": "\"PocketFlow is\" site:pubmed.ncbi.nlm.nih.gov",
+      "requested_year_range": [
+        2022,
+        2026
+      ],
+      "year_filter": "manual screening; year terms used only where present in query",
+      "result_count": null,
+      "pages_screened": 1,
+      "source_urls": [
+        "https://www.nature.com/articles/s42256-024-00808-8"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search; primary publisher, PMLR, OpenReview, arXiv and PubMed records",
+      "query": "\"Structure-based drug design with equivariant diffusion models\" site:pubmed.ncbi.nlm.nih.gov",
+      "requested_year_range": [
+        2022,
+        2026
+      ],
+      "year_filter": "manual screening; year terms used only where present in query",
+      "result_count": null,
+      "pages_screened": 1,
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/39653846/",
+        "https://www.nature.com/articles/s43588-024-00737-x"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search; primary publisher, PMLR, OpenReview, arXiv and PubMed records",
+      "query": "\"Structure-Based Drug Design with a Deep Hierarchical Generative Model\" site:pubmed.ncbi.nlm.nih.gov",
+      "requested_year_range": [
+        2022,
+        2026
+      ],
+      "year_filter": "manual screening; year terms used only where present in query",
+      "result_count": null,
+      "pages_screened": 1,
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/39058534/",
+        "https://pubs.acs.org/doi/10.1021/acs.jcim.4c01193"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search; primary publisher, PMLR, OpenReview, arXiv and PubMed records",
+      "query": "\"ECloudGen\" site:pubmed.ncbi.nlm.nih.gov",
+      "requested_year_range": [
+        2022,
+        2026
+      ],
+      "year_filter": "manual screening; year terms used only where present in query",
+      "result_count": null,
+      "pages_screened": 1,
+      "source_urls": [
+        "https://www.nature.com/articles/s43588-025-00886-7"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search; primary publisher, PMLR, OpenReview, arXiv and PubMed records",
+      "query": "\"PocketFlow is a data-and-knowledge-driven\" \"Published\"",
+      "requested_year_range": [
+        2022,
+        2026
+      ],
+      "year_filter": "manual screening; year terms used only where present in query",
+      "result_count": null,
+      "pages_screened": 1,
+      "source_urls": [
+        "https://www.nature.com/articles/s42256-024-00808-8"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search; primary publisher, PMLR, OpenReview, arXiv and PubMed records",
+      "query": "\"ECloudGen\" \"Published\"",
+      "requested_year_range": [
+        2022,
+        2026
+      ],
+      "year_filter": "manual screening; year terms used only where present in query",
+      "result_count": null,
+      "pages_screened": 1,
+      "source_urls": [
+        "https://www.nature.com/articles/s43588-025-00886-7"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search; primary publisher, PMLR, OpenReview, arXiv and PubMed records",
+      "query": "\"TamGen\" \"2024\" Nature",
+      "requested_year_range": [
+        2022,
+        2026
+      ],
+      "year_filter": "manual screening; year terms used only where present in query",
+      "result_count": null,
+      "pages_screened": 1,
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/39472567/",
+        "https://www.nature.com/articles/s41467-024-53632-4"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search; primary publisher, PMLR, OpenReview, arXiv and PubMed records",
+      "query": "\"PFM: perturbed flow matching\"",
+      "requested_year_range": [
+        2022,
+        2026
+      ],
+      "year_filter": "manual screening; year terms used only where present in query",
+      "result_count": null,
+      "pages_screened": 1,
+      "source_urls": [
+        "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag811/9027072"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search; primary publisher, PMLR, OpenReview, arXiv and PubMed records",
+      "query": "\"SGEDiff: a subgraph-enriched diffusion model\" \"Abstract\"",
+      "requested_year_range": [
+        2022,
+        2026
+      ],
+      "year_filter": "manual screening; year terms used only where present in query",
+      "result_count": null,
+      "pages_screened": 1,
+      "source_urls": [
+        "https://link.springer.com/article/10.1186/s13321-025-01123-z"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search; primary publisher, PMLR, OpenReview, arXiv and PubMed records",
+      "query": "\"Generating 3D small binding molecules using shape-conditioned diffusion models with guidance\" \"Published\"",
+      "requested_year_range": [
+        2022,
+        2026
+      ],
+      "year_filter": "manual screening; year terms used only where present in query",
+      "result_count": null,
+      "pages_screened": 1,
+      "source_urls": [
+        "https://arxiv.org/abs/2502.06027",
+        "https://www.nature.com/articles/s42256-025-01030-w"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search; primary publisher, PMLR, OpenReview, arXiv and PubMed records",
+      "query": "\"Molecule generation for target protein binding with hierarchical consistency diffusion model\" \"2025\"",
+      "requested_year_range": [
+        2022,
+        2026
+      ],
+      "year_filter": "manual screening; year terms used only where present in query",
+      "result_count": null,
+      "pages_screened": 1,
+      "source_urls": [
+        "https://arxiv.org/abs/2503.00975",
+        "https://pubs.rsc.org/en/content/articlehtml/2025/sc/d5sc02113h"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search; primary publisher, PMLR, OpenReview, arXiv and PubMed records",
+      "query": "\"Target-aware 3D molecular generation based on guided equivariant diffusion\" \"Abstract\"",
+      "requested_year_range": [
+        2022,
+        2026
+      ],
+      "year_filter": "manual screening; year terms used only where present in query",
+      "result_count": null,
+      "pages_screened": 1,
+      "source_urls": [
+        "https://www.nature.com/articles/s41467-025-63245-0"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search; primary publisher, PMLR, OpenReview, arXiv and PubMed records",
+      "query": "\"Pocket2Mol: Efficient Molecular Sampling Based on 3D Protein Pockets\"",
+      "requested_year_range": [
+        2022,
+        2026
+      ],
+      "year_filter": "manual screening; year terms used only where present in query",
+      "result_count": null,
+      "pages_screened": 1,
+      "source_urls": [
+        "https://arxiv.org/abs/2205.07249",
+        "https://proceedings.mlr.press/v162/peng22b.html"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search; primary publisher, PMLR, OpenReview, arXiv and PubMed records",
+      "query": "\"3D Equivariant Diffusion for Target-Aware Molecule Generation and Affinity Prediction\"",
+      "requested_year_range": [
+        2022,
+        2026
+      ],
+      "year_filter": "manual screening; year terms used only where present in query",
+      "result_count": null,
+      "pages_screened": 1,
+      "source_urls": [
+        "https://arxiv.org/abs/2303.03543",
+        "https://openreview.net/forum?id=kJqXEPXMsE0"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search; primary publisher, PMLR, OpenReview, arXiv and PubMed records",
+      "query": "\"PocketFlow is\" \"Abstract\" \"chemical knowledge\"",
+      "requested_year_range": [
+        2022,
+        2026
+      ],
+      "year_filter": "manual screening; year terms used only where present in query",
+      "result_count": null,
+      "pages_screened": 1,
+      "source_urls": [
+        "https://www.nature.com/articles/s42256-024-00808-8"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search; primary publisher, PMLR, OpenReview, arXiv and PubMed records",
+      "query": "\"ECloudGen\" \"Abstract\" \"electron clouds\"",
+      "requested_year_range": [
+        2022,
+        2026
+      ],
+      "year_filter": "manual screening; year terms used only where present in query",
+      "result_count": null,
+      "pages_screened": 1,
+      "source_urls": [
+        "https://www.nature.com/articles/s43588-025-00886-7"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search; primary publisher, PMLR, OpenReview, arXiv and PubMed records",
+      "query": "\"Target-aware 3D molecular generation based on guided equivariant diffusion\" \"Recent molecular generation models\"",
+      "requested_year_range": [
+        2022,
+        2026
+      ],
+      "year_filter": "manual screening; year terms used only where present in query",
+      "result_count": null,
+      "pages_screened": 1,
+      "source_urls": [
+        "https://www.nature.com/articles/s41467-025-63245-0"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search; primary publisher, PMLR, OpenReview, arXiv and PubMed records",
+      "query": "\"Molecule generation for target protein binding with hierarchical consistency diffusion model\" \"02 September 2025\"",
+      "requested_year_range": [
+        2022,
+        2026
+      ],
+      "year_filter": "manual screening; year terms used only where present in query",
+      "result_count": null,
+      "pages_screened": 1,
+      "source_urls": [
+        "https://arxiv.org/abs/2503.00975",
+        "https://pubs.rsc.org/en/content/articlehtml/2025/sc/d5sc02113h"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search; primary publisher, PMLR, OpenReview, arXiv and PubMed records",
+      "query": "\"ECloudGen\" \"Nat Comput Sci\" \"2025\" \"2026\"",
+      "requested_year_range": [
+        2022,
+        2026
+      ],
+      "year_filter": "manual screening; year terms used only where present in query",
+      "result_count": null,
+      "pages_screened": 1,
+      "source_urls": [
+        "https://www.nature.com/articles/s43588-025-00886-7"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search; primary publisher, PMLR, OpenReview, arXiv and PubMed records",
+      "query": "\"MolCRAFT\" \"10.\" \"doi\"",
+      "requested_year_range": [
+        2022,
+        2026
+      ],
+      "year_filter": "manual screening; year terms used only where present in query",
+      "result_count": null,
+      "pages_screened": 1,
+      "source_urls": [
+        "https://arxiv.org/abs/2404.12141",
+        "https://proceedings.mlr.press/v235/qu24a.html"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search of publisher, conference and PubMed records",
+      "query": "chemical space exploration review 2024 2025 2026 molecular generative models chemical space definition",
+      "time_window": "2022-2026; emphasis 2024-2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search of publisher, conference and PubMed records",
+      "query": "Practical Molecular Optimization benchmark 2022 oracle efficiency generative molecular design",
+      "time_window": "2022-2026; emphasis 2024-2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search of publisher, conference and PubMed records",
+      "query": "2024 2025 molecular generation benchmark chemical space coverage novelty evaluation",
+      "time_window": "2022-2026; emphasis 2024-2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search of publisher, conference and PubMed records",
+      "query": "2024 2025 2026 chemical space similarity diversity #circles generative evaluation",
+      "time_window": "2022-2026; emphasis 2024-2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search of publisher, conference and PubMed records",
+      "query": "chemical space exploration review 2024 2025 2026 molecular generative evaluation",
+      "time_window": "2022-2026; emphasis 2024-2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search of publisher, conference and PubMed records",
+      "query": "molecular generation evaluation benchmark 2024 2025 2026 diversity novelty pitfalls",
+      "time_window": "2022-2026; emphasis 2024-2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search of publisher, conference and PubMed records",
+      "query": "chemical space coverage measures #Circles 2023 2024 diversity Renz Xie",
+      "time_window": "2022-2026; emphasis 2024-2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search of publisher, conference and PubMed records",
+      "query": "chemical space 2022 2023 review definitions enumeration GDB ZINC20 SAVI",
+      "time_window": "2022-2026; emphasis 2024-2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search of publisher, conference and PubMed records",
+      "query": "\"Diversity Beats Size Scaling for Chemical Language Models\"",
+      "time_window": "2022-2026; emphasis 2024-2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search of publisher, conference and PubMed records",
+      "query": "\"How Much Space Has Been Explored\" ICLR 2023",
+      "time_window": "2022-2026; emphasis 2024-2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search of publisher, conference and PubMed records",
+      "query": "\"Revisiting Target-Aware\" \"TarPass\"",
+      "time_window": "2022-2026; emphasis 2024-2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search of publisher, conference and PubMed records",
+      "query": "\"chemical space\" \"2025\" \"Sosnin\" visualization",
+      "time_window": "2022-2026; emphasis 2024-2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search of publisher, conference and PubMed records",
+      "query": "\"Approaches for chemical space analysis\" \"2022\"",
+      "time_window": "2022-2026; emphasis 2024-2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search of publisher, conference and PubMed records",
+      "query": "\"Navigating the frontier of drug-like chemical space\" 104133",
+      "time_window": "2022-2026; emphasis 2024-2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search of publisher, conference and PubMed records",
+      "query": "\"A Systematic Evaluation of Molecule Generation Models\" \"6c02405\"",
+      "time_window": "2022-2026; emphasis 2024-2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search of publisher, conference and PubMed records",
+      "query": "\"Chemical space as a unifying theme for chemistry\"",
+      "time_window": "2022-2026; emphasis 2024-2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search of publisher, conference and PubMed records",
+      "query": "\"Chemical Space Visual Navigation in the Era of Deep Learning and Big Data\"",
+      "time_window": "2022-2026; emphasis 2024-2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search of publisher, conference and PubMed records",
+      "query": "\"A data-driven generative strategy to avoid reward hacking\"",
+      "time_window": "2022-2026; emphasis 2024-2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search of publisher, conference and PubMed records",
+      "query": "\"MolScore\" \"2024\" generative molecular design",
+      "time_window": "2022-2026; emphasis 2024-2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search of publisher, conference and PubMed records",
+      "query": "\"TarPass\" \"75411\" \"Published\"",
+      "time_window": "2022-2026; emphasis 2024-2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "web search of publisher, conference and PubMed records",
+      "query": "\"Molecular deep learning at the edge of chemical space\" unfamiliarity abstract",
+      "time_window": "2022-2026; emphasis 2024-2026",
+      "result_count": null
+    },
+    {
+      "date": "2026-12-03",
+      "source": "linked primary article from MolScore page",
+      "query": "How evaluation choices distort the outcome of generative drug discovery",
+      "time_window": "2022-2026",
+      "result_count": null
+    }
   ],
-  "direct_page_checks": [
-    {"url": "https://www.nature.com/articles/s43588-025-00902-w", "outcome": "direct_open_failed_publisher_search_result_available"},
-    {"url": "https://pubs.acs.org/doi/10.1021/acs.jcim.8b00839", "outcome": "direct_open_failed_publisher_search_result_available"},
-    {"url": "https://academic.oup.com/bioinformatics/article/38/Supplement_2/ii155/6702010", "outcome": "direct_open_failed_author_repository_citation_available"},
-    {"url": "https://onlinelibrary.wiley.com/doi/10.1002/minf.70038", "outcome": "article_page_available"}
+  "verification_notes": [
+    "All records are topic-selected and checked against public primary bibliographic or abstract sources. No exhaustive systematic review or full-text evidence audit is claimed.",
+    "Direct publisher access was restricted for some pages; sources.level distinguishes indexed publisher/PubMed records from directly opened pages.",
+    "Formal publication years take precedence over preprint years. Formal online dates are null where only an arXiv submission date was verified.",
+    "Conference papers without a verified publication DOI retain null and link to their official proceedings or OpenReview page, with preprints recorded as related identifiers.",
+    "SpaceGFN is explicitly marked as a preprint. Original eight stable record IDs remain unchanged."
   ]
 }

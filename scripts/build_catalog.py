@@ -8,6 +8,7 @@ import json
 from pathlib import Path
 import re
 import sys
+import unicodedata
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -26,6 +27,16 @@ FIELDS = [
     "tags", "relevance_note", "reading_question", "sources", "metadata_verified_on",
     "reading_status", "evidence_review_status", "evidence_types", "evidence_locators",
 ]
+CSV_FIELDS = FIELDS + ["authors"]
+
+
+def normalized_title(title):
+    return "".join(character for character in unicodedata.normalize("NFKC", title).casefold()
+                   if character.isalnum())
+
+
+def source_url(paper):
+    return f"https://doi.org/{paper['doi']}" if paper["doi"] else paper["sources"][0]["url"]
 
 
 def validate(data):
@@ -34,7 +45,7 @@ def validate(data):
     dt.date.fromisoformat(data["updated_on"])
     if not isinstance(data.get("papers"), list):
         raise ValueError("papers must be a list")
-    ids, dois = set(), set()
+    ids, dois, titles = set(), set(), set()
     for p in data["papers"]:
         missing = set(FIELDS) - p.keys()
         if missing:
@@ -44,14 +55,19 @@ def validate(data):
             raise ValueError(f"Invalid or duplicate ID: {pid}")
         ids.add(pid)
         doi = p["doi"]
-        if not isinstance(doi, str) or not re.fullmatch(r"10\.\d{4,9}/\S+", doi):
-            raise ValueError(f"{pid}: invalid DOI")
-        if doi != doi.lower().strip() or doi in dois:
-            raise ValueError(f"{pid}: DOI must be normalized and unique")
-        dois.add(doi)
+        if doi is not None:
+            if not isinstance(doi, str) or not re.fullmatch(r"10\.\d{4,9}/\S+", doi):
+                raise ValueError(f"{pid}: invalid DOI")
+            if doi != doi.lower().strip() or doi in dois:
+                raise ValueError(f"{pid}: DOI must be normalized and unique")
+            dois.add(doi)
         for key in ("short_name", "title", "venue", "relevance_note", "reading_question"):
             if not isinstance(p[key], str) or not p[key].strip():
                 raise ValueError(f"{pid}: {key} must be non-empty text")
+        title = normalized_title(p["title"])
+        if not title or title in titles:
+            raise ValueError(f"{pid}: normalized title must be non-empty and unique")
+        titles.add(title)
         if type(p["year"]) is not int or not 1800 <= p["year"] <= 2100:
             raise ValueError(f"{pid}: invalid year")
         for key in ("metadata_verified_on", "online_date"):
@@ -68,6 +84,11 @@ def validate(data):
         for key in ("tags", "related_identifiers", "evidence_types", "evidence_locators"):
             if not isinstance(p[key], list) or not all(isinstance(v, str) for v in p[key]):
                 raise ValueError(f"{pid}: {key} must be a string list")
+        if doi is None and not any(identifier.strip() for identifier in p["related_identifiers"]):
+            raise ValueError(f"{pid}: a paper without a DOI needs a related identifier")
+        if "authors" in p and (not isinstance(p["authors"], list)
+                                or not all(isinstance(author, str) and author.strip() for author in p["authors"])):
+            raise ValueError(f"{pid}: authors must be a string list when supplied")
         if p["evidence_review_status"] not in ("pending", "reviewed"):
             raise ValueError(f"{pid}: invalid evidence review status")
         if not set(p["evidence_types"]) <= EVIDENCE:
@@ -89,11 +110,16 @@ def cell(value):
     return str(value).replace("|", "\\|").replace("\n", " ")
 
 
+def csv_value(value):
+    text = json.dumps(value, ensure_ascii=False) if isinstance(value, list) else str(value if value is not None else "")
+    return "'" + text if re.match(r"^\s*[=+@-]", text) else text
+
+
 def render(data):
     papers = data["papers"]
     text = [
         "# 化学空间文献目录", "",
-        f"更新：{data['updated_on']}（{data['timezone']}）。共 {len(papers)} 篇种子文献。",
+        f"更新：{data['updated_on']}（{data['timezone']}）。共收录 {len(papers)} 篇文献。",
         "", "本目录由 `data/papers.json` 生成。按一个主类登记、用多标签关联；不重复计算同一篇论文。",
         "尚未完成系统检索；所有证据类型均应以各条目核查状态为准。空证据字段表示待核查，不表示没有实验。",
         "年份按正式引用年份显示；首次在线年份不同的条目另行注明。", "",
@@ -110,17 +136,19 @@ def render(data):
             year = str(p["year"])
             if online and int(online[:4]) != p["year"]:
                 year += f"（在线 {online}）"
-            text.append(f"| {p['id']} · [{cell(p['short_name'])}](https://doi.org/{p['doi']}) | {year} · {cell(p['venue'])} | {cell(p['relevance_note'])} | {READING[p['reading_status']]}；证据{'待复核' if p['evidence_review_status'] == 'pending' else '已复核'} |")
+            publication = " · **预印本**" if p["publication_status"] == "preprint" else ""
+            text.append(f"| {p['id']} · [{cell(p['short_name'])}]({source_url(p)}) | {year} · {cell(p['venue'])}{publication} | {cell(p['relevance_note'])} | {READING[p['reading_status']]}；证据{'待复核' if p['evidence_review_status'] == 'pending' else '已复核'} |")
         text.append("")
         for p in group:
             text += [f"### {p['id']} · {p['short_name']}", "", f"**题名：** {p['title']}", "",
+                     f"**发表状态：** {'预印本（未经同行评议）' if p['publication_status'] == 'preprint' else '正式发表'}", "",
                      f"**标签：** {', '.join(p['tags'])}", "", f"**精读问题：** {p['reading_question']}", "",
                      "**核查来源：** " + "；".join(f"[{source['level']}]({source['url']})" for source in p["sources"]), ""]
     stream = io.StringIO(newline="")
-    writer = csv.DictWriter(stream, fieldnames=FIELDS, lineterminator="\n")
+    writer = csv.DictWriter(stream, fieldnames=CSV_FIELDS, lineterminator="\n")
     writer.writeheader()
     for paper in sorted(papers, key=lambda p: p["id"]):
-        writer.writerow({k: json.dumps(v, ensure_ascii=False) if isinstance(v, list) else v for k, v in paper.items() if k in FIELDS})
+        writer.writerow({key: csv_value(paper.get(key)) for key in CSV_FIELDS})
     return {ROOT / "docs/PAPERS.md": "\n".join(text), ROOT / "data/papers.csv": stream.getvalue()}
 
 

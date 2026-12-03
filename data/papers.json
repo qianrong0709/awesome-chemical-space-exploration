@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated_on": "2026-12-03",
   "timezone": "Asia/Shanghai",
-  "scope_status": "draft",
+  "scope_status": "curated",
   "categories": {
     "space_foundations": "空间定义与边界",
     "representation_latent": "表示与潜空间",
@@ -24,10 +24,20 @@
       "doi": "10.1021/acscentsci.7b00572",
       "related_identifiers": [],
       "primary_category": "representation_latent",
-      "tags": ["VAE", "SMILES", "latent-optimization", "foundational"],
+      "tags": [
+        "VAE",
+        "SMILES",
+        "latent-optimization",
+        "foundational"
+      ],
       "relevance_note": "用分子编码、潜变量操作和解码建立连续空间探索的基础阅读入口。",
       "reading_question": "表示距离、无效解码与性质预测器分别怎样限制潜空间优化？",
-      "sources": [{"url": "https://pubs.acs.org/doi/10.1021/acscentsci.7b00572", "level": "publisher_search_result"}],
+      "sources": [
+        {
+          "url": "https://pubs.acs.org/doi/10.1021/acscentsci.7b00572",
+          "level": "publisher_search_result"
+        }
+      ],
       "metadata_verified_on": "2026-12-03",
       "reading_status": "abstract_checked",
       "evidence_review_status": "pending",
@@ -43,12 +53,24 @@
       "venue": "Journal of Chemical Information and Modeling",
       "publication_status": "published",
       "doi": "10.1021/acs.jcim.8b00839",
-      "related_identifiers": ["arxiv:1811.09621"],
+      "related_identifiers": [
+        "arxiv:1811.09621"
+      ],
       "primary_category": "evaluation_reliability",
-      "tags": ["benchmark", "distribution-learning", "goal-directed", "multi-objective"],
+      "tags": [
+        "benchmark",
+        "distribution-learning",
+        "goal-directed",
+        "multi-objective"
+      ],
       "relevance_note": "为分布学习、目标导向优化与传统搜索基线提供标准化评价入口。",
       "reading_question": "基准分数能说明哪些探索能力，又遗漏了哪些预算、合成与功能问题？",
-      "sources": [{"url": "https://pubs.acs.org/doi/10.1021/acs.jcim.8b00839", "level": "publisher_search_result"}],
+      "sources": [
+        {
+          "url": "https://pubs.acs.org/doi/10.1021/acs.jcim.8b00839",
+          "level": "publisher_search_result"
+        }
+      ],
       "metadata_verified_on": "2026-12-03",
       "reading_status": "abstract_checked",
       "evidence_review_status": "pending",
@@ -64,12 +86,28 @@
       "venue": "Chemical Science",
       "publication_status": "published",
       "doi": "10.1039/d0sc06805e",
-      "related_identifiers": ["arxiv:2012.07127"],
+      "related_identifiers": [
+        "arxiv:2012.07127"
+      ],
       "primary_category": "feedback_search",
-      "tags": ["active-learning", "Bayesian-optimization", "library-screening", "docking-oracle"],
+      "tags": [
+        "active-learning",
+        "Bayesian-optimization",
+        "library-screening",
+        "docking-oracle"
+      ],
       "relevance_note": "提供在固定候选库中按批次选样、评价并更新代理模型的对照路线。",
       "reading_question": "调用预算与批次策略如何比较？计算评分反馈与真实活性反馈有什么证据差别？",
-      "sources": [{"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8188596/", "level": "article_page"}, {"url": "https://arxiv.org/abs/2012.07127", "level": "abstract_page"}],
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8188596/",
+          "level": "article_page"
+        },
+        {
+          "url": "https://arxiv.org/abs/2012.07127",
+          "level": "abstract_page"
+        }
+      ],
       "metadata_verified_on": "2026-12-03",
       "reading_status": "abstract_checked",
       "evidence_review_status": "pending",
@@ -87,10 +125,20 @@
       "doi": "10.1093/bioinformatics/btac482",
       "related_identifiers": [],
       "primary_category": "target_conditioning",
-      "tags": ["protein-sequence", "encoder-decoder", "chemical-language-model", "target-conditioned"],
+      "tags": [
+        "protein-sequence",
+        "encoder-decoder",
+        "chemical-language-model",
+        "target-conditioned"
+      ],
       "relevance_note": "作为蛋白表示条件化分子解码的代表性入口，便于与共享空间和潜变量映射路线对照。",
       "reading_question": "条件信号怎样进入解码器？评价是否证明模型真正利用了靶点信息？",
-      "sources": [{"url": "https://github.com/boun-tabi/biochemical-lms-for-drug-design", "level": "author_repository"}],
+      "sources": [
+        {
+          "url": "https://github.com/boun-tabi/biochemical-lms-for-drug-design",
+          "level": "author_repository"
+        }
+      ],
       "metadata_verified_on": "2026-12-03",
       "reading_status": "metadata_only",
       "evidence_review_status": "pending",
@@ -108,10 +156,20 @@
       "doi": "10.1038/s42004-025-01686-w",
       "related_identifiers": [],
       "primary_category": "generation_navigation",
-      "tags": ["chemical-language-model", "transfer-learning", "sampling", "macrocycle"],
+      "tags": [
+        "chemical-language-model",
+        "transfer-learning",
+        "sampling",
+        "macrocycle"
+      ],
       "relevance_note": "以领域适配和采样策略为切入点，讨论生成语言模型如何改变结构探索范围。",
       "reading_question": "怎样分别衡量领域适配、新颖性和功能结果？方法对其他小分子类别的适用性需哪些证据？",
-      "sources": [{"url": "https://www.nature.com/articles/s42004-025-01686-w", "level": "publisher_search_result"}],
+      "sources": [
+        {
+          "url": "https://www.nature.com/articles/s42004-025-01686-w",
+          "level": "publisher_search_result"
+        }
+      ],
       "metadata_verified_on": "2026-12-03",
       "reading_status": "abstract_checked",
       "evidence_review_status": "pending",
@@ -127,12 +185,25 @@
       "venue": "Proceedings of the National Academy of Sciences",
       "publication_status": "published",
       "doi": "10.1073/pnas.2415665122",
-      "related_identifiers": ["pmid:41052333", "pmcid:PMC12541314"],
+      "related_identifiers": [
+        "pmid:41052333",
+        "pmcid:PMC12541314"
+      ],
       "primary_category": "synthesis_constraints",
-      "tags": ["synthetic-pathways", "building-blocks", "local-search", "global-search"],
+      "tags": [
+        "synthetic-pathways",
+        "building-blocks",
+        "local-search",
+        "global-search"
+      ],
       "relevance_note": "以生成合成路径来讨论反应定义空间中的局部类似物探索和全局目标优化。",
       "reading_question": "反应规则允许的空间与模型实际可达空间有多大差距？规划可行性与实验成功如何区分？",
-      "sources": [{"url": "https://pubmed.ncbi.nlm.nih.gov/41052333/", "level": "abstract_page"}],
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41052333/",
+          "level": "abstract_page"
+        }
+      ],
       "metadata_verified_on": "2026-12-03",
       "reading_status": "abstract_checked",
       "evidence_review_status": "pending",
@@ -150,10 +221,20 @@
       "doi": "10.1002/minf.70038",
       "related_identifiers": [],
       "primary_category": "target_conditioning",
-      "tags": ["protein-sequence", "contrastive-learning", "shared-space", "latent-optimization"],
+      "tags": [
+        "protein-sequence",
+        "contrastive-learning",
+        "shared-space",
+        "latent-optimization"
+      ],
       "relevance_note": "将蛋白–分子对比对齐和分子潜变量优化结合，适合比较条件解码与共享空间导航。",
       "reading_question": "对齐空间与可解码潜变量如何连接？优化潜变量是否更新模型？应怎样验证靶点特异性？",
-      "sources": [{"url": "https://onlinelibrary.wiley.com/doi/10.1002/minf.70038", "level": "article_page"}],
+      "sources": [
+        {
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/minf.70038",
+          "level": "article_page"
+        }
+      ],
       "metadata_verified_on": "2026-12-03",
       "reading_status": "abstract_checked",
       "evidence_review_status": "pending",
@@ -171,15 +252,2403 @@
       "doi": "10.1038/s43588-025-00902-w",
       "related_identifiers": [],
       "primary_category": "generation_navigation",
-      "tags": ["GFlowNet", "synthesis-aware", "multifidelity", "coverage"],
+      "tags": [
+        "GFlowNet",
+        "synthesis-aware",
+        "multifidelity",
+        "coverage"
+      ],
       "relevance_note": "连接反应式候选构建、策略学习、多精度评价与化学空间覆盖指标。",
       "reading_question": "#Circles 的表征和阈值是什么？探索覆盖和评价成本如何在同一预算下比较？",
-      "sources": [{"url": "https://www.nature.com/articles/s43588-025-00902-w", "level": "publisher_search_result"}],
+      "sources": [
+        {
+          "url": "https://www.nature.com/articles/s43588-025-00902-w",
+          "level": "publisher_search_result"
+        }
+      ],
       "metadata_verified_on": "2026-12-03",
       "reading_status": "abstract_checked",
       "evidence_review_status": "pending",
       "evidence_types": [],
       "evidence_locators": []
+    },
+    {
+      "short_name": "ChemBang",
+      "title": "ChemBang: Expanding the Chemical Space Around Small Molecules",
+      "year": 2026,
+      "online_date": "2026-04-29",
+      "venue": "Molecular Informatics",
+      "publication_status": "published",
+      "doi": "10.1002/minf.70036",
+      "related_identifiers": [
+        "pmid:42057571",
+        "pmcid:PMC13129508"
+      ],
+      "primary_category": "synthesis_constraints",
+      "tags": [
+        "matched-molecular-pairs",
+        "chemical-transformations",
+        "local-expansion",
+        "scaffold-editing"
+      ],
+      "relevance_note": "从已合成分子的匹配分子对中提取变换，以取代基、环系替换和扩环逐步扩展种子周围的结构空间。",
+      "reading_question": "变换提取所用目录会带来怎样的空间偏向？常见变换和可购性指标能支持多强的可合成性判断？",
+      "sources": [
+        {
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/minf.70036",
+          "level": "publisher_search_result"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "id": "CS-0009"
+    },
+    {
+      "short_name": "Chemical-space visualization survey",
+      "title": "Chemical space visualization at scale: a survey of end-to-end pipelines and dataset-size archetypes",
+      "year": 2026,
+      "online_date": "2026-06-02",
+      "venue": "Journal of Cheminformatics",
+      "publication_status": "published",
+      "doi": "10.1186/s13321-026-01223-4",
+      "related_identifiers": [
+        "pmid:42231476",
+        "pmcid:PMC13450572"
+      ],
+      "primary_category": "space_foundations",
+      "tags": [
+        "review",
+        "visualization",
+        "scalability",
+        "clustering"
+      ],
+      "relevance_note": "把特征化、降维、聚类和评价连接成完整流程，比较不同库规模下的空间可视化方案。",
+      "reading_question": "超大规模地图如何同时验证邻域保真、结构意义和计算成本？",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13450572/",
+          "level": "article_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "authors": [
+        "Maha M AlShammari",
+        "Moayad Alnammi",
+        "Moataz Ahmed"
+      ],
+      "id": "CS-0010"
+    },
+    {
+      "short_name": "COMPRESS",
+      "title": "Building a Physically Interpretable Compressed Chemical Space via Grid-Based Optimization",
+      "year": 2026,
+      "online_date": "2026-10-16",
+      "venue": "Journal of Chemical Information and Modeling",
+      "publication_status": "published",
+      "doi": "10.1021/acs.jcim.6c01542",
+      "related_identifiers": [
+        "pmid:42929592",
+        "pmcid:PMC13715499"
+      ],
+      "primary_category": "representation_latent",
+      "tags": [
+        "interpretable-representation",
+        "molecular-fields",
+        "compressed-space",
+        "decoder"
+      ],
+      "relevance_note": "以具有物理含义的空间位点压缩分子相互作用场，并通过解码研究位点编辑与结构变化的联系。",
+      "reading_question": "压缩程度怎样影响相互作用信息？在压缩表示中编辑电荷、尺寸或位点后，解码可靠性怎样变化？",
+      "sources": [
+        {
+          "url": "https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c01542/5452349/Building-a-Physically-Interpretable-Compressed",
+          "level": "article_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "authors": [
+        "Seungmin Yoon",
+        "Alex Dickson"
+      ],
+      "id": "CS-0011"
+    },
+    {
+      "short_name": "Diversity vs. scaling",
+      "title": "Diversity Beats Size Scaling for Chemical Language Models",
+      "year": 2026,
+      "online_date": "2026-08-04",
+      "venue": "npj Drug Discovery",
+      "publication_status": "published",
+      "doi": "10.1038/s44386-026-00056-3",
+      "related_identifiers": [
+        "pmid:42552350",
+        "pmcid:PMC13439062"
+      ],
+      "primary_category": "evaluation_reliability",
+      "tags": [
+        "data-curation",
+        "diversity",
+        "scaling",
+        "chemical-language-model"
+      ],
+      "relevance_note": "比较模型扩容、数据扩容和训练集多样化对命中生成与结构多样性的影响。",
+      "reading_question": "如何控制训练对数量和采样预算，才能分离数据多样性与模型规模的贡献？",
+      "sources": [
+        {
+          "url": "https://www.nature.com/articles/s44386-026-00056-3",
+          "level": "publisher_search_result"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "authors": [
+        "Borja Medina",
+        "Alessandro Tibo",
+        "Jiazhen He",
+        "Jon Paul Janet",
+        "Nicklas Österbacka"
+      ],
+      "id": "CS-0012"
+    },
+    {
+      "short_name": "FlowMol3",
+      "title": "FlowMol3: flow matching for 3D de novo small-molecule generation",
+      "year": 2026,
+      "online_date": "2026-04-07",
+      "venue": "Digital Discovery",
+      "publication_status": "published",
+      "doi": "10.1039/d5dd00363f",
+      "related_identifiers": [],
+      "primary_category": "generation_navigation",
+      "tags": [
+        "flow-matching",
+        "3D-generation",
+        "multimodal",
+        "chemical-validity"
+      ],
+      "relevance_note": "在原子级联合分布上使用多模态流匹配，便于考察三维候选生成在化学、几何与分布层面的质量。",
+      "reading_question": "结构有效、环系分布和几何可接受性是否一致？高有效率能否转化为更广且可用的化学空间采样？",
+      "sources": [
+        {
+          "url": "https://pubs.rsc.org/en/content/articlehtml/2026/dd/d5dd00363f",
+          "level": "article_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "authors": [
+        "Ian Dunn",
+        "David R. Koes"
+      ],
+      "id": "CS-0013"
+    },
+    {
+      "short_name": "HME",
+      "title": "Navigating chemical-linguistic sharing space with heterogeneous molecular encoding",
+      "year": 2026,
+      "online_date": "2026-07-10",
+      "venue": "Nature Communications",
+      "publication_status": "published",
+      "doi": "10.1038/s41467-026-74666-w",
+      "related_identifiers": [
+        "pmid:42431910",
+        "pmcid:PMC13482991",
+        "arxiv:2412.20888"
+      ],
+      "primary_category": "representation_latent",
+      "tags": [
+        "multimodal",
+        "chemical-language-model",
+        "fragment-blueprint",
+        "conditional-generation"
+      ],
+      "relevance_note": "融合序列、拓扑、几何与片段表示，将自然语言条件与分子结构导航连接起来。",
+      "reading_question": "不同模态如何对齐到可生成表示？片段蓝图在多条件组合和未见任务中是否保持结构控制？",
+      "sources": [
+        {
+          "url": "https://www.nature.com/articles/s41467-026-74666-w",
+          "level": "article_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "authors": [
+        "Liuzhenghao Lv",
+        "Hao Li",
+        "Yu Wang",
+        "Zijun Chen",
+        "Zhiyuan Yan",
+        "Zongying Lin",
+        "Yuyang Liu",
+        "Li Yuan",
+        "Yonghong Tian"
+      ],
+      "id": "CS-0014"
+    },
+    {
+      "short_name": "Molecule-generation evaluation review",
+      "title": "A Systematic Evaluation of Molecule Generation Models for De Novo Drug Design: From Benchmarks to Practical Insights",
+      "year": 2026,
+      "online_date": "2026-09-21",
+      "venue": "Journal of Chemical Information and Modeling",
+      "publication_status": "published",
+      "doi": "10.1021/acs.jcim.6c02405",
+      "related_identifiers": [],
+      "primary_category": "evaluation_reliability",
+      "tags": [
+        "review",
+        "benchmark",
+        "molecular-generation",
+        "evaluation"
+      ],
+      "relevance_note": "整合生成架构、通用与口袋条件任务及常用基准，作为整理比较维度的综述入口。",
+      "reading_question": "各论文报告的成绩是否使用同一数据、采样和评价条件，哪些差异应避免直接横比？",
+      "sources": [
+        {
+          "url": "https://pubs.acs.org/doi/10.1021/acs.jcim.6c02405",
+          "level": "publisher_search_result"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "authors": [
+        "Xinrui Xu",
+        "Xueer Wang",
+        "Dan Luo",
+        "Sisi Yuan",
+        "Xuan Lin"
+      ],
+      "id": "CS-0015"
+    },
+    {
+      "short_name": "MolGenBench",
+      "title": "Evaluating generative models for structure-based drug discovery from de novo design to lead optimization",
+      "year": 2026,
+      "online_date": "2026-10-01",
+      "venue": "Nature Communications",
+      "publication_status": "published",
+      "doi": "10.1038/s41467-026-78105-8",
+      "related_identifiers": [],
+      "primary_category": "evaluation_reliability",
+      "tags": [
+        "benchmark",
+        "target-awareness",
+        "bioactive-space",
+        "lead-optimization"
+      ],
+      "relevance_note": "结合从头生成和命中到先导优化，评价靶点相关活性空间的覆盖、泛化与结构风险。",
+      "reading_question": "已知活性分子的重发现、未见靶点测试和结构合理性分别能支持哪些探索结论？",
+      "sources": [
+        {
+          "url": "https://www.nature.com/articles/s41467-026-78105-8",
+          "level": "publisher_search_result"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "authors": [],
+      "id": "CS-0016"
+    },
+    {
+      "short_name": "Multi-objective generative chemistry",
+      "title": "Multi-objective optimization in the context of generative chemistry",
+      "year": 2026,
+      "online_date": "2026-09-02",
+      "venue": "Nature Communications",
+      "publication_status": "published",
+      "doi": "10.1038/s41467-026-77324-3",
+      "related_identifiers": [],
+      "primary_category": "space_foundations",
+      "tags": [
+        "perspective",
+        "multi-objective",
+        "Pareto",
+        "DMTA"
+      ],
+      "relevance_note": "从药物发现流程讨论目标设定、权衡和评价如何塑造生成探索。",
+      "reading_question": "加权打分、约束和Pareto前沿分别会把搜索引向哪些区域？",
+      "sources": [
+        {
+          "url": "https://www.nature.com/articles/s41467-026-77324-3",
+          "level": "article_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "authors": [
+        "Paula Torren-Peraire",
+        "Nadine Schneider",
+        "Raquel Rodríguez-Pérez",
+        "Robin A. Fairhurst",
+        "Jessica Lanini"
+      ],
+      "id": "CS-0017"
+    },
+    {
+      "short_name": "PFM",
+      "title": "PFM: perturbed flow matching for structure-based drug design",
+      "year": 2026,
+      "online_date": "2026-11-10",
+      "venue": "Bioinformatics",
+      "publication_status": "published",
+      "doi": "10.1093/bioinformatics/btag811",
+      "related_identifiers": [
+        "biorxiv:2026.07.11.737913"
+      ],
+      "primary_category": "target_conditioning",
+      "tags": [
+        "protein-pocket",
+        "flow-matching",
+        "conditional-path",
+        "classifier-free-guidance"
+      ],
+      "relevance_note": "把口袋信息及原子类型–坐标耦合纳入扰动条件路径，提供条件概率路径设计的探索实例。",
+      "reading_question": "路径设计、引导强度与采样步数分别怎样影响候选质量、覆盖度和计算预算？",
+      "sources": [
+        {
+          "url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag811/9027072",
+          "level": "publisher_search_result"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "id": "CS-0018"
+    },
+    {
+      "short_name": "PrexSyn",
+      "title": "Efficient and Programmable Exploration of Synthesizable Chemical Space",
+      "year": 2026,
+      "online_date": null,
+      "venue": "Transactions on Machine Learning Research",
+      "publication_status": "published",
+      "doi": null,
+      "related_identifiers": [
+        "arxiv:2512.00384",
+        "openreview:xDlIer2UnI"
+      ],
+      "primary_category": "synthesis_constraints",
+      "tags": [
+        "decoder-only-transformer",
+        "property-queries",
+        "synthetic-pathways",
+        "space-coverage"
+      ],
+      "relevance_note": "以大规模合成路径数据学习性质与路径的映射，通过组合性质查询控制可达分子的采样与优化。",
+      "reading_question": "逻辑组合的性质查询如何改变可达空间覆盖？高路径重建率是否等同于实验可合成性？",
+      "sources": [
+        {
+          "url": "https://openreview.net/forum?id=xDlIer2UnI",
+          "level": "conference_search_result"
+        },
+        {
+          "url": "https://openreview.net/pdf/ad1b83a754e8d3fc2e62abb280e560f2b1bc58b1.pdf",
+          "level": "publisher_search_result"
+        },
+        {
+          "url": "https://arxiv.org/abs/2512.00384",
+          "level": "abstract_page"
+        },
+        {
+          "url": "https://luost.me/publications",
+          "level": "author_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "id": "CS-0019"
+    },
+    {
+      "short_name": "SmileyLlama",
+      "title": "SmileyLlama: modifying large language models for directed chemical space exploration",
+      "year": 2026,
+      "online_date": "2026-05-11",
+      "venue": "Nature Computational Science",
+      "publication_status": "published",
+      "doi": "10.1038/s43588-026-00986-y",
+      "related_identifiers": [],
+      "primary_category": "generation_navigation",
+      "tags": [
+        "chemical-language-model",
+        "instruction-tuning",
+        "preference-optimization",
+        "directed-exploration"
+      ],
+      "relevance_note": "将通用语言模型适配为可直接生成分子字符串的化学模型，连接提示条件、偏好优化与定向探索。",
+      "reading_question": "提示遵循与结构新颖性怎样同时评价？语言能力保留、化学适配和后续优化各自贡献多少？",
+      "sources": [
+        {
+          "url": "https://www.nature.com/articles/s43588-026-00986-y",
+          "level": "article_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "authors": [
+        "Joseph M. Cavanagh",
+        "Kunyang Sun",
+        "Andrew Gritsevskiy",
+        "Dorian Bagni",
+        "Yingze Wang",
+        "Thomas D. Bannister",
+        "Teresa Head-Gordon"
+      ],
+      "id": "CS-0020"
+    },
+    {
+      "short_name": "SpaceGFN",
+      "title": "Designing the Haystack: Programmable Chemical Space for Generative Molecular Discovery",
+      "year": 2026,
+      "online_date": "2026-02-28",
+      "venue": "arXiv",
+      "publication_status": "preprint",
+      "doi": null,
+      "related_identifiers": [
+        "arxiv:2603.00614"
+      ],
+      "primary_category": "synthesis_constraints",
+      "tags": [
+        "GFlowNet",
+        "programmable-space",
+        "reaction-consistent-editing",
+        "building-blocks"
+      ],
+      "relevance_note": "将空间定义与采样分开，由用户指定砌块和反应，再在定义好的结构宇宙中进行性质偏置采样和局部编辑。",
+      "reading_question": "可编程空间引入的化学先验如何改变覆盖和偏差？不同宇宙中的优化分数能否直接比较？",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2603.00614",
+          "level": "abstract_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "id": "CS-0021"
+    },
+    {
+      "short_name": "SyntheMol-RL",
+      "title": "SyntheMol-RL: a flexible reinforcement learning framework for designing easily synthesizable antibiotics",
+      "year": 2026,
+      "online_date": "2026-04-23",
+      "venue": "Molecular Systems Biology",
+      "publication_status": "published",
+      "doi": "10.1038/s44320-026-00206-9",
+      "related_identifiers": [
+        "pmid:42026234",
+        "pmcid:PMC13230741"
+      ],
+      "primary_category": "synthesis_constraints",
+      "tags": [
+        "reinforcement-learning",
+        "multi-objective",
+        "antibiotics",
+        "experimental-validation"
+      ],
+      "relevance_note": "把反应空间中的砌块选择改为强化学习，联合抗菌活性与溶解度目标，并衔接候选合成和实验测试。",
+      "reading_question": "与树搜索和虚拟筛选相比，优势来自策略泛化、目标权重还是后处理？不同阶段的实验分母是什么？",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42026234/",
+          "level": "abstract_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "id": "CS-0022"
+    },
+    {
+      "short_name": "SynthSense",
+      "title": "Synthesizability via reward engineering: expanding generative molecular design into synthetic space",
+      "year": 2026,
+      "online_date": "2026-04-07",
+      "venue": "Chemical Science",
+      "publication_status": "published",
+      "doi": "10.1039/d5sc09263a",
+      "related_identifiers": [
+        "pmid:41953480",
+        "pmcid:PMC13054889",
+        "doi:10.26434/chemrxiv-2025-jdcsr"
+      ],
+      "primary_category": "synthesis_constraints",
+      "tags": [
+        "retrosynthetic-feedback",
+        "reward-engineering",
+        "route-coherence",
+        "parallel-synthesis"
+      ],
+      "relevance_note": "用逆合成反馈设计分子级与批次级奖励，把可用原料、偏好反应和路线一致性纳入生成优化。",
+      "reading_question": "奖励共同合成路线会不会导致过度开发少数化学型？虚拟并行合成板覆盖与实际合成成功如何对照？",
+      "sources": [
+        {
+          "url": "https://pubs.rsc.org/en/content/articlehtml/2026/sc/d5sc09263a",
+          "level": "publisher_search_result"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41953480/",
+          "level": "publisher_search_result"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "id": "CS-0023"
+    },
+    {
+      "short_name": "TarPass",
+      "title": "Revisiting Target-Aware de novo Molecular Generation with TarPass: Between Rational Design and Texas Sharpshooter",
+      "year": 2026,
+      "online_date": "2026-04-22",
+      "venue": "Advanced Science",
+      "publication_status": "published",
+      "doi": "10.1002/advs.75411",
+      "related_identifiers": [
+        "pmid:42018135",
+        "pmcid:PMC13335704"
+      ],
+      "primary_category": "evaluation_reliability",
+      "tags": [
+        "benchmark",
+        "target-specificity",
+        "protein-ligand-interactions",
+        "drug-likeness"
+      ],
+      "relevance_note": "以靶点关键相互作用和活性分子参照检验生成器是否利用了靶点信息。",
+      "reading_question": "与随机采样和非条件模型比较时，靶点特异性、可合成性与类药性是否同步改善？",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42018135/",
+          "level": "abstract_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "authors": [
+        "Rui Qin",
+        "Zijie Chen",
+        "Yurong Li",
+        "Meijing Fang",
+        "Longji Shen",
+        "Yilong Su",
+        "Odin Zhang",
+        "Qinghan Wang",
+        "Qun Su",
+        "Jike Wang",
+        "Tingjun Hou",
+        "Yu Kang"
+      ],
+      "id": "CS-0024"
+    },
+    {
+      "short_name": "Unfamiliarity / JMM",
+      "title": "Molecular deep learning at the edge of chemical space",
+      "year": 2026,
+      "online_date": "2026-04-22",
+      "venue": "Nature Machine Intelligence",
+      "publication_status": "published",
+      "doi": "10.1038/s42256-026-01216-w",
+      "related_identifiers": [
+        "pmid:42037759",
+        "pmcid:PMC13109061"
+      ],
+      "primary_category": "evaluation_reliability",
+      "tags": [
+        "out-of-distribution",
+        "reconstruction",
+        "uncertainty",
+        "library-screening"
+      ],
+      "relevance_note": "以联合重构和性质预测估计分布偏移，并连接新颖候选的可靠筛选。",
+      "reading_question": "重构误差、嵌入距离与预测不确定性如何影响训练空间边缘的候选优先级？",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42037759/",
+          "level": "pubmed_search_result"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "authors": [
+        "Derek van Tilborg",
+        "Luke Rossen",
+        "Francesca Grisoni"
+      ],
+      "id": "CS-0025"
+    },
+    {
+      "short_name": "AMDiff",
+      "title": "Molecule generation for target protein binding with hierarchical consistency diffusion model",
+      "year": 2025,
+      "online_date": "2025-09-02",
+      "venue": "Chemical Science",
+      "publication_status": "published",
+      "doi": "10.1039/d5sc02113h",
+      "related_identifiers": [
+        "arxiv:2503.00975",
+        "pmcid:PMC12418249"
+      ],
+      "primary_category": "target_conditioning",
+      "tags": [
+        "protein-pocket",
+        "atom-motif",
+        "hierarchical-diffusion",
+        "classifier-free-guidance"
+      ],
+      "relevance_note": "通过原子与基元双视图的一致性学习组织口袋条件生成，便于分析结构粒度对探索的影响。",
+      "reading_question": "基元词表与原子级生成如何共同约束新骨架，未见靶点上的表现应怎样验证？",
+      "sources": [
+        {
+          "url": "https://pubs.rsc.org/en/content/articlehtml/2025/sc/d5sc02113h",
+          "level": "publisher_search_result"
+        },
+        {
+          "url": "https://arxiv.org/abs/2503.00975",
+          "level": "abstract_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "authors": [
+        "Guanlue Li",
+        "Chenran Jiang",
+        "Ziqi Gao",
+        "Yu Liu",
+        "Chenyang Liu",
+        "Jiean Chen",
+        "Yong Huang",
+        "Jia Li"
+      ],
+      "id": "CS-0026"
+    },
+    {
+      "short_name": "Chemical space · Reymond",
+      "title": "Chemical space as a unifying theme for chemistry",
+      "year": 2025,
+      "online_date": "2025-01-16",
+      "venue": "Journal of Cheminformatics",
+      "publication_status": "published",
+      "doi": "10.1186/s13321-025-00954-0",
+      "related_identifiers": [],
+      "primary_category": "space_foundations",
+      "tags": [
+        "perspective",
+        "chemical-space",
+        "similarity",
+        "chemical-map"
+      ],
+      "relevance_note": "从分子相似性和跨领域地图出发，梳理化学空间的定义及表示依赖。",
+      "reading_question": "把结构集合、数值描述符空间和二维地图称为化学空间时，分别隐含了什么边界？",
+      "sources": [
+        {
+          "url": "https://link.springer.com/article/10.1186/s13321-025-00954-0",
+          "level": "article_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "authors": [
+        "Jean-Louis Reymond"
+      ],
+      "id": "CS-0027"
+    },
+    {
+      "short_name": "DiffGui",
+      "title": "Target-aware 3D molecular generation based on guided equivariant diffusion",
+      "year": 2025,
+      "online_date": "2025-08-25",
+      "venue": "Nature Communications",
+      "publication_status": "published",
+      "doi": "10.1038/s41467-025-63245-0",
+      "related_identifiers": [
+        "pmcid:PMC12379259"
+      ],
+      "primary_category": "target_conditioning",
+      "tags": [
+        "protein-pocket",
+        "guided-diffusion",
+        "bond-diffusion",
+        "multi-property-guidance"
+      ],
+      "relevance_note": "把原子与化学键扩散同性质引导结合，用于口袋条件生成和片段驱动的先导优化。",
+      "reading_question": "性质引导与口袋约束是否产生相互冲突，如何区分计算评分提升与实验活性改善？",
+      "sources": [
+        {
+          "url": "https://www.nature.com/articles/s41467-025-63245-0",
+          "level": "publisher_search_result"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "id": "CS-0028"
+    },
+    {
+      "short_name": "DiffSMol",
+      "title": "Generating 3D small binding molecules using shape-conditioned diffusion models with guidance",
+      "year": 2025,
+      "online_date": "2025-05-12",
+      "venue": "Nature Machine Intelligence",
+      "publication_status": "published",
+      "doi": "10.1038/s42256-025-01030-w",
+      "related_identifiers": [
+        "arxiv:2502.06027"
+      ],
+      "primary_category": "target_conditioning",
+      "tags": [
+        "shape-conditioned",
+        "protein-pocket-guidance",
+        "diffusion",
+        "scaffold-hopping"
+      ],
+      "relevance_note": "结合配体形状表示、形状引导与口袋引导，探索保留几何特征而改变分子图的设计空间。",
+      "reading_question": "形状相似性与口袋引导如何平衡，新的分子图是否仍保留关键结合特征？",
+      "sources": [
+        {
+          "url": "https://www.nature.com/articles/s42256-025-01030-w",
+          "level": "publisher_search_result"
+        },
+        {
+          "url": "https://arxiv.org/abs/2502.06027",
+          "level": "abstract_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "authors": [
+        "Ziqi Chen",
+        "Bo Peng",
+        "Tianhua Zhai",
+        "Daniel Adu-Ampratwum",
+        "Xia Ning"
+      ],
+      "id": "CS-0029"
+    },
+    {
+      "short_name": "DyRAMO",
+      "title": "A data-driven generative strategy to avoid reward hacking in multi-objective molecular design",
+      "year": 2025,
+      "online_date": "2025-03-11",
+      "venue": "Nature Communications",
+      "publication_status": "published",
+      "doi": "10.1038/s41467-025-57582-3",
+      "related_identifiers": [
+        "pmcid:PMC11897179"
+      ],
+      "primary_category": "evaluation_reliability",
+      "tags": [
+        "reward-hacking",
+        "applicability-domain",
+        "multi-objective",
+        "Bayesian-optimization"
+      ],
+      "relevance_note": "将多个性质模型的适用域与多目标设计连接，讨论预测可靠性如何约束探索。",
+      "reading_question": "适用域阈值调整会怎样改变可达空间，代理分数改善是否对应可信的性质改进？",
+      "sources": [
+        {
+          "url": "https://www.nature.com/articles/s41467-025-57582-3",
+          "level": "publisher_search_result"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "authors": [
+        "Tatsuya Yoshizawa",
+        "Shoichi Ishida",
+        "Tomohiro Sato",
+        "Masateru Ohta",
+        "Teruki Honma",
+        "Kei Terayama"
+      ],
+      "id": "CS-0030"
+    },
+    {
+      "short_name": "ECloudGen",
+      "title": "ECloudGen: leveraging electron clouds as a latent variable to scale up structure-based molecular design",
+      "year": 2025,
+      "online_date": "2025-10-15",
+      "venue": "Nature Computational Science",
+      "publication_status": "published",
+      "doi": "10.1038/s43588-025-00886-7",
+      "related_identifiers": [],
+      "primary_category": "target_conditioning",
+      "tags": [
+        "electron-cloud",
+        "latent-diffusion",
+        "contrastive-learning",
+        "protein-pocket"
+      ],
+      "relevance_note": "以电子云作为潜变量连接配体数据与蛋白–配体复合物数据，讨论扩大靶点条件化学空间的途径。",
+      "reading_question": "潜变量结构化是否带来可解码的新空间覆盖，电子云表示如何传递口袋相关信息？",
+      "sources": [
+        {
+          "url": "https://www.nature.com/articles/s43588-025-00886-7",
+          "level": "publisher_search_result"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "id": "CS-0031"
+    },
+    {
+      "short_name": "Evaluation choices",
+      "title": "How evaluation choices distort the outcome of generative drug discovery",
+      "year": 2025,
+      "online_date": "2025-11-12",
+      "venue": "Journal of Cheminformatics",
+      "publication_status": "published",
+      "doi": "10.1186/s13321-025-01108-y",
+      "related_identifiers": [],
+      "primary_category": "evaluation_reliability",
+      "tags": [
+        "evaluation",
+        "sampling-budget",
+        "diversity",
+        "distribution-learning"
+      ],
+      "relevance_note": "分析生成库规模与常用指标的混杂，为公平比较和候选选择提供检验维度。",
+      "reading_question": "在生成数量不同的情况下，唯一性、多样性和分布相似度还能直接比较吗？",
+      "sources": [
+        {
+          "url": "https://link.springer.com/article/10.1186/s13321-025-01108-y",
+          "level": "article_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "authors": [
+        "Rıza Özçelik",
+        "Francesca Grisoni"
+      ],
+      "id": "CS-0032"
+    },
+    {
+      "short_name": "GenMol",
+      "title": "GenMol: A Drug Discovery Generalist with Discrete Diffusion",
+      "year": 2025,
+      "online_date": null,
+      "venue": "ICML 2025",
+      "publication_status": "published",
+      "doi": null,
+      "related_identifiers": [
+        "arxiv:2501.06158"
+      ],
+      "primary_category": "generation_navigation",
+      "tags": [
+        "discrete-diffusion",
+        "SAFE",
+        "fragment-remasking",
+        "lead-optimization"
+      ],
+      "relevance_note": "在片段字符串上使用离散扩散与重复掩码生成，将从头设计、片段约束和先导优化连接到同一采样框架。",
+      "reading_question": "片段重新掩码怎样决定局部编辑的尺度？上下文引导对结构保留、探索范围和优化预算有何影响？",
+      "sources": [
+        {
+          "url": "https://proceedings.mlr.press/v267/lee25o.html",
+          "level": "conference_paper"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "authors": [
+        "Seul Lee",
+        "Karsten Kreis",
+        "Srimukh Prasad Veccham",
+        "Meng Liu",
+        "Danny Reidenbach",
+        "Yuxing Peng",
+        "Saee Gopal Paliwal",
+        "Weili Nie",
+        "Arash Vahdat"
+      ],
+      "id": "CS-0033"
+    },
+    {
+      "short_name": "MF-BO Drug Discovery",
+      "title": "Bayesian Optimization over Multiple Experimental Fidelities Accelerates Automated Discovery of Drug Molecules",
+      "year": 2025,
+      "online_date": "2025-02-05",
+      "venue": "ACS Central Science",
+      "publication_status": "published",
+      "doi": "10.1021/acscentsci.4c01991",
+      "related_identifiers": [
+        "pmid:40028358",
+        "pmcid:PMC11869128"
+      ],
+      "primary_category": "feedback_search",
+      "tags": [
+        "multifidelity",
+        "Bayesian-optimization",
+        "autonomous-laboratory",
+        "HDAC-inhibitors"
+      ],
+      "relevance_note": "把对接、单点抑制率和剂量反应作为不同保真度，研究化学空间中候选与实验层级的联合选择。",
+      "reading_question": "何种空间多样性与保真度相关性使多保真搜索有益？对接到合成再到活性测定的成本如何统一比较？",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40028358/",
+          "level": "abstract_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "id": "CS-0034"
+    },
+    {
+      "short_name": "MolDAIS",
+      "title": "Adaptive subspace Bayesian optimization over molecular descriptor libraries for data-efficient chemical design",
+      "year": 2025,
+      "online_date": "2025-09-01",
+      "venue": "Digital Discovery",
+      "publication_status": "published",
+      "doi": "10.1039/d5dd00188a",
+      "related_identifiers": [],
+      "primary_category": "feedback_search",
+      "tags": [
+        "Bayesian-optimization",
+        "adaptive-subspace",
+        "molecular-descriptors",
+        "low-data"
+      ],
+      "relevance_note": "在预计算描述符库中随反馈识别任务相关子空间，为低数据条件下的候选库优化提供可解释路线。",
+      "reading_question": "自适应子空间相对固定降维改善了哪些搜索任务？子空间不确定性和推断成本是否计入评价？",
+      "sources": [
+        {
+          "url": "https://pubs.rsc.org/en/content/articlehtml/2025/dd/d5dd00188a",
+          "level": "publisher_search_result"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "id": "CS-0035"
+    },
+    {
+      "short_name": "MOLRL",
+      "title": "Targeted molecular generation with latent reinforcement learning",
+      "year": 2025,
+      "online_date": "2025-04-30",
+      "venue": "Scientific Reports",
+      "publication_status": "published",
+      "doi": "10.1038/s41598-025-99785-0",
+      "related_identifiers": [
+        "pmcid:PMC12043925"
+      ],
+      "primary_category": "representation_latent",
+      "tags": [
+        "latent-optimization",
+        "reinforcement-learning",
+        "PPO",
+        "substructure-constraint"
+      ],
+      "relevance_note": "在预训练自编码器的连续潜空间中学习优化策略，研究结构约束下的分子性质导航。",
+      "reading_question": "相同策略在不同潜空间上能否保持效果？潜空间几何、信任区域和结构约束如何影响搜索？",
+      "sources": [
+        {
+          "url": "https://www.nature.com/articles/s41598-025-99785-0",
+          "level": "article_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "authors": [
+        "Ragy Haddad",
+        "Eleni E. Litsa",
+        "Zhen Liu",
+        "Xin Yu",
+        "Daniel Burkhardt",
+        "Govinda Bhisetti"
+      ],
+      "id": "CS-0036"
+    },
+    {
+      "short_name": "Multi-level BO",
+      "title": "Navigating chemical space: multi-level Bayesian optimization with hierarchical coarse-graining",
+      "year": 2025,
+      "online_date": "2025-07-30",
+      "venue": "Chemical Science",
+      "publication_status": "published",
+      "doi": "10.1039/d5sc03855c",
+      "related_identifiers": [
+        "pmid:40787218",
+        "pmcid:PMC12332539",
+        "arxiv:2505.04169"
+      ],
+      "primary_category": "feedback_search",
+      "tags": [
+        "Bayesian-optimization",
+        "coarse-graining",
+        "latent-space",
+        "multilevel-search"
+      ],
+      "relevance_note": "通过多种粗粒化分辨率压缩候选空间，将低分辨率邻域信息传给高分辨率的自由能优化。",
+      "reading_question": "层级压缩怎样平衡组合复杂度与化学细节？粗粒化膜模型中的优势能否迁移到其他分子目标？",
+      "sources": [
+        {
+          "url": "https://pubs.rsc.org/en/content/articlehtml/2025/sc/d5sc03855c",
+          "level": "publisher_search_result"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40787218/",
+          "level": "publisher_search_result"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "id": "CS-0037"
+    },
+    {
+      "short_name": "RxnFlow",
+      "title": "Generative Flows on Synthetic Pathway for Drug Design",
+      "year": 2025,
+      "online_date": null,
+      "venue": "ICLR",
+      "publication_status": "published",
+      "doi": null,
+      "related_identifiers": [
+        "arxiv:2410.04542"
+      ],
+      "primary_category": "synthesis_constraints",
+      "tags": [
+        "GFlowNet",
+        "action-subsampling",
+        "pocket-conditioned",
+        "reaction-templates"
+      ],
+      "relevance_note": "用动作空间子采样扩展反应式生成的砌块规模，并研究更换砌块目录后的生成与条件优化。",
+      "reading_question": "动作子采样怎样影响覆盖与奖励估计？无需重训扩展目录时，哪些反应与构建块假设仍须满足？",
+      "sources": [
+        {
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/24d36eee157559e0d2549455fba28f6a-Abstract-Conference.html",
+          "level": "conference_search_result"
+        },
+        {
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/24d36eee157559e0d2549455fba28f6a-Paper-Conference.pdf",
+          "level": "conference_paper"
+        },
+        {
+          "url": "https://arxiv.org/abs/2410.04542",
+          "level": "abstract_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "id": "CS-0038"
+    },
+    {
+      "short_name": "SemlaFlow",
+      "title": "SemlaFlow – Efficient 3D Molecular Generation with Latent Attention and Equivariant Flow Matching",
+      "year": 2025,
+      "online_date": null,
+      "venue": "AISTATS 2025",
+      "publication_status": "published",
+      "doi": null,
+      "related_identifiers": [
+        "pmlr:v258/irwin25a"
+      ],
+      "primary_category": "generation_navigation",
+      "tags": [
+        "flow-matching",
+        "3D-generation",
+        "equivariance",
+        "sampling-efficiency"
+      ],
+      "relevance_note": "用等变流匹配联合采样原子、键、坐标与电荷，提供比较三维分子探索速度和化学质量的路线。",
+      "reading_question": "减少采样步数时哪些结构分布会偏移？有效率之外，怎样衡量生成结构的几何质量与新颖性？",
+      "sources": [
+        {
+          "url": "https://proceedings.mlr.press/v258/irwin25a.html",
+          "level": "conference_paper"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "authors": [
+        "Ross Irwin",
+        "Alessandro Tibo",
+        "Jon Paul Janet",
+        "Simon Olsson"
+      ],
+      "id": "CS-0039"
+    },
+    {
+      "short_name": "SGEDiff",
+      "title": "SGEDiff: a subgraph-enriched diffusion model for structure-based 3D molecular generation",
+      "year": 2025,
+      "online_date": "2025-12-08",
+      "venue": "Journal of Cheminformatics",
+      "publication_status": "published",
+      "doi": "10.1186/s13321-025-01123-z",
+      "related_identifiers": [
+        "pmcid:PMC12683884"
+      ],
+      "primary_category": "target_conditioning",
+      "tags": [
+        "protein-pocket",
+        "subgraph-enrichment",
+        "diffusion",
+        "pocket-prediction"
+      ],
+      "relevance_note": "融合局部相互作用子图和全局口袋表示，并把口袋预测纳入未见蛋白的生成流程。",
+      "reading_question": "局部子图与口袋预测分别怎样改变候选覆盖，口袋定位误差如何传递到生成结果？",
+      "sources": [
+        {
+          "url": "https://link.springer.com/article/10.1186/s13321-025-01123-z",
+          "level": "article_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "authors": [
+        "Changda Gong",
+        "Jiaojiao Fang",
+        "Yan Tang",
+        "Guixia Liu",
+        "Yun Tang",
+        "Weihua Li"
+      ],
+      "id": "CS-0040"
+    },
+    {
+      "short_name": "SiMGen",
+      "title": "Zero shot molecular generation via similarity kernels",
+      "year": 2025,
+      "online_date": "2025-07-01",
+      "venue": "Nature Communications",
+      "publication_status": "published",
+      "doi": "10.1038/s41467-025-60963-3",
+      "related_identifiers": [
+        "pmid:40593692",
+        "pmcid:PMC12216838"
+      ],
+      "primary_category": "generation_navigation",
+      "tags": [
+        "similarity-kernel",
+        "zero-shot",
+        "shape-control",
+        "fragment-guidance"
+      ],
+      "relevance_note": "以局部原子环境的相似性核构造生成驱动力，为形状控制和片段引导提供无需专门训练生成器的对照。",
+      "reading_question": "参考分子的局部环境怎样约束可生成结构？零样本生成与后续预训练力场精修的作用如何区分？",
+      "sources": [
+        {
+          "url": "https://www.nature.com/articles/s41467-025-60963-3",
+          "level": "article_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "authors": [
+        "Rokas Elijošius",
+        "Fabian Zills",
+        "Ilyes Batatia",
+        "Sam Walton Norwood",
+        "Dávid Péter Kovács",
+        "Christian Holm",
+        "Gábor Csányi"
+      ],
+      "id": "CS-0041"
+    },
+    {
+      "short_name": "SynFlowNet",
+      "title": "SynFlowNet: Design of Diverse and Novel Molecules with Synthesis Constraints",
+      "year": 2025,
+      "online_date": null,
+      "venue": "ICLR",
+      "publication_status": "published",
+      "doi": null,
+      "related_identifiers": [
+        "arxiv:2405.01155",
+        "openreview:uvHmnahyp1"
+      ],
+      "primary_category": "synthesis_constraints",
+      "tags": [
+        "GFlowNet",
+        "reaction-action-space",
+        "building-blocks",
+        "diversity"
+      ],
+      "relevance_note": "让生成流网络沿化学反应与可购反应物构建候选，研究合成约束下多样性和高奖励模式的兼顾。",
+      "reading_question": "反应编码为何会产生无效的反向轨迹？前向和后向策略如何影响模式覆盖及独立逆合成评估？",
+      "sources": [
+        {
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/7495fa446f10e9edef6e47b2d327596e-Abstract-Conference.html",
+          "level": "conference_paper"
+        },
+        {
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/7495fa446f10e9edef6e47b2d327596e-Paper-Conference.pdf",
+          "level": "conference_paper"
+        },
+        {
+          "url": "https://arxiv.org/abs/2405.01155",
+          "level": "abstract_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "id": "CS-0042"
+    },
+    {
+      "short_name": "Visual navigation · Sosnin",
+      "title": "Chemical space visual navigation in the era of deep learning and Big Data",
+      "year": 2025,
+      "online_date": "2025-05-31",
+      "venue": "Drug Discovery Today",
+      "publication_status": "published",
+      "doi": "10.1016/j.drudis.2025.104392",
+      "related_identifiers": [
+        "pmid:40456508"
+      ],
+      "primary_category": "space_foundations",
+      "tags": [
+        "review",
+        "visual-navigation",
+        "dimensionality-reduction",
+        "human-in-the-loop"
+      ],
+      "relevance_note": "整理大规模化合物集合的可视导航方法，并连接交互探索与模型验证。",
+      "reading_question": "投影邻域、可解释性与交互生成之间如何取舍，视觉邻近是否保留了原空间的化学含义？",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40456508/",
+          "level": "pubmed_search_result"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "authors": [
+        "Sergey Sosnin"
+      ],
+      "id": "CS-0043"
+    },
+    {
+      "short_name": "ChemFlow",
+      "title": "Navigating Chemical Space with Latent Flows",
+      "year": 2024,
+      "online_date": null,
+      "venue": "NeurIPS 2024",
+      "publication_status": "published",
+      "doi": "10.52202/079017-1870",
+      "related_identifiers": [
+        "arxiv:2405.03987"
+      ],
+      "primary_category": "representation_latent",
+      "tags": [
+        "latent-flows",
+        "vector-field",
+        "multi-objective",
+        "latent-optimization"
+      ],
+      "relevance_note": "把潜空间导航写为分布随向量场演化的问题，用于性质导向和多样性导向的分子操作。",
+      "reading_question": "流的先验与监督信号怎样改变探索路径？性质提升是否以覆盖范围或解码可靠性为代价？",
+      "sources": [
+        {
+          "url": "https://papers.nips.cc/paper_files/paper/2024/hash/6bbefb73c0ede70635823a18426b9208-Abstract-Conference.html",
+          "level": "conference_paper"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "authors": [
+        "Guanghao Wei",
+        "Yining Huang",
+        "Chenru Duan",
+        "Yue Song",
+        "Yuanqi Du"
+      ],
+      "id": "CS-0044"
+    },
+    {
+      "short_name": "ChemProjector",
+      "title": "Projecting Molecules into Synthesizable Chemical Spaces",
+      "year": 2024,
+      "online_date": null,
+      "venue": "ICML",
+      "publication_status": "published",
+      "doi": null,
+      "related_identifiers": [
+        "arxiv:2406.04628"
+      ],
+      "primary_category": "synthesis_constraints",
+      "tags": [
+        "transformer",
+        "synthetic-pathways",
+        "local-search",
+        "analogue-generation"
+      ],
+      "relevance_note": "通过合成路径的后缀表示，把目标结构投影到反应与砌块定义的可达空间，并探索邻近类似物。",
+      "reading_question": "从原结构投影到可达类似物会改变多少目标性质？路径重建与实验合成之间还需要哪些验证？",
+      "sources": [
+        {
+          "url": "https://proceedings.mlr.press/v235/luo24a.html",
+          "level": "conference_paper"
+        },
+        {
+          "url": "https://arxiv.org/abs/2406.04628",
+          "level": "abstract_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "id": "CS-0045"
+    },
+    {
+      "short_name": "ClickGen",
+      "title": "ClickGen: Directed exploration of synthesizable chemical space via modular reactions and reinforcement learning",
+      "year": 2024,
+      "online_date": "2024-11-22",
+      "venue": "Nature Communications",
+      "publication_status": "published",
+      "doi": "10.1038/s41467-024-54456-y",
+      "related_identifiers": [
+        "pmcid:PMC11584676"
+      ],
+      "primary_category": "synthesis_constraints",
+      "tags": [
+        "click-chemistry",
+        "reinforcement-learning",
+        "inpainting",
+        "modular-reactions"
+      ],
+      "relevance_note": "以模块化反应组装分子，结合强化学习与局部补全，研究受合成约束的定向化学空间探索。",
+      "reading_question": "少量模块化反应能覆盖哪些骨架？如何分别评价预测结合、独立合成规划与实验结果？",
+      "sources": [
+        {
+          "url": "https://www.nature.com/articles/s41467-024-54456-y",
+          "level": "publisher_search_result"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "id": "CS-0046"
+    },
+    {
+      "short_name": "CLM systematic review",
+      "title": "A systematic review of deep learning chemical language models in recent era",
+      "year": 2024,
+      "online_date": "2024-11-18",
+      "venue": "Journal of Cheminformatics",
+      "publication_status": "published",
+      "doi": "10.1186/s13321-024-00916-y",
+      "related_identifiers": [],
+      "primary_category": "space_foundations",
+      "tags": [
+        "review",
+        "chemical-language-model",
+        "representation",
+        "benchmark"
+      ],
+      "relevance_note": "汇集化学语言模型的表示、生成偏置策略与常用指标，作为比较方法家族的阅读入口。",
+      "reading_question": "训练数据规模、表示方法和生成偏置如何共同影响有效性、新颖性及评价结果？",
+      "sources": [
+        {
+          "url": "https://link.springer.com/article/10.1186/s13321-024-00916-y",
+          "level": "article_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "authors": [
+        "Hector Flores-Hernandez",
+        "Emmanuel Martinez-Ledesma"
+      ],
+      "id": "CS-0047"
+    },
+    {
+      "short_name": "CSearch",
+      "title": "CSearch: chemical space search via virtual synthesis and global optimization",
+      "year": 2024,
+      "online_date": "2024-12-05",
+      "venue": "Journal of Cheminformatics",
+      "publication_status": "published",
+      "doi": "10.1186/s13321-024-00936-8",
+      "related_identifiers": [],
+      "primary_category": "synthesis_constraints",
+      "tags": [
+        "virtual-synthesis",
+        "global-optimization",
+        "BRICS",
+        "surrogate-scoring"
+      ],
+      "relevance_note": "将片段虚拟合成与全局优化结合，为目标函数驱动的结构搜索提供可比较的搜索基线。",
+      "reading_question": "搜索后候选上的代理评分误差是否扩大？BRICS规则下的可组合性与真实可合成性如何区分？",
+      "sources": [
+        {
+          "url": "https://link.springer.com/article/10.1186/s13321-024-00936-8",
+          "level": "article_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "id": "CS-0048"
+    },
+    {
+      "short_name": "DiffSBDD",
+      "title": "Structure-based drug design with equivariant diffusion models",
+      "year": 2024,
+      "online_date": "2024-12-09",
+      "venue": "Nature Computational Science",
+      "publication_status": "published",
+      "doi": "10.1038/s43588-024-00737-x",
+      "related_identifiers": [
+        "arxiv:2210.13695",
+        "pmid:39653846",
+        "pmcid:PMC11659159"
+      ],
+      "primary_category": "target_conditioning",
+      "tags": [
+        "protein-pocket",
+        "diffusion",
+        "inpainting",
+        "negative-design"
+      ],
+      "relevance_note": "用同一个口袋条件扩散模型连接从头生成、性质优化、负向设计和局部分子补全。",
+      "reading_question": "不同约束下的补全与优化探索了哪些新结构，负向设计是否兼顾目标与非目标口袋？",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39653846/",
+          "level": "pubmed_search_result"
+        },
+        {
+          "url": "https://www.nature.com/articles/s43588-024-00737-x",
+          "level": "publisher_search_result"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "authors": [
+        "Arne Schneuing",
+        "Charles Harris",
+        "Yuanqi Du",
+        "Kieran Didi",
+        "Arian Jamasb",
+        "Ilia Igashov",
+        "Weitao Du",
+        "Carla Gomes",
+        "Tom L Blundell",
+        "Pietro Lio",
+        "Max Welling",
+        "Michael Bronstein",
+        "Bruno Correia"
+      ],
+      "id": "CS-0049"
+    },
+    {
+      "short_name": "DLTM",
+      "title": "A domain-label-guided translation model for molecular optimization",
+      "year": 2024,
+      "online_date": "2024-02-21",
+      "venue": "Methods",
+      "publication_status": "published",
+      "doi": "10.1016/j.ymeth.2024.02.005",
+      "related_identifiers": [
+        "pmid:38395182"
+      ],
+      "primary_category": "representation_latent",
+      "tags": [
+        "molecular-translation",
+        "domain-label",
+        "conditional-embedding",
+        "property-optimization"
+      ],
+      "relevance_note": "用性质域标签控制嵌入与分子翻译，为不依赖匹配分子对的结构优化提供补充路线。",
+      "reading_question": "域标签如何改变表示和候选多样性？在药物相似性及合成约束加入后，基准性质提升能否保留？",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38395182/",
+          "level": "abstract_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "authors": [
+        "Yajie Zhang",
+        "Yongqi Tong",
+        "Xin Xia",
+        "Qingwen Wu",
+        "Yansen Su"
+      ],
+      "id": "CS-0050"
+    },
+    {
+      "short_name": "Drug-like space · Lavecchia",
+      "title": "Navigating the frontier of drug-like chemical space with cutting-edge generative AI models",
+      "year": 2024,
+      "online_date": "2024-08-03",
+      "venue": "Drug Discovery Today",
+      "publication_status": "published",
+      "doi": "10.1016/j.drudis.2024.104133",
+      "related_identifiers": [
+        "pmid:39103144"
+      ],
+      "primary_category": "space_foundations",
+      "tags": [
+        "review",
+        "drug-like-space",
+        "generative-model",
+        "coverage"
+      ],
+      "relevance_note": "围绕药物类化学空间比较生成模型、表示选择和定向探索策略。",
+      "reading_question": "不同模型的采样分布怎样影响可达区域，覆盖度指标能否支持跨模型比较？",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39103144/",
+          "level": "pubmed_search_result"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "authors": [
+        "Antonio Lavecchia"
+      ],
+      "id": "CS-0051"
+    },
+    {
+      "short_name": "DrugHIVE",
+      "title": "Structure-Based Drug Design with a Deep Hierarchical Generative Model",
+      "year": 2024,
+      "online_date": "2024-07-26",
+      "venue": "Journal of Chemical Information and Modeling",
+      "publication_status": "published",
+      "doi": "10.1021/acs.jcim.4c01193",
+      "related_identifiers": [
+        "pmid:39058534",
+        "pmcid:PMC11350878",
+        "biorxiv:2023.12.22.573155"
+      ],
+      "primary_category": "target_conditioning",
+      "tags": [
+        "protein-pocket",
+        "hierarchical-VAE",
+        "scaffold-hopping",
+        "molecular-optimization"
+      ],
+      "relevance_note": "以分层潜变量支持从头生成、骨架跃迁与局部替换，连接不同尺度的靶点相关空间操作。",
+      "reading_question": "不同层级潜变量控制哪些结构变化，局部优化与骨架跃迁是否保持关键相互作用？",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39058534/",
+          "level": "pubmed_search_result"
+        },
+        {
+          "url": "https://pubs.acs.org/doi/10.1021/acs.jcim.4c01193",
+          "level": "publisher_search_result"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "authors": [
+        "Jesse A Weller",
+        "Remo Rohs"
+      ],
+      "id": "CS-0052"
+    },
+    {
+      "short_name": "Exhaustive Mol2Mol",
+      "title": "Exhaustive local chemical space exploration using a transformer model",
+      "year": 2024,
+      "online_date": "2024-08-25",
+      "venue": "Nature Communications",
+      "publication_status": "published",
+      "doi": "10.1038/s41467-024-51672-4",
+      "related_identifiers": [
+        "pmcid:PMC11345417"
+      ],
+      "primary_category": "generation_navigation",
+      "tags": [
+        "molecular-translation",
+        "local-search",
+        "similarity",
+        "beam-search"
+      ],
+      "relevance_note": "通过相似性正则将分子变换概率与邻域联系起来，以束搜索探索给定分子周围的结构空间。",
+      "reading_question": "近似穷举对应哪种相似性和概率阈值？束宽、训练覆盖与未见邻居之间有什么限制？",
+      "sources": [
+        {
+          "url": "https://www.nature.com/articles/s41467-024-51672-4",
+          "level": "article_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "authors": [
+        "Alessandro Tibo",
+        "Jiazhen He",
+        "Jon Paul Janet",
+        "Eva Nittinger",
+        "Ola Engkvist"
+      ],
+      "id": "CS-0053"
+    },
+    {
+      "short_name": "f-RAG",
+      "title": "Molecule Generation with Fragment Retrieval Augmentation",
+      "year": 2024,
+      "online_date": null,
+      "venue": "NeurIPS 2024",
+      "publication_status": "published",
+      "doi": "10.52202/079017-4211",
+      "related_identifiers": [
+        "arxiv:2411.12078"
+      ],
+      "primary_category": "generation_navigation",
+      "tags": [
+        "retrieval-augmentation",
+        "fragment-generation",
+        "exploration-exploitation",
+        "molecular-optimization"
+      ],
+      "relevance_note": "把必须保留的片段与用于引导的检索片段分开，并迭代扩充片段词表以探索已有片段组合之外的候选。",
+      "reading_question": "检索池更新怎样影响探索与利用？超越片段库的创新和目标分数能否在相同调用预算下兼得？",
+      "sources": [
+        {
+          "url": "https://proceedings.nips.cc/paper_files/paper/2024/hash/ef107bb91dae96368c856b1064370bd0-Abstract-Conference.html",
+          "level": "conference_paper"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "authors": [
+        "Seul Lee",
+        "Karsten Kreis",
+        "Srimukh Prasad Veccham",
+        "Meng Liu",
+        "Danny Reidenbach",
+        "Saee Paliwal",
+        "Arash Vahdat",
+        "Weili Nie"
+      ],
+      "id": "CS-0054"
+    },
+    {
+      "short_name": "MolCRAFT",
+      "title": "MolCRAFT: Structure-Based Drug Design in Continuous Parameter Space",
+      "year": 2024,
+      "online_date": null,
+      "venue": "ICML / Proceedings of Machine Learning Research",
+      "publication_status": "published",
+      "doi": null,
+      "related_identifiers": [
+        "arxiv:2404.12141"
+      ],
+      "primary_category": "target_conditioning",
+      "tags": [
+        "protein-pocket",
+        "Bayesian-flow-network",
+        "continuous-parameter-space",
+        "sampling"
+      ],
+      "relevance_note": "在连续参数空间统一处理口袋条件生成中的变量，并考察采样与三维结构质量。",
+      "reading_question": "连续参数化与降噪采样分别改变哪些探索行为，评价是否控制分子大小与构象合理性？",
+      "sources": [
+        {
+          "url": "https://proceedings.mlr.press/v235/qu24a.html",
+          "level": "conference_paper"
+        },
+        {
+          "url": "https://arxiv.org/abs/2404.12141",
+          "level": "abstract_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "authors": [
+        "Yanru Qu",
+        "Keyue Qiu",
+        "Yuxuan Song",
+        "Jingjing Gong",
+        "Jiawei Han",
+        "Mingyue Zheng",
+        "Hao Zhou",
+        "Wei-Ying Ma"
+      ],
+      "id": "CS-0055"
+    },
+    {
+      "short_name": "MolGen",
+      "title": "Domain-Agnostic Molecular Generation with Chemical Feedback",
+      "year": 2024,
+      "online_date": null,
+      "venue": "ICLR 2024",
+      "publication_status": "published",
+      "doi": null,
+      "related_identifiers": [
+        "arxiv:2301.11259"
+      ],
+      "primary_category": "generation_navigation",
+      "tags": [
+        "SELFIES",
+        "chemical-language-model",
+        "prefix-tuning",
+        "preference-feedback"
+      ],
+      "relevance_note": "结合大规模分子预训练、领域前缀与化学偏好反馈，讨论生成模型跨分布探索和性质优化。",
+      "reading_question": "领域适配与化学反馈各自带来什么变化？模型概率与评分偏好对齐是否压缩了结构多样性？",
+      "sources": [
+        {
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/ed7dd1e32cf9b0abf664bf0e891527e5-Abstract-Conference.html",
+          "level": "conference_paper"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "authors": [
+        "Yin Fang",
+        "Ningyu Zhang",
+        "Zhuo Chen",
+        "Lingbing Guo",
+        "Xiaohui Fan",
+        "Huajun Chen"
+      ],
+      "id": "CS-0056"
+    },
+    {
+      "short_name": "MolScore",
+      "title": "MolScore: a scoring, evaluation and benchmarking framework for generative models in de novo drug design",
+      "year": 2024,
+      "online_date": "2024-05-30",
+      "venue": "Journal of Cheminformatics",
+      "publication_status": "published",
+      "doi": "10.1186/s13321-024-00861-w",
+      "related_identifiers": [
+        "pmcid:PMC11141043"
+      ],
+      "primary_category": "evaluation_reliability",
+      "tags": [
+        "benchmark",
+        "scoring",
+        "multi-parameter",
+        "generative-design"
+      ],
+      "relevance_note": "统一评分函数、分子准备与生成评价，便于构建可复用的目标导向比较任务。",
+      "reading_question": "评分变换、聚合、多样性过滤及分子准备的选择如何影响搜索路线和方法排名？",
+      "sources": [
+        {
+          "url": "https://link.springer.com/article/10.1186/s13321-024-00861-w",
+          "level": "article_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "authors": [
+        "Morgan Thomas",
+        "Noel M. O’Boyle",
+        "Andreas Bender",
+        "Chris De Graaf"
+      ],
+      "id": "CS-0057"
+    },
+    {
+      "short_name": "PocketFlow",
+      "title": "PocketFlow is a data-and-knowledge-driven structure-based molecular generative model",
+      "year": 2024,
+      "online_date": "2024-03-11",
+      "venue": "Nature Machine Intelligence",
+      "publication_status": "published",
+      "doi": "10.1038/s42256-024-00808-8",
+      "related_identifiers": [],
+      "primary_category": "target_conditioning",
+      "tags": [
+        "protein-pocket",
+        "normalizing-flow",
+        "chemical-knowledge",
+        "autoregressive"
+      ],
+      "relevance_note": "将化学知识约束加入口袋内分子生成，适合讨论有效结构约束与探索多样性的取舍。",
+      "reading_question": "显式化学约束限制了哪些生成路径，化学有效性、候选多样性和真实活性应怎样分别评价？",
+      "sources": [
+        {
+          "url": "https://www.nature.com/articles/s42256-024-00808-8",
+          "level": "publisher_search_result"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "id": "CS-0058"
+    },
+    {
+      "short_name": "RL–AL",
+      "title": "Sample efficient reinforcement learning with active learning for molecular design",
+      "year": 2024,
+      "online_date": "2024-02-08",
+      "venue": "Chemical Science",
+      "publication_status": "published",
+      "doi": "10.1039/d3sc04653b",
+      "related_identifiers": [],
+      "primary_category": "feedback_search",
+      "tags": [
+        "active-learning",
+        "reinforcement-learning",
+        "oracle-budget",
+        "multi-objective"
+      ],
+      "relevance_note": "将主动选样嵌入生成式强化学习，考察非平稳候选分布、代理误差和昂贵评分预算之间的相互作用。",
+      "reading_question": "在相同真实oracle调用预算下能找到多少独特骨架？代理预测值用于选样与用于更新策略的效果是否不同？",
+      "sources": [
+        {
+          "url": "https://pubs.rsc.org/en/content/articlehtml/2024/sc/d3sc04653b",
+          "level": "publisher_search_result"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "id": "CS-0059"
+    },
+    {
+      "short_name": "SAFE",
+      "title": "Gotta be SAFE: a new framework for molecular design",
+      "year": 2024,
+      "online_date": "2024-03-21",
+      "venue": "Digital Discovery",
+      "publication_status": "published",
+      "doi": "10.1039/d4dd00019f",
+      "related_identifiers": [],
+      "primary_category": "representation_latent",
+      "tags": [
+        "fragment-representation",
+        "chemical-language-model",
+        "scaffold-decoration",
+        "scaffold-hopping"
+      ],
+      "relevance_note": "以相互连接的片段块重组分子字符串，将骨架修饰、片段连接与局部探索统一为序列补全。",
+      "reading_question": "片段划分和连接点表示怎样决定可达结构？约束保留与生成多样性如何同时检验？",
+      "sources": [
+        {
+          "url": "https://pubs.rsc.org/en/content/articlehtml/2024/dd/d4dd00019f",
+          "level": "article_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "authors": [
+        "Emmanuel Noutahi",
+        "Cristian Gabellini",
+        "Michael Craig",
+        "Jonathan S. C. Lim",
+        "Prudencio Tossou"
+      ],
+      "id": "CS-0060"
+    },
+    {
+      "short_name": "SyntheMol",
+      "title": "Generative AI for designing and validating easily synthesizable and structurally novel antibiotics",
+      "year": 2024,
+      "online_date": "2024-03-22",
+      "venue": "Nature Machine Intelligence",
+      "publication_status": "published",
+      "doi": "10.1038/s42256-024-00809-7",
+      "related_identifiers": [],
+      "primary_category": "synthesis_constraints",
+      "tags": [
+        "Monte-Carlo-tree-search",
+        "antibiotics",
+        "building-blocks",
+        "experimental-validation"
+      ],
+      "relevance_note": "在反应定义的超大候选空间中用树搜索设计抗菌分子，连接生成、合成选择与实验评价。",
+      "reading_question": "生成空间的边界由哪些反应和砌块决定？合成与生物测试的筛选漏斗如何影响新颖性和命中解释？",
+      "sources": [
+        {
+          "url": "https://www.nature.com/articles/s42256-024-00809-7",
+          "level": "publisher_search_result"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "id": "CS-0061"
+    },
+    {
+      "short_name": "TamGen",
+      "title": "TamGen: drug design with target-aware molecule generation through a chemical language model",
+      "year": 2024,
+      "online_date": "2024-10-29",
+      "venue": "Nature Communications",
+      "publication_status": "published",
+      "doi": "10.1038/s41467-024-53632-4",
+      "related_identifiers": [
+        "pmid:39472567"
+      ],
+      "primary_category": "target_conditioning",
+      "tags": [
+        "protein-pocket",
+        "chemical-language-model",
+        "target-aware",
+        "compound-refinement"
+      ],
+      "relevance_note": "用化学语言模型连接口袋条件生成与已有化合物精修，提供序列生成路线的靶点设计实例。",
+      "reading_question": "如何检验模型利用了口袋条件，而不只是重复预训练的化学分布或已知配体结构？",
+      "sources": [
+        {
+          "url": "https://www.nature.com/articles/s41467-024-53632-4",
+          "level": "publisher_search_result"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39472567/",
+          "level": "pubmed_search_result"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "id": "CS-0062"
+    },
+    {
+      "short_name": "#Circles",
+      "title": "How Much Space Has Been Explored? Measuring the Chemical Space Covered by Databases and Machine-Generated Molecules",
+      "year": 2023,
+      "online_date": null,
+      "venue": "ICLR 2023",
+      "publication_status": "published",
+      "doi": null,
+      "related_identifiers": [
+        "arxiv:2112.12542",
+        "openreview:Yo06F8kfMa1"
+      ],
+      "primary_category": "evaluation_reliability",
+      "tags": [
+        "coverage",
+        "diversity",
+        "axiomatic-analysis",
+        "benchmark"
+      ],
+      "relevance_note": "通过覆盖度度量的公理和实证比较，区分化学空间覆盖与常见多样性指标。",
+      "reading_question": "指纹、距离阈值和采样规模改变时，#Circles衡量的覆盖范围会怎样变化？",
+      "sources": [
+        {
+          "url": "https://openreview.net/forum?id=Yo06F8kfMa1",
+          "level": "conference_search_result"
+        },
+        {
+          "url": "https://arxiv.org/abs/2112.12542",
+          "level": "abstract_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "authors": [
+        "Yutong Xie",
+        "Ziqiao Xu",
+        "Jiaqi Ma",
+        "Qiaozhu Mei"
+      ],
+      "id": "CS-0063"
+    },
+    {
+      "short_name": "GeoLDM",
+      "title": "Geometric Latent Diffusion Models for 3D Molecule Generation",
+      "year": 2023,
+      "online_date": null,
+      "venue": "ICML 2023",
+      "publication_status": "published",
+      "doi": null,
+      "related_identifiers": [
+        "arxiv:2305.01140"
+      ],
+      "primary_category": "representation_latent",
+      "tags": [
+        "latent-diffusion",
+        "autoencoder",
+        "3D-generation",
+        "equivariance"
+      ],
+      "relevance_note": "在包含标量和等变张量的几何潜空间中进行扩散采样，连接连续表示与可控三维分子生成。",
+      "reading_question": "潜空间压缩保留了哪些结构信息？条件控制和解码有效性在不同分子规模下怎样变化？",
+      "sources": [
+        {
+          "url": "https://proceedings.mlr.press/v202/xu23n.html",
+          "level": "conference_paper"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "authors": [
+        "Minkai Xu",
+        "Alexander S. Powers",
+        "Ron O. Dror",
+        "Stefano Ermon",
+        "Jure Leskovec"
+      ],
+      "id": "CS-0064"
+    },
+    {
+      "short_name": "TargetDiff",
+      "title": "3D Equivariant Diffusion for Target-Aware Molecule Generation and Affinity Prediction",
+      "year": 2023,
+      "online_date": null,
+      "venue": "ICLR",
+      "publication_status": "published",
+      "doi": null,
+      "related_identifiers": [
+        "arxiv:2303.03543"
+      ],
+      "primary_category": "target_conditioning",
+      "tags": [
+        "protein-pocket",
+        "diffusion",
+        "equivariant",
+        "affinity-prediction"
+      ],
+      "relevance_note": "联合生成原子类型与三维坐标，将靶点条件生成和模型表征用于亲和力估计联系起来。",
+      "reading_question": "扩散生成空间与亲和力估计空间如何连接，评价能否区分口袋特异性和数据分布偏好？",
+      "sources": [
+        {
+          "url": "https://openreview.net/forum?id=kJqXEPXMsE0",
+          "level": "conference_search_result"
+        },
+        {
+          "url": "https://arxiv.org/abs/2303.03543",
+          "level": "abstract_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "authors": [
+        "Jiaqi Guan",
+        "Wesley Wei Qian",
+        "Xingang Peng",
+        "Yufeng Su",
+        "Jian Peng",
+        "Jianzhu Ma"
+      ],
+      "id": "CS-0065"
+    },
+    {
+      "short_name": "EDM",
+      "title": "Equivariant Diffusion for Molecule Generation in 3D",
+      "year": 2022,
+      "online_date": null,
+      "venue": "ICML 2022",
+      "publication_status": "published",
+      "doi": null,
+      "related_identifiers": [
+        "arxiv:2203.17003"
+      ],
+      "primary_category": "generation_navigation",
+      "tags": [
+        "diffusion",
+        "3D-generation",
+        "equivariance",
+        "atom-types"
+      ],
+      "relevance_note": "联合生成原子类型与三维坐标，为比较几何约束下的分子空间采样建立基线。",
+      "reading_question": "几何等变性怎样影响可采样结构？坐标稳定、化学有效和结构新颖分别如何评价？",
+      "sources": [
+        {
+          "url": "https://proceedings.mlr.press/v162/hoogeboom22a.html",
+          "level": "conference_paper"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "authors": [
+        "Emiel Hoogeboom",
+        "Victor Garcia Satorras",
+        "Clément Vignac",
+        "Max Welling"
+      ],
+      "id": "CS-0066"
+    },
+    {
+      "short_name": "PMO",
+      "title": "Sample Efficiency Matters: A Benchmark for Practical Molecular Optimization",
+      "year": 2022,
+      "online_date": null,
+      "venue": "NeurIPS 2022 · Datasets and Benchmarks",
+      "publication_status": "published",
+      "doi": "10.52202/068431-1551",
+      "related_identifiers": [
+        "arxiv:2206.12411"
+      ],
+      "primary_category": "evaluation_reliability",
+      "tags": [
+        "benchmark",
+        "oracle-budget",
+        "sample-efficiency",
+        "goal-directed"
+      ],
+      "relevance_note": "将评价调用预算纳入目标优化基准，便于比较搜索效率而不只比较最终最高分。",
+      "reading_question": "在相同oracle预算、初始化和随机种子下，方法排名是否仍成立？",
+      "sources": [
+        {
+          "url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/8644353f7d307baaf29bc1e56fe8e0ec-Abstract-Datasets_and_Benchmarks.html",
+          "level": "conference_paper"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "authors": [
+        "Wenhao Gao",
+        "Tianfan Fu",
+        "Jimeng Sun",
+        "Connor W. Coley"
+      ],
+      "id": "CS-0067"
+    },
+    {
+      "short_name": "Pocket2Mol",
+      "title": "Pocket2Mol: Efficient Molecular Sampling Based on 3D Protein Pockets",
+      "year": 2022,
+      "online_date": null,
+      "venue": "ICML / Proceedings of Machine Learning Research",
+      "publication_status": "published",
+      "doi": null,
+      "related_identifiers": [
+        "arxiv:2205.07249"
+      ],
+      "primary_category": "target_conditioning",
+      "tags": [
+        "protein-pocket",
+        "autoregressive",
+        "equivariant",
+        "bond-generation"
+      ],
+      "relevance_note": "把口袋的空间与成键信息共同用于逐步构建分子，作为口袋条件探索的自回归对照。",
+      "reading_question": "口袋几何约束、化学键预测和采样策略分别怎样影响候选分子的可达范围？",
+      "sources": [
+        {
+          "url": "https://proceedings.mlr.press/v162/peng22b.html",
+          "level": "conference_paper"
+        },
+        {
+          "url": "https://arxiv.org/abs/2205.07249",
+          "level": "abstract_page"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "authors": [
+        "Xingang Peng",
+        "Shitong Luo",
+        "Jiaqi Guan",
+        "Qi Xie",
+        "Jian Peng",
+        "Jianzhu Ma"
+      ],
+      "id": "CS-0068"
+    },
+    {
+      "short_name": "SynNet",
+      "title": "Amortized Tree Generation for Bottom-up Synthesis Planning and Synthesizable Molecular Design",
+      "year": 2022,
+      "online_date": null,
+      "venue": "ICLR",
+      "publication_status": "published",
+      "doi": null,
+      "related_identifiers": [
+        "arxiv:2110.06389",
+        "openreview:FRxhHdnxt1"
+      ],
+      "primary_category": "synthesis_constraints",
+      "tags": [
+        "synthetic-trees",
+        "building-blocks",
+        "genetic-algorithm",
+        "synthesis-aware"
+      ],
+      "relevance_note": "将合成树生成与分子设计放入同一条件生成任务，连接可购买砌块、反应模板和性质优化。",
+      "reading_question": "优化条件嵌入能到达哪些合成树？反应模板与砌块目录怎样限制搜索覆盖和类比物推荐？",
+      "sources": [
+        {
+          "url": "https://openreview.net/forum?id=FRxhHdnxt1",
+          "level": "conference_search_result"
+        },
+        {
+          "url": "https://arxiv.org/abs/2110.06389",
+          "level": "abstract_page"
+        },
+        {
+          "url": "https://openreview.net/pdf/9a1a1ce4faf67f9a0f649866c9158c2f0f055db1.pdf",
+          "level": "publisher_search_result"
+        }
+      ],
+      "metadata_verified_on": "2026-12-03",
+      "reading_status": "abstract_checked",
+      "evidence_review_status": "pending",
+      "evidence_types": [],
+      "evidence_locators": [],
+      "id": "CS-0069"
     }
-  ]
+  ],
+  "coverage": {
+    "from_year": 2022,
+    "to_year": 2026,
+    "priority_from_year": 2024,
+    "searched_through": "2026-12-03",
+    "selection": "targeted multi-source curation; not an exhaustive systematic review"
+  }
 }

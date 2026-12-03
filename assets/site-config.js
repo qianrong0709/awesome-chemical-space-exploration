@@ -1,7 +1,7 @@
 /* Reusable presentation configuration. No paper metadata is duplicated here. */
 window.SITE_CONFIG = {
   name: 'Chemical Space Radar',
-  dataUrl: 'data/papers.json',
+  dataUrl: 'data/papers.json?v=20261203-3',
   storageKey: 'chemical-space-radar:saved:v1',
   accent: '#6fdef4',
   categories: {
