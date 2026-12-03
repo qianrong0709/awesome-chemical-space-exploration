@@ -12,7 +12,8 @@
       if (state.reading && p.reading_status !== state.reading) return false;
       if (state.tag && !p.tags.includes(state.tag)) return false;
       if (state.savedOnly && !saved.has(p.id)) return false;
-      const haystack = [p.title, p.short_name, p.doi, p.venue, p.relevance_note, p.reading_question, ...p.tags, ...(p.related_identifiers || []), ...(p.authors || [])].join(' ').toLocaleLowerCase();
+      const english = p.translations && p.translations.en || {};
+      const haystack = [p.title, p.short_name, p.doi, p.venue, p.relevance_note, p.reading_question, english.relevance_note, english.reading_question, ...p.tags, ...(p.related_identifiers || []), ...(p.authors || [])].join(' ').toLocaleLowerCase();
       return tokens.every(function (token) { return haystack.includes(token); });
     });
     return result.sort(function (a, b) {
@@ -37,10 +38,15 @@
     if (/^[\s]*[=+@-]/.test(text)) text = "'" + text;
     return '"' + text.replace(/"/g, '""') + '"';
   }
-  function toCSV(papers, categories) {
-    const rows = [['ID', '名称', '题名', '作者', '出版年份', '首次在线日期', '期刊', '发表状态', 'DOI', '主类', '标签', '收录说明', '阅读问题', '核查进度', '全文证据状态', '来源']];
+  function toCSV(papers, categories, language) {
+    const english = language === 'en';
+    const headers = english ?
+      ['ID', 'Short name', 'Title', 'Authors', 'Publication year', 'First online date', 'Venue', 'Publication status', 'DOI', 'Category', 'Tags', 'Inclusion note', 'Reading question', 'Review status', 'Full-text evidence status', 'Sources'] :
+      ['ID', '名称', '题名', '作者', '出版年份', '首次在线日期', '期刊', '发表状态', 'DOI', '主类', '标签', '收录说明', '阅读问题', '核查进度', '全文证据状态', '来源'];
+    const rows = [headers];
     papers.forEach(function (p) {
-      rows.push([p.id, p.short_name, p.title, (p.authors || []).join('; '), p.year, p.online_date || '', p.venue, p.publication_status, p.doi, categories[p.primary_category] || p.primary_category, p.tags.join('; '), p.relevance_note, p.reading_question, p.reading_status, p.evidence_review_status, p.sources.map(function (s) { return s.url; }).join('; ')]);
+      const translation = english && p.translations && p.translations.en || {};
+      rows.push([p.id, p.short_name, p.title, (p.authors || []).join('; '), p.year, p.online_date || '', p.venue, p.publication_status, p.doi, categories[p.primary_category] || p.primary_category, p.tags.join('; '), translation.relevance_note || p.relevance_note, translation.reading_question || p.reading_question, p.reading_status, p.evidence_review_status, p.sources.map(function (s) { return s.url; }).join('; ')]);
     });
     return '\ufeff' + rows.map(function (row) { return row.map(csvValue).join(','); }).join('\r\n') + '\r\n';
   }

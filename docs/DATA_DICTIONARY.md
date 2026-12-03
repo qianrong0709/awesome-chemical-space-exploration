@@ -13,6 +13,7 @@
 | primary_category / tags | 唯一主类 / 可交叉检索的标签 |
 | relevance_note | 收录理由，不冒充作者结论 |
 | reading_question | 后续阅读全文需要回答的问题 |
+| translations.en.relevance_note / translations.en.reading_question | 对应收录理由和阅读问题的英文文案；当前 69 条记录均须填写 |
 | sources | 实际核查来源的 URL 与核查层级 |
 | metadata_verified_on | 题录核查日期，使用 Asia/Shanghai 的日期 |
 | reading_status | metadata_only、abstract_checked、fulltext_reviewed |
@@ -21,6 +22,12 @@
 | evidence_locators | 支持证据分类的原文章节、页码、图或表 |
 
 `evidence_types=[]` 代表尚未核查，不能解释为“没有实验”。摘要提到实验不等于已核查实验流程、样本量或结果分母。
+
+## 双语文案
+
+中文 `relevance_note`、`reading_question` 与 `translations.en` 下的两个英文同名字段一一对应。新增或修改文献时同步维护两种语言，保持问题、限定条件与证据边界一致；不将导读改写成未经核实的性能结论。原始题名、简称、作者、DOI 和版本标识不随语言切换翻译。
+
+英文界面读取 `translations.en`；搜索同时覆盖中英导读与阅读问题。浏览器 CSV 导出按当前语言选择列头和导读，并保留原始书目信息。
 
 ## 标识、日期与版本
 

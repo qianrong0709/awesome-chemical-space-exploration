@@ -23,7 +23,7 @@ PAGES = (
      "了解化学空间雷达的主题范围、来源核查、阅读卡与文献证据记录方式。"),
 )
 SHARED_SCRIPTS = [
-    "assets/site-config.js", "assets/catalog-core.js", "assets/app.js",
+    "assets/site-config.js", "assets/i18n.js", "assets/catalog-core.js", "assets/app.js",
 ]
 
 
@@ -66,7 +66,7 @@ class PageStructure(HTMLParser):
             self.scripts.append(urlsplit(attrs.get("src", "")).path)
         for attribute in ("href", "src"):
             if attrs.get(attribute):
-                self.references.append((tag, attrs[attribute]))
+                self.references.append((tag, attrs[attribute], attrs))
 
     def handle_endtag(self, tag):
         if tag == "nav":
@@ -78,7 +78,7 @@ def navigation(current_page):
     for page_id, filename, label, _, _ in PAGES:
         active = ' active' if page_id == current_page else ''
         current = ' aria-current="page"' if page_id == current_page else ''
-        links.append(f'<a class="nav-link{active}" href="{filename}"{current}>{label}</a>')
+        links.append(f'<a class="nav-link{active}" href="{filename}"{current} data-i18n="nav.{page_id}">{label}</a>')
     return "".join(links)
 
 
@@ -97,7 +97,7 @@ def render_pages():
             nav_links=navigation(page_id),
             page_content=content,
             page_overlays=overlays,
-            hero_script='  <script src="assets/hero.js?v=20261203-2" defer></script>\n' if page_id == "home" else "",
+            hero_script='  <script src="assets/hero.js?v=20261203-4" defer></script>\n' if page_id == "home" else "",
         )
     return rendered
 
@@ -132,10 +132,15 @@ def validate_pages(rendered):
         if page.scripts != expected_scripts:
             raise ValueError(f"{filename}: unexpected script order or non-home hero script")
 
-        for tag, reference in page.references:
+        for tag, reference, attributes in page.references:
             url = urlsplit(reference)
             if url.scheme or url.netloc:
-                raise ValueError(f"{filename}: unexpected remote or non-local reference: {reference}")
+                approved_github = "https://github.com/qianrong0709/awesome-chemical-space-exploration"
+                if (tag == "a" and reference == approved_github
+                        and attributes.get("target") == "_blank"
+                        and "noopener" in attributes.get("rel", "").split()):
+                    continue
+                raise ValueError(f"{filename}: unexpected remote resource or unapproved link: {reference}")
             target = (ROOT / unquote(url.path or filename)).resolve()
             try:
                 target.relative_to(ROOT)

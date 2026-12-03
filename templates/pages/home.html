@@ -2,23 +2,21 @@
       <div class="hero-grid" aria-hidden="true"></div>
       <div class="wrap hero-inner">
         <div class="hero-copy">
-          <h1 id="hero-title">从分子出发，<br>探索化学之海。</h1>
-          <p class="hero-description">连接表示、生成与反馈。把分散的论文，<br class="desktop-break">整理成一张可以持续探索的研究地图。</p>
-          <div class="hero-actions"><a class="button button-mint" href="papers.html">开始探索文献 <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a><a class="button button-dark" href="map.html">查看文献地图 <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"></use></svg></a></div>
-          <div class="hero-topics"><span>表示</span><i>—</i><span>生成</span><i>—</i><span>探索</span><i>—</i><span>反馈</span></div>
+          <h1 id="hero-title" data-i18n-html="home.title">从分子出发，<br>探索化学之海。</h1>
+          <p class="hero-description" data-i18n-html="home.description">连接表示、生成与反馈。把分散的论文，<br class="desktop-break">整理成一张可以持续探索的研究地图。</p>
+          <div class="hero-actions"><a class="button button-mint" href="papers.html"><span data-i18n="home.explore">开始探索文献</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a><a class="button button-dark" href="map.html"><span data-i18n="home.map">查看文献地图</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"></use></svg></a></div>
+          <div class="hero-topics"><span data-i18n="home.representation">表示</span><i>—</i><span data-i18n="home.generation">生成</span><i>—</i><span data-i18n="home.exploration">探索</span><i>—</i><span data-i18n="home.feedback">反馈</span></div>
         </div>
         <div class="space-visual">
           <canvas id="space-canvas" aria-hidden="true"></canvas>
-
           <div class="visual-bottom"><button id="motion-toggle" type="button" aria-pressed="false">暂停动态</button></div>
         </div>
-        <div class="hero-stats" id="hero-stats" aria-label="文献库统计"><div><strong>—</strong><span>收录文献</span></div><div><strong>07</strong><span>研究维度</span></div><div><strong>—</strong><span>发表年份跨度</span></div><div><strong>—</strong><span>最近核对</span></div></div>
+        <div class="hero-stats" id="hero-stats" aria-label="文献库统计" data-i18n-aria-label="home.stats"><div><strong>—</strong><span data-i18n="home.paperCount">收录文献</span></div><div><strong>07</strong><span data-i18n="home.dimensions">研究维度</span></div><div><strong>—</strong><span data-i18n="home.years">发表年份跨度</span></div><div><strong>—</strong><span data-i18n="home.updated">最近核对</span></div></div>
       </div>
-      <div class="hero-foot wrap"><span><span class="status-dot"></span> 持续生长的文献地图</span><a href="map.html">继续探索 <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"></use></svg></a></div>
+      <div class="hero-foot wrap"><span><span class="status-dot"></span> <span data-i18n="home.livingMap">持续生长的文献地图</span></span><a href="map.html"><span data-i18n="home.continue">继续探索</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"></use></svg></a></div>
     </section>
-
-    <section class="section wrap home-portal" aria-label="继续探索">
-      <a class="portal-link" href="map.html"><div><h2>文献地图</h2><p>按研究主题与发表年份，查看现有收录的分布。</p></div><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
-      <a class="portal-link" href="papers.html"><div><h2>文献库</h2><p>搜索、筛选和比较文献，整理自己的待读清单。</p></div><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
-      <a class="portal-link" href="about.html"><div><h2>收录方法</h2><p>了解主题范围、来源核查与阅读证据的记录方式。</p></div><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+    <section class="section wrap home-portal" aria-label="继续探索" data-i18n-aria-label="home.continue">
+      <a class="portal-link" href="map.html"><div><h2 data-i18n="nav.map">文献地图</h2><p data-i18n="home.portalMap">按研究主题与发表年份，查看现有收录的分布。</p></div><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+      <a class="portal-link" href="papers.html"><div><h2 data-i18n="nav.papers">文献库</h2><p data-i18n="home.portalPapers">搜索、筛选和比较文献，整理自己的待读清单。</p></div><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+      <a class="portal-link" href="about.html"><div><h2 data-i18n="nav.about">收录方法</h2><p data-i18n="home.portalAbout">了解主题范围、来源核查与阅读证据的记录方式。</p></div><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
     </section>

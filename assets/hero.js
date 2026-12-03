@@ -5,16 +5,28 @@
   if (!canvas) return;
   var root = document.documentElement;
   var motionToggle = document.getElementById('motion-toggle');
+  var canvasUnavailable = false;
+
+  function label(zh, en) {
+    return window.RadarI18n && window.RadarI18n.lang() === 'en' ? en : zh;
+  }
 
   function unavailable() {
+    canvasUnavailable = true;
     canvas.setAttribute('data-canvas-unavailable', 'true');
     root.dataset.motion = 'paused';
     if (!motionToggle) return;
     motionToggle.disabled = true;
-    motionToggle.textContent = '动态不可用';
+    motionToggle.textContent = label('动态不可用', 'Animation unavailable');
     motionToggle.setAttribute('aria-pressed', 'true');
-    motionToggle.title = '当前浏览器无法绘制球体。';
+    motionToggle.title = label('当前浏览器无法绘制球体。', 'This browser cannot draw the globe.');
   }
+
+  // Language changes update labels without restarting or resuming the globe.
+  window.addEventListener('radar-language-change', function () {
+    if (canvasUnavailable) unavailable();
+    else updateMotionControl();
+  });
 
   var ctx;
   try {
@@ -293,14 +305,15 @@
   }
 
   function updateMotionControl() {
-    // This state also pauses CSS water motion, including when the hero is away.
+    // Keep the motion state synchronized when the hero is off screen.
     root.dataset.motion = canAnimate() ? 'running' : 'paused';
     if (!motionToggle) return;
     motionToggle.disabled = reducedMotion;
     motionToggle.setAttribute('aria-pressed', String(userPaused || reducedMotion));
-    motionToggle.textContent = reducedMotion ? '已减弱动态' : (userPaused ? '继续动态' : '暂停动态');
-    motionToggle.title = reducedMotion ? '跟随系统减弱动态设置，球体与水纹保持静止。' :
-      (userPaused ? '继续球体动态。' : '暂停球体动态。');
+    motionToggle.textContent = reducedMotion ? label('已减弱动态', 'Reduced motion') :
+      (userPaused ? label('继续动态', 'Resume animation') : label('暂停动态', 'Pause animation'));
+    motionToggle.title = reducedMotion ? label('跟随系统减弱动态设置，球体保持静止。', 'The globe stays still to respect your system reduced-motion setting.') :
+      (userPaused ? label('继续球体动态。', 'Resume the globe animation.') : label('暂停球体动态。', 'Pause the globe animation.'));
   }
 
   function tick(time) {

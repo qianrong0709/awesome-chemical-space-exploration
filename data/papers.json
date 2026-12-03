@@ -42,7 +42,13 @@
       "reading_status": "abstract_checked",
       "evidence_review_status": "pending",
       "evidence_types": [],
-      "evidence_locators": []
+      "evidence_locators": [],
+      "translations": {
+        "en": {
+          "relevance_note": "A foundational entry point for exploring continuous chemical space through molecular encoding, latent-variable manipulation, and decoding.",
+          "reading_question": "How do representation distances, invalid decoding, and property predictors each limit latent-space optimization?"
+        }
+      }
     },
     {
       "id": "CS-0002",
@@ -75,7 +81,13 @@
       "reading_status": "abstract_checked",
       "evidence_review_status": "pending",
       "evidence_types": [],
-      "evidence_locators": []
+      "evidence_locators": [],
+      "translations": {
+        "en": {
+          "relevance_note": "Provides standardized evaluation tasks for distribution learning, goal-directed optimization, and conventional search baselines.",
+          "reading_question": "Which exploration capabilities do benchmark scores capture, and which questions about budgets, synthesis, and function do they leave unanswered?"
+        }
+      }
     },
     {
       "id": "CS-0003",
@@ -112,7 +124,13 @@
       "reading_status": "abstract_checked",
       "evidence_review_status": "pending",
       "evidence_types": [],
-      "evidence_locators": []
+      "evidence_locators": [],
+      "translations": {
+        "en": {
+          "relevance_note": "A reference approach for selecting batches, evaluating candidates, and updating a surrogate model within a fixed molecular library.",
+          "reading_question": "How should oracle budgets and batch-selection strategies be compared? What distinguishes evidence from computational scores from evidence based on measured activity?"
+        }
+      }
     },
     {
       "id": "CS-0004",
@@ -143,7 +161,13 @@
       "reading_status": "metadata_only",
       "evidence_review_status": "pending",
       "evidence_types": [],
-      "evidence_locators": []
+      "evidence_locators": [],
+      "translations": {
+        "en": {
+          "relevance_note": "An example of conditioning molecular decoding on protein representations, suitable for comparison with shared-space and latent-mapping approaches.",
+          "reading_question": "How does the conditioning signal enter the decoder? Does the evaluation demonstrate that the model actually uses target information?"
+        }
+      }
     },
     {
       "id": "CS-0005",
@@ -174,7 +198,13 @@
       "reading_status": "abstract_checked",
       "evidence_review_status": "pending",
       "evidence_types": [],
-      "evidence_locators": []
+      "evidence_locators": [],
+      "translations": {
+        "en": {
+          "relevance_note": "Uses domain adaptation and sampling strategies to examine how generative language models change the range of structures explored.",
+          "reading_question": "How can domain adaptation, novelty, and functional outcomes be assessed separately? What evidence is needed to establish applicability to other small-molecule classes?"
+        }
+      }
     },
     {
       "id": "CS-0006",
@@ -208,7 +238,13 @@
       "reading_status": "abstract_checked",
       "evidence_review_status": "pending",
       "evidence_types": [],
-      "evidence_locators": []
+      "evidence_locators": [],
+      "translations": {
+        "en": {
+          "relevance_note": "Uses synthetic-pathway generation to study local analogue exploration and global goal-directed optimization in reaction-defined space.",
+          "reading_question": "How far does the space allowed by reaction rules exceed the space the model can actually reach? How should planning feasibility be distinguished from experimental synthesis success?"
+        }
+      }
     },
     {
       "id": "CS-0007",
@@ -239,7 +275,13 @@
       "reading_status": "abstract_checked",
       "evidence_review_status": "pending",
       "evidence_types": [],
-      "evidence_locators": []
+      "evidence_locators": [],
+      "translations": {
+        "en": {
+          "relevance_note": "Combines protein–molecule contrastive alignment with molecular latent optimization, enabling comparison of conditional decoding and shared-space navigation.",
+          "reading_question": "How is the aligned space connected to decodable latent variables? Does latent optimization update the model, and how should target specificity be tested?"
+        }
+      }
     },
     {
       "id": "CS-0008",
@@ -270,7 +312,13 @@
       "reading_status": "abstract_checked",
       "evidence_review_status": "pending",
       "evidence_types": [],
-      "evidence_locators": []
+      "evidence_locators": [],
+      "translations": {
+        "en": {
+          "relevance_note": "Connects reaction-based candidate construction, policy learning, multifidelity evaluation, and chemical-space coverage metrics.",
+          "reading_question": "Which representation and threshold define #Circles? How can exploration coverage and evaluation cost be compared under the same budget?"
+        }
+      }
     },
     {
       "short_name": "ChemBang",
@@ -304,7 +352,13 @@
       "evidence_review_status": "pending",
       "evidence_types": [],
       "evidence_locators": [],
-      "id": "CS-0009"
+      "id": "CS-0009",
+      "translations": {
+        "en": {
+          "relevance_note": "Extracts transformations from matched pairs of synthesized molecules to expand the structural neighbourhood of a seed through substituent changes, ring replacements, and ring expansion.",
+          "reading_question": "How does the source catalogue bias the space reached by its transformations? How strongly do common transformations and commercial availability support a claim of synthesizability?"
+        }
+      }
     },
     {
       "short_name": "Chemical-space visualization survey",
@@ -343,7 +397,13 @@
         "Moayad Alnammi",
         "Moataz Ahmed"
       ],
-      "id": "CS-0010"
+      "id": "CS-0010",
+      "translations": {
+        "en": {
+          "relevance_note": "Connects featurization, dimensionality reduction, clustering, and evaluation into an end-to-end workflow for visualizing libraries at different scales.",
+          "reading_question": "How can very large chemical maps be evaluated jointly for neighbourhood preservation, chemical meaning, and computational cost?"
+        }
+      }
     },
     {
       "short_name": "COMPRESS",
@@ -381,7 +441,13 @@
         "Seungmin Yoon",
         "Alex Dickson"
       ],
-      "id": "CS-0011"
+      "id": "CS-0011",
+      "translations": {
+        "en": {
+          "relevance_note": "Compresses molecular interaction fields into physically interpretable spatial sites and uses decoding to relate site edits to structural changes.",
+          "reading_question": "How does compression affect interaction information? How does decoding reliability change after editing charges, sizes, or sites in the compressed representation?"
+        }
+      }
     },
     {
       "short_name": "Diversity vs. scaling",
@@ -422,7 +488,13 @@
         "Jon Paul Janet",
         "Nicklas Österbacka"
       ],
-      "id": "CS-0012"
+      "id": "CS-0012",
+      "translations": {
+        "en": {
+          "relevance_note": "Compares the effects of model scaling, dataset scaling, and training-set diversification on hit generation and structural diversity.",
+          "reading_question": "How should training-pair counts and sampling budgets be controlled to separate the contributions of data diversity and model size?"
+        }
+      }
     },
     {
       "short_name": "FlowMol3",
@@ -457,7 +529,13 @@
         "Ian Dunn",
         "David R. Koes"
       ],
-      "id": "CS-0013"
+      "id": "CS-0013",
+      "translations": {
+        "en": {
+          "relevance_note": "Applies multimodal flow matching to the joint atom-level distribution, offering a route to assess the chemical, geometric, and distributional quality of generated 3D candidates.",
+          "reading_question": "Do structural validity, ring-system distributions, and acceptable geometry agree? Does high validity translate into broader sampling of useful chemical space?"
+        }
+      }
     },
     {
       "short_name": "HME",
@@ -503,7 +581,13 @@
         "Li Yuan",
         "Yonghong Tian"
       ],
-      "id": "CS-0014"
+      "id": "CS-0014",
+      "translations": {
+        "en": {
+          "relevance_note": "Combines sequence, topology, geometry, and fragment representations to connect natural-language conditions with molecular structure navigation.",
+          "reading_question": "How are the modalities aligned into a representation that supports generation? Do fragment blueprints retain structural control when conditions are combined or tasks are unseen?"
+        }
+      }
     },
     {
       "short_name": "Molecule-generation evaluation review",
@@ -541,7 +625,13 @@
         "Sisi Yuan",
         "Xuan Lin"
       ],
-      "id": "CS-0015"
+      "id": "CS-0015",
+      "translations": {
+        "en": {
+          "relevance_note": "A review linking generative architectures, general and pocket-conditioned tasks, and common benchmarks to help organize dimensions for comparison.",
+          "reading_question": "Were reported results obtained with the same data, sampling, and evaluation settings? Which differences make direct comparisons inappropriate?"
+        }
+      }
     },
     {
       "short_name": "MolGenBench",
@@ -573,7 +663,13 @@
       "evidence_types": [],
       "evidence_locators": [],
       "authors": [],
-      "id": "CS-0016"
+      "id": "CS-0016",
+      "translations": {
+        "en": {
+          "relevance_note": "Combines de novo generation and hit-to-lead optimization to assess coverage of target-related bioactive space, generalization, and structural risks.",
+          "reading_question": "What conclusions about exploration are supported separately by rediscovery of known actives, tests on unseen targets, and structural plausibility?"
+        }
+      }
     },
     {
       "short_name": "Multi-objective generative chemistry",
@@ -611,7 +707,13 @@
         "Robin A. Fairhurst",
         "Jessica Lanini"
       ],
-      "id": "CS-0017"
+      "id": "CS-0017",
+      "translations": {
+        "en": {
+          "relevance_note": "Examines how objective definition, trade-offs, and evaluation shape generative exploration within drug-discovery workflows.",
+          "reading_question": "Which regions of chemical space do weighted scores, constraints, and Pareto fronts each favour during search?"
+        }
+      }
     },
     {
       "short_name": "PFM",
@@ -644,7 +746,13 @@
       "evidence_review_status": "pending",
       "evidence_types": [],
       "evidence_locators": [],
-      "id": "CS-0018"
+      "id": "CS-0018",
+      "translations": {
+        "en": {
+          "relevance_note": "Incorporates pocket information and atom-type–coordinate coupling into perturbed conditional paths, providing an example of probability-path design for molecular exploration.",
+          "reading_question": "How do path design, guidance strength, and sampling steps each affect candidate quality, coverage, and computational budget?"
+        }
+      }
     },
     {
       "short_name": "PrexSyn",
@@ -690,7 +798,13 @@
       "evidence_review_status": "pending",
       "evidence_types": [],
       "evidence_locators": [],
-      "id": "CS-0019"
+      "id": "CS-0019",
+      "translations": {
+        "en": {
+          "relevance_note": "Learns a mapping between properties and synthetic pathways from large-scale pathway data, using combinations of property queries to control sampling and optimization of reachable molecules.",
+          "reading_question": "How do logical combinations of property queries change coverage of reachable space? Does accurate pathway reconstruction imply experimental synthesizability?"
+        }
+      }
     },
     {
       "short_name": "SmileyLlama",
@@ -730,7 +844,13 @@
         "Thomas D. Bannister",
         "Teresa Head-Gordon"
       ],
-      "id": "CS-0020"
+      "id": "CS-0020",
+      "translations": {
+        "en": {
+          "relevance_note": "Adapts a general-purpose language model to generate molecular strings, connecting prompt conditioning, preference optimization, and directed exploration.",
+          "reading_question": "How can prompt adherence and structural novelty be evaluated together? What are the separate contributions of retained language capabilities, chemical adaptation, and subsequent optimization?"
+        }
+      }
     },
     {
       "short_name": "SpaceGFN",
@@ -763,7 +883,13 @@
       "evidence_review_status": "pending",
       "evidence_types": [],
       "evidence_locators": [],
-      "id": "CS-0021"
+      "id": "CS-0021",
+      "translations": {
+        "en": {
+          "relevance_note": "Separates space definition from sampling: users specify building blocks and reactions, then perform property-biased sampling and local editing within the resulting molecular universe.",
+          "reading_question": "How do chemical priors introduced by a programmable space alter coverage and bias? Can optimization scores from different molecular universes be compared directly?"
+        }
+      }
     },
     {
       "short_name": "SyntheMol-RL",
@@ -797,7 +923,13 @@
       "evidence_review_status": "pending",
       "evidence_types": [],
       "evidence_locators": [],
-      "id": "CS-0022"
+      "id": "CS-0022",
+      "translations": {
+        "en": {
+          "relevance_note": "Uses reinforcement learning to select building blocks in reaction space, jointly targeting antibacterial activity and solubility while connecting generation with synthesis and experimental testing.",
+          "reading_question": "Relative to tree search and virtual screening, do gains come from policy generalization, objective weights, or post-processing? How many compounds enter each experimental stage?"
+        }
+      }
     },
     {
       "short_name": "SynthSense",
@@ -836,7 +968,13 @@
       "evidence_review_status": "pending",
       "evidence_types": [],
       "evidence_locators": [],
-      "id": "CS-0023"
+      "id": "CS-0023",
+      "translations": {
+        "en": {
+          "relevance_note": "Uses retrosynthetic feedback to design molecule-level and batch-level rewards that incorporate available starting materials, preferred reactions, and route coherence into generative optimization.",
+          "reading_question": "Could rewarding shared synthetic routes overexploit a few chemotypes? How does coverage in virtual parallel-synthesis plates relate to actual synthesis success?"
+        }
+      }
     },
     {
       "short_name": "TarPass",
@@ -884,7 +1022,13 @@
         "Tingjun Hou",
         "Yu Kang"
       ],
-      "id": "CS-0024"
+      "id": "CS-0024",
+      "translations": {
+        "en": {
+          "relevance_note": "Uses target-specific interactions and reference active molecules to test whether a generator makes use of target information.",
+          "reading_question": "Compared with random sampling and unconditional models, do target specificity, synthesizability, and drug-likeness improve together?"
+        }
+      }
     },
     {
       "short_name": "Unfamiliarity / JMM",
@@ -923,7 +1067,13 @@
         "Luke Rossen",
         "Francesca Grisoni"
       ],
-      "id": "CS-0025"
+      "id": "CS-0025",
+      "translations": {
+        "en": {
+          "relevance_note": "Combines molecular reconstruction and property prediction to estimate distribution shifts and support reliable screening of novel candidates.",
+          "reading_question": "How do reconstruction error, embedding distance, and predictive uncertainty affect candidate prioritization at the edge of the training chemical space?"
+        }
+      }
     },
     {
       "short_name": "AMDiff",
@@ -971,7 +1121,13 @@
         "Yong Huang",
         "Jia Li"
       ],
-      "id": "CS-0026"
+      "id": "CS-0026",
+      "translations": {
+        "en": {
+          "relevance_note": "Uses consistency learning across atom-level and motif-level views for pocket-conditioned generation, helping examine how structural granularity affects exploration.",
+          "reading_question": "How do the motif vocabulary and atom-level generation jointly constrain new scaffolds? How should performance on unseen targets be validated?"
+        }
+      }
     },
     {
       "short_name": "Chemical space · Reymond",
@@ -1005,7 +1161,13 @@
       "authors": [
         "Jean-Louis Reymond"
       ],
-      "id": "CS-0027"
+      "id": "CS-0027",
+      "translations": {
+        "en": {
+          "relevance_note": "Uses molecular similarity and maps spanning different fields to examine definitions of chemical space and their dependence on representation.",
+          "reading_question": "What boundaries are implied when sets of structures, numerical descriptor spaces, and two-dimensional maps are each called chemical space?"
+        }
+      }
     },
     {
       "short_name": "DiffGui",
@@ -1038,7 +1200,13 @@
       "evidence_review_status": "pending",
       "evidence_types": [],
       "evidence_locators": [],
-      "id": "CS-0028"
+      "id": "CS-0028",
+      "translations": {
+        "en": {
+          "relevance_note": "Combines atom and bond diffusion with property guidance for pocket-conditioned generation and fragment-guided lead optimization.",
+          "reading_question": "Can property guidance conflict with pocket constraints? How can improved computational scores be distinguished from improved experimental activity?"
+        }
+      }
     },
     {
       "short_name": "DiffSMol",
@@ -1082,7 +1250,13 @@
         "Daniel Adu-Ampratwum",
         "Xia Ning"
       ],
-      "id": "CS-0029"
+      "id": "CS-0029",
+      "translations": {
+        "en": {
+          "relevance_note": "Combines ligand-shape representations, shape guidance, and pocket guidance to explore molecular graphs that change while retaining geometric features.",
+          "reading_question": "How are shape similarity and pocket guidance balanced? Do the new molecular graphs retain the key features required for binding?"
+        }
+      }
     },
     {
       "short_name": "DyRAMO",
@@ -1123,7 +1297,13 @@
         "Teruki Honma",
         "Kei Terayama"
       ],
-      "id": "CS-0030"
+      "id": "CS-0030",
+      "translations": {
+        "en": {
+          "relevance_note": "Connects the applicability domains of multiple property models with multi-objective design to examine how prediction reliability constrains exploration.",
+          "reading_question": "How does adjusting applicability-domain thresholds change reachable space? Do better surrogate scores correspond to credible improvements in properties?"
+        }
+      }
     },
     {
       "short_name": "ECloudGen",
@@ -1154,7 +1334,13 @@
       "evidence_review_status": "pending",
       "evidence_types": [],
       "evidence_locators": [],
-      "id": "CS-0031"
+      "id": "CS-0031",
+      "translations": {
+        "en": {
+          "relevance_note": "Uses electron clouds as a latent variable connecting ligand data with protein–ligand complex data, offering a route to expand target-conditioned chemical space.",
+          "reading_question": "Does structuring the latent variable improve coverage of new, decodable regions? How does the electron-cloud representation convey pocket-specific information?"
+        }
+      }
     },
     {
       "short_name": "Evaluation choices",
@@ -1189,7 +1375,13 @@
         "Rıza Özçelik",
         "Francesca Grisoni"
       ],
-      "id": "CS-0032"
+      "id": "CS-0032",
+      "translations": {
+        "en": {
+          "relevance_note": "Examines confounding between generated-library size and common metrics to support fair comparisons and candidate selection.",
+          "reading_question": "Can uniqueness, diversity, and distributional similarity be compared directly when different numbers of molecules are generated?"
+        }
+      }
     },
     {
       "short_name": "GenMol",
@@ -1233,7 +1425,13 @@
         "Weili Nie",
         "Arash Vahdat"
       ],
-      "id": "CS-0033"
+      "id": "CS-0033",
+      "translations": {
+        "en": {
+          "relevance_note": "Uses discrete diffusion and repeated masking of fragment strings to connect de novo design, fragment constraints, and lead optimization within one sampling framework.",
+          "reading_question": "How does fragment remasking determine the scale of local edits? How does context guidance affect structural retention, exploration range, and optimization budget?"
+        }
+      }
     },
     {
       "short_name": "MF-BO Drug Discovery",
@@ -1267,7 +1465,13 @@
       "evidence_review_status": "pending",
       "evidence_types": [],
       "evidence_locators": [],
-      "id": "CS-0034"
+      "id": "CS-0034",
+      "translations": {
+        "en": {
+          "relevance_note": "Treats docking, single-concentration inhibition, and dose–response assays as different fidelity levels to study joint selection of candidates and evaluation stages.",
+          "reading_question": "Which patterns of chemical diversity and correlations between fidelities make multifidelity search useful? How can costs be compared consistently across docking, synthesis, and activity assays?"
+        }
+      }
     },
     {
       "short_name": "MolDAIS",
@@ -1298,7 +1502,13 @@
       "evidence_review_status": "pending",
       "evidence_types": [],
       "evidence_locators": [],
-      "id": "CS-0035"
+      "id": "CS-0035",
+      "translations": {
+        "en": {
+          "relevance_note": "Uses feedback to identify task-relevant subspaces within precomputed descriptor libraries, offering an interpretable approach to library optimization with limited data.",
+          "reading_question": "Which search tasks benefit from adaptive subspaces compared with fixed dimensionality reduction? Are subspace uncertainty and inference costs included in the evaluation?"
+        }
+      }
     },
     {
       "short_name": "MOLRL",
@@ -1339,7 +1549,13 @@
         "Daniel Burkhardt",
         "Govinda Bhisetti"
       ],
-      "id": "CS-0036"
+      "id": "CS-0036",
+      "translations": {
+        "en": {
+          "relevance_note": "Learns an optimization policy in the continuous latent space of a pretrained autoencoder to study molecular property navigation under structural constraints.",
+          "reading_question": "Does the same policy remain effective across different latent spaces? How do latent geometry, trust regions and structural constraints affect the search?"
+        }
+      }
     },
     {
       "short_name": "Multi-level BO",
@@ -1378,7 +1594,13 @@
       "evidence_review_status": "pending",
       "evidence_types": [],
       "evidence_locators": [],
-      "id": "CS-0037"
+      "id": "CS-0037",
+      "translations": {
+        "en": {
+          "relevance_note": "Compresses the candidate space at multiple coarse-graining resolutions and transfers neighborhood information from lower resolutions to higher-resolution free-energy optimization.",
+          "reading_question": "How does hierarchical compression balance combinatorial complexity against chemical detail? Do gains in coarse-grained membrane models transfer to other molecular objectives?"
+        }
+      }
     },
     {
       "short_name": "RxnFlow",
@@ -1419,7 +1641,13 @@
       "evidence_review_status": "pending",
       "evidence_types": [],
       "evidence_locators": [],
-      "id": "CS-0038"
+      "id": "CS-0038",
+      "translations": {
+        "en": {
+          "relevance_note": "Uses action-space subsampling to scale reaction-based generation to larger building-block catalogs and studies generation and conditional optimization after the catalog changes.",
+          "reading_question": "How does action subsampling affect coverage and reward estimation? Which reaction and building-block assumptions must still hold when expanding the catalog without retraining?"
+        }
+      }
     },
     {
       "short_name": "SemlaFlow",
@@ -1458,7 +1686,13 @@
         "Jon Paul Janet",
         "Simon Olsson"
       ],
-      "id": "CS-0039"
+      "id": "CS-0039",
+      "translations": {
+        "en": {
+          "relevance_note": "Uses equivariant flow matching to jointly sample atoms, bonds, coordinates and charges, offering a route to compare the speed and chemical quality of 3D molecular exploration.",
+          "reading_question": "Which structural distributions shift when sampling uses fewer steps? Beyond validity, how should the geometric quality and novelty of generated structures be measured?"
+        }
+      }
     },
     {
       "short_name": "SGEDiff",
@@ -1499,7 +1733,13 @@
         "Yun Tang",
         "Weihua Li"
       ],
-      "id": "CS-0040"
+      "id": "CS-0040",
+      "translations": {
+        "en": {
+          "relevance_note": "Combines local interaction subgraphs with global pocket representations and incorporates pocket prediction into generation for unseen proteins.",
+          "reading_question": "How do local subgraphs and pocket prediction each change candidate coverage, and how do pocket-localization errors propagate to the generated molecules?"
+        }
+      }
     },
     {
       "short_name": "SiMGen",
@@ -1542,7 +1782,13 @@
         "Christian Holm",
         "Gábor Csányi"
       ],
-      "id": "CS-0041"
+      "id": "CS-0041",
+      "translations": {
+        "en": {
+          "relevance_note": "Uses similarity kernels over local atomic environments to drive generation, providing a comparison for shape control and fragment guidance without training a dedicated generator.",
+          "reading_question": "How do the local environments of reference molecules constrain the structures that can be generated? How can the effects of zero-shot generation and subsequent pretrained force-field refinement be separated?"
+        }
+      }
     },
     {
       "short_name": "SynFlowNet",
@@ -1584,7 +1830,13 @@
       "evidence_review_status": "pending",
       "evidence_types": [],
       "evidence_locators": [],
-      "id": "CS-0042"
+      "id": "CS-0042",
+      "translations": {
+        "en": {
+          "relevance_note": "Builds candidates through chemical reactions and purchasable reactants with a generative flow network, examining the balance between diversity and high-reward modes under synthesis constraints.",
+          "reading_question": "Why can reaction encoding produce invalid backward trajectories? How do forward and backward policies affect mode coverage and independent retrosynthesis assessment?"
+        }
+      }
     },
     {
       "short_name": "Visual navigation · Sosnin",
@@ -1620,7 +1872,13 @@
       "authors": [
         "Sergey Sosnin"
       ],
-      "id": "CS-0043"
+      "id": "CS-0043",
+      "translations": {
+        "en": {
+          "relevance_note": "Surveys visual navigation methods for large compound collections and connects interactive exploration with model validation.",
+          "reading_question": "What are the trade-offs between projected neighborhoods, interpretability and interactive generation? Does visual proximity preserve the chemical meaning of the original space?"
+        }
+      }
     },
     {
       "short_name": "ChemFlow",
@@ -1660,7 +1918,13 @@
         "Yue Song",
         "Yuanqi Du"
       ],
-      "id": "CS-0044"
+      "id": "CS-0044",
+      "translations": {
+        "en": {
+          "relevance_note": "Formulates latent-space navigation as the evolution of a distribution under a vector field for property-guided and diversity-guided molecular manipulation.",
+          "reading_question": "How do flow priors and supervision change exploration paths? Do property gains come at the expense of coverage or decoding reliability?"
+        }
+      }
     },
     {
       "short_name": "ChemProjector",
@@ -1697,7 +1961,13 @@
       "evidence_review_status": "pending",
       "evidence_types": [],
       "evidence_locators": [],
-      "id": "CS-0045"
+      "id": "CS-0045",
+      "translations": {
+        "en": {
+          "relevance_note": "Represents synthetic pathways in postfix notation to project a target structure into a space reachable through reactions and building blocks, then explores nearby analogs.",
+          "reading_question": "How much do target properties change when a structure is projected to a reachable analog? What further validation is needed between pathway reconstruction and experimental synthesis?"
+        }
+      }
     },
     {
       "short_name": "ClickGen",
@@ -1730,7 +2000,13 @@
       "evidence_review_status": "pending",
       "evidence_types": [],
       "evidence_locators": [],
-      "id": "CS-0046"
+      "id": "CS-0046",
+      "translations": {
+        "en": {
+          "relevance_note": "Assembles molecules through modular reactions, combining reinforcement learning with inpainting to study directed exploration under synthesis constraints.",
+          "reading_question": "Which scaffolds can a small set of modular reactions cover? How should predicted binding, independent synthesis planning and experimental results be evaluated separately?"
+        }
+      }
     },
     {
       "short_name": "CLM systematic review",
@@ -1765,7 +2041,13 @@
         "Hector Flores-Hernandez",
         "Emmanuel Martinez-Ledesma"
       ],
-      "id": "CS-0047"
+      "id": "CS-0047",
+      "translations": {
+        "en": {
+          "relevance_note": "Surveys representations, strategies for biasing generation and common metrics in chemical language models as an entry point for comparing model families.",
+          "reading_question": "How do training-set size, molecular representation and generation bias jointly affect validity, novelty and evaluation outcomes?"
+        }
+      }
     },
     {
       "short_name": "CSearch",
@@ -1796,7 +2078,13 @@
       "evidence_review_status": "pending",
       "evidence_types": [],
       "evidence_locators": [],
-      "id": "CS-0048"
+      "id": "CS-0048",
+      "translations": {
+        "en": {
+          "relevance_note": "Combines fragment-based virtual synthesis with global optimization, providing a search baseline for objective-driven molecular design.",
+          "reading_question": "Does surrogate scoring error increase on candidates found by optimization? How can combinability under BRICS rules be distinguished from practical synthesizability?"
+        }
+      }
     },
     {
       "short_name": "DiffSBDD",
@@ -1850,7 +2138,13 @@
         "Michael Bronstein",
         "Bruno Correia"
       ],
-      "id": "CS-0049"
+      "id": "CS-0049",
+      "translations": {
+        "en": {
+          "relevance_note": "Connects de novo generation, property optimization, negative design and molecular inpainting within a single pocket-conditioned diffusion model.",
+          "reading_question": "Which new structures are explored by inpainting and optimization under different constraints? Does negative design account for both target and non-target pockets?"
+        }
+      }
     },
     {
       "short_name": "DLTM",
@@ -1871,7 +2165,7 @@
         "property-optimization"
       ],
       "relevance_note": "用性质域标签控制嵌入与分子翻译，为不依赖匹配分子对的结构优化提供补充路线。",
-      "reading_question": "域标签如何改变表示和候选多样性？在药物相似性及合成约束加入后，基准性质提升能否保留？",
+      "reading_question": "域标签如何改变表示和候选多样性？在类药性及合成约束加入后，基准性质提升能否保留？",
       "sources": [
         {
           "url": "https://pubmed.ncbi.nlm.nih.gov/38395182/",
@@ -1890,7 +2184,13 @@
         "Qingwen Wu",
         "Yansen Su"
       ],
-      "id": "CS-0050"
+      "id": "CS-0050",
+      "translations": {
+        "en": {
+          "relevance_note": "Uses property-domain labels to control embeddings and molecular translation, offering a complementary optimization route that does not require matched molecular pairs.",
+          "reading_question": "How do domain labels change representations and candidate diversity? Are benchmark property gains retained when drug-likeness and synthesis constraints are imposed?"
+        }
+      }
     },
     {
       "short_name": "Drug-like space · Lavecchia",
@@ -1926,7 +2226,13 @@
       "authors": [
         "Antonio Lavecchia"
       ],
-      "id": "CS-0051"
+      "id": "CS-0051",
+      "translations": {
+        "en": {
+          "relevance_note": "Reviews generative models, representation choices and directed exploration strategies for drug-like chemical space.",
+          "reading_question": "How do model sampling distributions affect reachable regions, and can coverage metrics support comparisons across models?"
+        }
+      }
     },
     {
       "short_name": "DrugHIVE",
@@ -1969,7 +2275,13 @@
         "Jesse A Weller",
         "Remo Rohs"
       ],
-      "id": "CS-0052"
+      "id": "CS-0052",
+      "translations": {
+        "en": {
+          "relevance_note": "Uses hierarchical latent variables for de novo generation, scaffold hopping and local replacement, connecting target-related molecular operations at different scales.",
+          "reading_question": "Which structural changes do different latent levels control? Do local optimization and scaffold hopping preserve key interactions?"
+        }
+      }
     },
     {
       "short_name": "Exhaustive Mol2Mol",
@@ -2009,7 +2321,13 @@
         "Eva Nittinger",
         "Ola Engkvist"
       ],
-      "id": "CS-0053"
+      "id": "CS-0053",
+      "translations": {
+        "en": {
+          "relevance_note": "Uses similarity regularization to connect molecular transformation probabilities with local neighborhoods and explores structures around a query molecule through beam search.",
+          "reading_question": "Which similarity and probability thresholds define the approximately exhaustive neighborhood? How do beam width and training coverage limit the recovery of unseen neighbors?"
+        }
+      }
     },
     {
       "short_name": "f-RAG",
@@ -2052,7 +2370,13 @@
         "Arash Vahdat",
         "Weili Nie"
       ],
-      "id": "CS-0054"
+      "id": "CS-0054",
+      "translations": {
+        "en": {
+          "relevance_note": "Separates fragments that must be retained from retrieved fragments used for guidance, and iteratively expands the fragment vocabulary to explore candidates beyond existing fragment combinations.",
+          "reading_question": "How do retrieval-pool updates affect exploration and exploitation? Can novelty beyond the fragment library and high objective scores both be achieved under the same oracle budget?"
+        }
+      }
     },
     {
       "short_name": "MolCRAFT",
@@ -2099,7 +2423,13 @@
         "Hao Zhou",
         "Wei-Ying Ma"
       ],
-      "id": "CS-0055"
+      "id": "CS-0055",
+      "translations": {
+        "en": {
+          "relevance_note": "Unifies variables in pocket-conditioned generation within a continuous parameter space and examines sampling and 3D structural quality.",
+          "reading_question": "How do continuous parameterization and denoising affect exploration differently? Does evaluation control for molecular size and conformational plausibility?"
+        }
+      }
     },
     {
       "short_name": "MolGen",
@@ -2140,7 +2470,13 @@
         "Xiaohui Fan",
         "Huajun Chen"
       ],
-      "id": "CS-0056"
+      "id": "CS-0056",
+      "translations": {
+        "en": {
+          "relevance_note": "Combines large-scale molecular pretraining, domain prefixes and chemical preference feedback to study cross-distribution exploration and property optimization.",
+          "reading_question": "What changes arise from domain adaptation and chemical feedback separately? Does aligning model probabilities with scoring preferences reduce structural diversity?"
+        }
+      }
     },
     {
       "short_name": "MolScore",
@@ -2179,7 +2515,13 @@
         "Andreas Bender",
         "Chris De Graaf"
       ],
-      "id": "CS-0057"
+      "id": "CS-0057",
+      "translations": {
+        "en": {
+          "relevance_note": "Unifies scoring functions, molecule preparation and generation evaluation to support reusable benchmarks for goal-directed design.",
+          "reading_question": "How do score transformations, aggregation, diversity filters and molecule preparation affect search paths and method rankings?"
+        }
+      }
     },
     {
       "short_name": "PocketFlow",
@@ -2210,7 +2552,13 @@
       "evidence_review_status": "pending",
       "evidence_types": [],
       "evidence_locators": [],
-      "id": "CS-0058"
+      "id": "CS-0058",
+      "translations": {
+        "en": {
+          "relevance_note": "Adds chemical knowledge constraints to molecular generation inside protein pockets, enabling study of the trade-off between structural validity and exploratory diversity.",
+          "reading_question": "Which generation paths do explicit chemical constraints restrict? How should chemical validity, candidate diversity and actual bioactivity be evaluated separately?"
+        }
+      }
     },
     {
       "short_name": "RL–AL",
@@ -2241,7 +2589,13 @@
       "evidence_review_status": "pending",
       "evidence_types": [],
       "evidence_locators": [],
-      "id": "CS-0059"
+      "id": "CS-0059",
+      "translations": {
+        "en": {
+          "relevance_note": "Embeds active selection within generative reinforcement learning to examine interactions between nonstationary candidate distributions, surrogate error and expensive scoring budgets.",
+          "reading_question": "How many unique scaffolds can be found under the same budget of actual oracle calls? Does using surrogate predictions for acquisition differ from using them to update the policy?"
+        }
+      }
     },
     {
       "short_name": "SAFE",
@@ -2279,7 +2633,13 @@
         "Jonathan S. C. Lim",
         "Prudencio Tossou"
       ],
-      "id": "CS-0060"
+      "id": "CS-0060",
+      "translations": {
+        "en": {
+          "relevance_note": "Reorganizes molecular strings into interconnected fragment blocks, unifying scaffold decoration, fragment linking and local exploration as sequence completion.",
+          "reading_question": "How do fragment partitioning and attachment-point representations determine reachable structures? How can constraint preservation and generative diversity be tested together?"
+        }
+      }
     },
     {
       "short_name": "SyntheMol",
@@ -2310,7 +2670,13 @@
       "evidence_review_status": "pending",
       "evidence_types": [],
       "evidence_locators": [],
-      "id": "CS-0061"
+      "id": "CS-0061",
+      "translations": {
+        "en": {
+          "relevance_note": "Uses tree search to design antibacterial molecules in a very large reaction-defined candidate space, connecting generation, synthesis selection and experimental evaluation.",
+          "reading_question": "Which reactions and building blocks define the generation space? How does the synthesis and biological-testing funnel affect the interpretation of novelty and hits?"
+        }
+      }
     },
     {
       "short_name": "TamGen",
@@ -2347,7 +2713,13 @@
       "evidence_review_status": "pending",
       "evidence_types": [],
       "evidence_locators": [],
-      "id": "CS-0062"
+      "id": "CS-0062",
+      "translations": {
+        "en": {
+          "relevance_note": "Uses a chemical language model to connect pocket-conditioned generation with refinement of existing compounds, illustrating target-aware design through sequence generation.",
+          "reading_question": "How can we test whether the model uses pocket conditions rather than reproducing the pretrained chemical distribution or known ligand structures?"
+        }
+      }
     },
     {
       "short_name": "#Circles",
@@ -2391,7 +2763,13 @@
         "Jiaqi Ma",
         "Qiaozhu Mei"
       ],
-      "id": "CS-0063"
+      "id": "CS-0063",
+      "translations": {
+        "en": {
+          "relevance_note": "Uses axiomatic analysis and empirical comparisons of coverage measures to distinguish chemical-space coverage from common diversity metrics.",
+          "reading_question": "How does the coverage measured by #Circles change with the fingerprint, distance threshold and sampling scale?"
+        }
+      }
     },
     {
       "short_name": "GeoLDM",
@@ -2431,7 +2809,13 @@
         "Stefano Ermon",
         "Jure Leskovec"
       ],
-      "id": "CS-0064"
+      "id": "CS-0064",
+      "translations": {
+        "en": {
+          "relevance_note": "Samples by diffusion in a geometric latent space containing scalars and equivariant tensors, linking continuous representations with controllable 3D molecular generation.",
+          "reading_question": "Which structural information survives latent compression? How do conditional control and decoding validity vary with molecular size?"
+        }
+      }
     },
     {
       "short_name": "TargetDiff",
@@ -2476,7 +2860,13 @@
         "Jian Peng",
         "Jianzhu Ma"
       ],
-      "id": "CS-0065"
+      "id": "CS-0065",
+      "translations": {
+        "en": {
+          "relevance_note": "Jointly generates atom types and 3D coordinates, connecting target-conditioned generation with the use of learned representations for affinity estimation.",
+          "reading_question": "How are the spaces used for diffusion generation and affinity estimation connected? Can evaluation distinguish pocket specificity from preferences inherited from the data distribution?"
+        }
+      }
     },
     {
       "short_name": "EDM",
@@ -2515,7 +2905,13 @@
         "Clément Vignac",
         "Max Welling"
       ],
-      "id": "CS-0066"
+      "id": "CS-0066",
+      "translations": {
+        "en": {
+          "relevance_note": "Jointly generates atom types and 3D coordinates, providing a baseline for comparing molecular-space sampling under geometric constraints.",
+          "reading_question": "How does geometric equivariance affect the structures that can be sampled? How should coordinate stability, chemical validity and structural novelty be evaluated separately?"
+        }
+      }
     },
     {
       "short_name": "PMO",
@@ -2554,7 +2950,13 @@
         "Jimeng Sun",
         "Connor W. Coley"
       ],
-      "id": "CS-0067"
+      "id": "CS-0067",
+      "translations": {
+        "en": {
+          "relevance_note": "Brings oracle-call budgets into molecular optimization benchmarks to compare search efficiency as well as the final best score.",
+          "reading_question": "Do method rankings hold under the same oracle budget, initialization and random seeds?"
+        }
+      }
     },
     {
       "short_name": "Pocket2Mol",
@@ -2599,7 +3001,13 @@
         "Jian Peng",
         "Jianzhu Ma"
       ],
-      "id": "CS-0068"
+      "id": "CS-0068",
+      "translations": {
+        "en": {
+          "relevance_note": "Uses pocket geometry and bonding information together to build molecules step by step, providing an autoregressive comparison for pocket-conditioned exploration.",
+          "reading_question": "How do pocket geometry constraints, bond prediction and sampling strategy each affect the range of reachable candidate molecules?"
+        }
+      }
     },
     {
       "short_name": "SynNet",
@@ -2641,7 +3049,13 @@
       "evidence_review_status": "pending",
       "evidence_types": [],
       "evidence_locators": [],
-      "id": "CS-0069"
+      "id": "CS-0069",
+      "translations": {
+        "en": {
+          "relevance_note": "Places synthetic-tree generation and molecular design in one conditional generation task, connecting purchasable building blocks, reaction templates and property optimization.",
+          "reading_question": "Which synthetic trees are reachable by optimizing the conditioning embedding? How do reaction templates and building-block catalogs limit search coverage and analog recommendations?"
+        }
+      }
     }
   ],
   "coverage": {
@@ -2650,5 +3064,10 @@
     "priority_from_year": 2024,
     "searched_through": "2026-12-03",
     "selection": "targeted multi-source curation; not an exhaustive systematic review"
-  }
+  },
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "default_language": "zh"
 }

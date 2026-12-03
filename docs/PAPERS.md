@@ -158,7 +158,7 @@
 
 **标签：** molecular-translation, domain-label, conditional-embedding, property-optimization
 
-**精读问题：** 域标签如何改变表示和候选多样性？在药物相似性及合成约束加入后，基准性质提升能否保留？
+**精读问题：** 域标签如何改变表示和候选多样性？在类药性及合成约束加入后，基准性质提升能否保留？
 
 **核查来源：** [abstract_page](https://pubmed.ncbi.nlm.nih.gov/38395182/)
 

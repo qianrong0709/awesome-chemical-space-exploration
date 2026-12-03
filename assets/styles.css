@@ -293,3 +293,69 @@ main { flex: 1; min-width: 0; }
 .question-box { background: #153348; }
 .source-links a { border-color: #597f98; }
 @media(max-width:580px) { .brand { font-size: 19px; } }
+
+/* Language selection and the quiet, shared project footer. */
+.header nav { margin-left: auto; }
+.language-control { display: flex; align-items: center; gap: 2px; flex: none; padding-left: 18px; border-left: 1px solid var(--line); }
+.language-control button { min-height: 44px; min-width: 40px; padding: 6px 8px; color: var(--muted); font-size: 12px; font-weight: 500; }
+.language-control>span { color: var(--strong-line); font-size: 11px; }
+.language-control button[aria-pressed="true"] { color: var(--mint); }
+.footer { border-top: 1px solid var(--line); padding-block: 28px; gap: 14px 32px; font-size: 12px; line-height: 1.7; }
+.footer-brand { color: var(--muted); font-size: 13px; letter-spacing: .025em; min-height: 44px; }
+.footer>.footer-links { display: flex; align-items: center; justify-content: flex-end; gap: 10px 26px; flex-wrap: wrap; }
+.footer-links>a { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; color: var(--muted); }
+.footer-links .icon { width: 13px; height: 13px; stroke-width: 1.4; }
+#footer-update { font-variant-numeric: tabular-nums; color: var(--soft); white-space: nowrap; }
+html[lang="en"] .brand { letter-spacing: -.015em; }
+html[lang="en"] .brand-small { letter-spacing: .12em; }
+html[lang="en"] .hero h1 { font-size: clamp(40px,4.2vw,64px); line-height: 1.24; letter-spacing: -.035em; }
+html[lang="en"] .hero-description { max-width: 50ch; line-height: 1.75; }
+html[lang="en"] .hero-topics { letter-spacing: .025em; gap: 12px; }
+html[lang="en"] .hero-stats { gap: 24px; }
+html[lang="en"] .hero-stats>div { gap: 8px; }
+html[lang="en"] .method-intro h3 { line-height: 1.4; }
+html[lang="en"] .method-steps summary>span[data-i18n] { line-height: 1.6; }
+@media(hover:hover) and (pointer:fine) {
+  .language-control button:hover { color: var(--mint); }
+  .footer a:hover { color: var(--action); text-decoration: underline; text-underline-offset: .25em; }
+}
+@media(max-width:850px) {
+  .header nav { margin-left: 0; }
+  .language-control { margin-left: auto; padding-left: 14px; }
+  .footer>.footer-links { order: initial; width: auto; justify-content: flex-start; }
+  html[lang="en"] .hero-stats { gap: 16px 22px; }
+  html[lang="en"] .hero-stats>div:last-child { margin-left: 0; }
+  html[lang="en"] .hero-stats span { font-size: 11px; }
+}
+@media(max-width:580px) {
+  .language-control { padding-left: 8px; gap: 0; }
+  .language-control button { min-width: 34px; padding-inline: 5px; font-size: 11px; }
+  .footer { padding-block: 22px; gap: 0 20px; }
+  .footer-brand { min-height: 36px; }
+  .footer>.footer-links { display: flex; width: 100%; gap: 0 22px; }
+  .footer>.footer-links>span { display: inline; margin-top: 0; }
+  .footer-links>a { min-height: 40px; }
+  #footer-update { margin-left: auto; font-size: 11px; }
+  html[lang="en"] .brand { font-size: 19px; }
+  html[lang="en"] .brand-small { font-size: 8px; }
+  html[lang="en"] .hero h1 { font-size: 39px; }
+  html[lang="en"] .hero-topics { gap: 10px; font-size: 11px; }
+  html[lang="en"] .hero-actions .button { padding-inline: 13px; gap: 8px; }
+  html[lang="en"] .hero-stats { gap: 13px 20px; }
+  html[lang="en"] .hero-stats>div { flex-direction: column; align-items: flex-start; gap: 0; }
+  html[lang="en"] .hero-stats strong { font-size: 20px; }
+  html[lang="en"] .hero-stats span { font-size: 10px; }
+}
+@media(max-width:370px) {
+  html[lang="en"] .brand { font-size: 17px; }
+  html[lang="en"] .hero h1 { font-size: 36px; }
+  #footer-update { width: 100%; margin-left: 0; }
+}
+.dialog-top>.language-control-dialog { margin-left: auto; padding-left: 12px; border-left: 1px solid var(--line); }
+.dialog-top>.dialog-close { flex: none; }
+@media(max-width:580px) {
+  .dialog-top { gap: 8px; }
+  .dialog-top>span { min-width: 0; }
+  .dialog-top>.language-control-dialog { padding-left: 6px; }
+  .language-control-dialog button { min-width: 32px; }
+}

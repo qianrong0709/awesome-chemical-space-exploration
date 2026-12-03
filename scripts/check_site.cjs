@@ -29,6 +29,14 @@ assert.equal(core.sourceURL(catalog.papers.find(p => p.short_name === 'ConGen'))
 const preprint = catalog.papers.find(p => p.short_name === 'SpaceGFN');
 assert.equal(preprint.publication_status, 'preprint');
 assert.ok(core.toCSV([preprint], catalog.categories).includes('preprint'));
+for (const paper of catalog.papers) {
+  assert.ok(paper.translations.en.relevance_note && paper.translations.en.reading_question, 'Complete English notes: ' + paper.id);
+}
+const englishCSV = core.toCSV([catalog.papers[0]], { representation_latent: 'Representations and latent spaces' }, 'en');
+assert.ok(englishCSV.includes('Publication year'));
+assert.ok(englishCSV.includes(catalog.papers[0].translations.en.relevance_note));
+assert.ok(!/[\u4e00-\u9fff]/.test(englishCSV), 'English CSV has no Chinese interface text');
+assert.deepEqual(filter({ query: 'invalid decoding' }).filter(p => p.id === 'CS-0001').map(p => p.id), ['CS-0001']);
 const escaped = core.toCSV([{ ...catalog.papers[0], title: '=1+1', relevance_note: 'a,"b"' }], catalog.categories);
 assert.ok(escaped.includes('"\'=1+1"'));
 assert.ok(escaped.includes('"a,""b"""'));
@@ -44,10 +52,13 @@ for (const [filename, [pageName, mainId]] of Object.entries(pages)) {
   for (const match of html.matchAll(/(?:src|href)="([^"#]+)"/g)) {
     if (match[1].startsWith('data:')) continue;
     const target = new URL(match[1].replace(/&amp;/g, '&'), 'http://local.test/' + filename);
-    assert.equal(target.origin, 'http://local.test', 'No automatically loaded remote resources');
+    if (target.origin !== 'http://local.test') {
+      assert.equal(target.href, 'https://github.com/qianrong0709/awesome-chemical-space-exploration', 'Only the explicit repository link is external');
+      continue;
+    }
     assert.ok(fs.existsSync(path.join(root, decodeURIComponent(target.pathname))), 'Missing local asset: ' + match[1]);
   }
-  assert.equal(html.includes('src="assets/hero.js?v=20261203-2"'), pageName === 'home', 'Only home loads globe');
+  assert.equal(html.includes('src="assets/hero.js?v=20261203-4"'), pageName === 'home', 'Only home loads globe');
   if (pageName !== 'home') assert.ok(!html.includes('id="home"'), 'Home content is not hidden in subpages');
 }
 console.log('OK: catalogue operations, four static pages, native links, page identity and local assets.');

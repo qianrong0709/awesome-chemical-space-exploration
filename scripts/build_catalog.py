@@ -68,6 +68,12 @@ def validate(data):
         if not title or title in titles:
             raise ValueError(f"{pid}: normalized title must be non-empty and unique")
         titles.add(title)
+        if "en" in data.get("languages", []):
+            english = p.get("translations", {}).get("en", {})
+            for key in ("relevance_note", "reading_question"):
+                value = english.get(key)
+                if not isinstance(value, str) or not value.strip() or re.search(r"[\u4e00-\u9fff]", value):
+                    raise ValueError(f"{pid}: complete English {key} is required")
         if type(p["year"]) is not int or not 1800 <= p["year"] <= 2100:
             raise ValueError(f"{pid}: invalid year")
         for key in ("metadata_verified_on", "online_date"):
